@@ -1,0 +1,18 @@
+[project]
+name = "kakenhi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "kwja>=2.5.1",
+    "litellm>=1.110.2",
+    "openpyxl>=3.1.5",
+]
+
+[project.scripts]
+kakenhi = "kakenhi:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"
