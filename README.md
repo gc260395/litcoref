@@ -13,8 +13,6 @@ evaluating parsers and large language models on the same task.
 - **Evaluation:** slot-level scoring of KWJA and of LLMs (local through Ollama,
   commercial through LiteLLM), with the prompts and model outputs used.
 
-Archived release: [Zenodo DOI].
-
 ## Repository layout
 
 ```
@@ -207,6 +205,14 @@ uv run python evaluate.py data/sangetsuki/sangetsuki.knp data/sangetsuki/sangets
 
 ## Texts, licence and citation
 
-Source texts: [青空文庫 file and edition, with input and proofreading credits].
-Code: [MIT]. Annotations and model outputs: [CC BY 4.0].
-Citation: [ ].
+Source texts: 
+
+Nakajima, Atsushi [中島敦]. Sangetsuki [山月記]. Aozora Bunko [青空文庫], 2 Nov. 2010, https://www.aozora.gr.jp/cards/000119/card624.html. Based on Riryō・Sangetsuki [李陵・山月記], Shinchōsha, 1969.
+
+Mori, Ōgai [森鷗外]. Maihime [舞姫]. Aozora Bunko [青空文庫], 28 June 2026, https://www.aozora.gr.jp/cards/000129/card58126.html. Based on Maihime [舞姫], Shūeisha, 2011.
+
+Code: [MIT]. 
+
+Annotations and model outputs: CC BY-NC-SA 4.0.
+
+Citation: [Camilleri, G. (2026). litcoref: Characters and Zero Aarguments in Literary Japanese (Version v0.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24683865].
