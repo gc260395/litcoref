@@ -215,4 +215,4 @@ Code: [MIT].
 
 Annotations and model outputs: CC BY-NC-SA 4.0.
 
-Citation: [Camilleri, G. (2026). litcoref: Characters and Zero Aarguments in Literary Japanese (Version v0.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24683865].
+Citation: Camilleri, G. (2026). litcoref: Characters and Zero Aarguments in Literary Japanese (Version v0.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24683865.
