@@ -1,0 +1,495 @@
+key	pid	sid	para	predicate	lemma	case	entity	category	overridden	dist_sent	in_quote	speaker
+p1-ga	p1	s1	1	若くして	若い	ga	richo	intra	0	0	0	
+p2-ga	p2	s1	1	連ね	連ねる	ga	richo	intra	0	0	0	
+p3-ga	p3	s1	1	補せられたが	補せる	ga	richo	dep	0	0	0	
+p4-ga	p4	s1	1	恃む	恃む	ga	richo	dep	0	0	0	
+p6-ga	p6	s1	1	厚く	厚い	ga	richo	intra	0	0	0	
+p7-ga	p7	s1	1	甘んずる	甘んずる	ga	richo	intra	0	0	0	
+p8-ga	p8	s1	1	潔しと	潔しい	ga	richo	intra	0	0	0	
+p9-ga	p9	s1	1	しなかった	する	ga	richo	intra	0	0	0	
+p10-ga	p10	s2	1	退いた	退いる	ga	richo	inter	0	1	0	
+p11-ga	p11	s2	1	帰臥し	帰臥	ga	richo	inter	0	1	0	
+p12-ga	p12	s2	1	絶って	絶つ	ga	richo	inter	0	1	0	
+p13-ga	p13	s2	1	耽った	耽る	ga	richo	inter	0	1	0	
+p14-ga	p14	s3	1	なって	なる	ga	richo	inter	0	2	0	
+p17-ga	p17	s3	1	屈するよりは	屈する	ga	richo	inter	0	2	0	
+p19-ga	p19	s3	1	遺そうとしたのである	遺す	ga	richo	inter	0	2	0	
+p24-ga	p24	s5	1	駆られて来た	駆られる	ga	richo	dep	0	0	0	
+p25-ga	p25	s6	1	なり	なる	ga	richo	intra	0	0	0	
+p26-ga	p26	s6	1	肉落ち骨秀で	肉落ち骨秀だ	ga	richo	intra	0	0	0	
+p28-ga	p28	s6	1	登第した	登第	ga	richo	intra	0	0	0	
+p30-ga	p30	s7	1	堪えず	堪える	ga	richo	inter	0	1	0	
+p31-ga	p31	s7	1	屈して	屈する	ga	richo	inter	0	1	0	
+p32-ga	p32	s7	1	赴き	赴き	ga	richo	inter	0	1	0	
+p33-ga	p33	s7	1	奉ずることになった	奉ずる	ga	richo	inter	0	1	0	
+p34-ga	p34	s8	1	絶望した	絶望	ga	richo	intra	0	0	0	
+p36-ga	p36	s9	1	進み	進む	ga	douhai	dep	0	0	0	
+p38-ga	p38	s9	1	かけなかった	かける	ga	richo	dep	0	0	0	
+p38-ni	p38	s9	1	かけなかった	かける	ni	douhai	intra	0	0	0	
+p39-ga	p39	s9	1	拝さねばならぬ	拝す	ga	richo	intra	0	0	0	
+p39-ni	p39	s9	1	拝さねばならぬ	拝す	ni	douhai	intra	0	0	0	
+p42-ga	p42	s10	1	怏々として	怏々たる	ga	richo	intra	0	0	0	
+p43-ga	p43	s10	1	楽しまず	楽しむ	ga	richo	dep	0	0	0	
+p44-ni	p44	s10	1	抑え難くなった	抑える	ni	richo	intra	0	0	0	
+p46-ga	p46	s11	1	出	出る	ga	richo	inter	0	1	0	
+p47-ga	p47	s11	1	宿った	宿る	ga	richo	inter	0	1	0	
+p48-ga	p48	s11	1	発狂した	発狂	ga	richo	inter	0	1	0	
+p50-ga	p50	s12	1	変えて	変える	ga	richo	inter	0	2	0	
+p51-ga	p51	s12	1	起上ると	起上る	ga	richo	inter	0	2	0	
+p52-ni	p52	s12	1	分らぬ	分る	ni	richo	inter	0	2	0	
+p53-ga	p53	s12	1	叫びつつ	叫ぶ	ga	richo	inter	0	2	0	
+p54-ga	p54	s12	1	とび下りて	とび下りて	ga	richo	inter	0	2	0	
+p55-ga	p55	s12	1	駈出した	駈出す	ga	richo	inter	0	2	0	
+p56-ga	p56	s13	1	戻って来なかった	戻る	ga	richo	dep	0	0	0	
+p57-ga	p57	s14	1	捜索しても	捜索	ga	unspec_person	exophora	0		0	
+p58-ga2	p58	s14	1	ない	ない	ga2	unspec_person	exophora	0		0	
+p59-ga	p59	s15	1	なったかを	なる	ga	richo	dep	0	0	0	
+p60-ga	p60	s15	1	知る	知る	ga	unspec_person	exophora	0		0	
+p61-ga	p61	s15	1	なかった	ない	ga	unspec_person	exophora	0		0	
+p63-ga	p63	s16	2	奉じて	奉ずる	ga	ensan	intra	0	0	0	
+p64-ga	p64	s16	2	使し	使す	ga	ensan	intra	0	0	0	
+p65-ga	p65	s16	2	宿った	宿る	ga	ensan	dep	0	0	0	
+p67-ga	p67	s17	2	出発しようとした	出発	ga	ensan	inter	0	1	0	
+p68-ga	p68	s17	2	言う	言う	ga	ekiri	dep	0	0	0	
+p68-ni	p68	s17	2	言う	言う	ni	ensan	inter	0	1	0	
+p69-ga	p69	s17	2	出る	出る	ga	richo	dep	0	0	0	
+p71-ga	p71	s17	2	通れない	通れる	ga	unspec_person	exophora	0		0	
+p73-ga	p73	s18	2	待たれたが	待つ	ga	ensan	inter	0	2	0	
+p75-ga	p75	s19	2	多勢な	多勢だ	ga	tomomawari	intra	0		0	
+p76-ga	p76	s19	2	恃み	恃む	ga	ensan	intra	0	0	0	
+p76-wo	p76	s19	2	恃み	恃む	wo	tomomawari	intra	0	0	0	
+p77-ga	p77	s19	2	斥けて	斥ける	ga	ensan	intra	0	0	0	
+p78-ga	p78	s19	2	出発した	出発	ga	ensan	dep	0	0	0	
+p80-ga	p80	s20	2	通って行った	通る	ga	ensan	inter	0	1	0	
+p82-ga	p82	s20	2	躍り出た	躍り出る	ga	richo	dep	0	0	0	
+p83-ga	p83	s21	2	躍りかかるかと	躍る	ga	richo	intra	0	0	0	
+p83-ni	p83	s21	2	躍りかかるかと	躍る	ni	ensan	dep	0	0	0	
+p84-ga	p84	s21	2	見えたが	見える	ga	richo	dep	0	0	0	
+p84-ni	p84	s21	2	見えたが	見える	ni	ensan	intra	0	0	0	
+p85-ga	p85	s21	2	飜して	飜す	ga	richo	intra	0	0	0	
+p86-ga	p86	s21	2	隠れた	隠れた	ga	richo	intra	0	0	0	
+p89-ga	p89	s22	2	繰返し	繰返す	ga	richo	inter	0	1	0	
+p90-ga	p90	s22	2	呟く	呟く	ga	richo	inter	0	1	0	
+p91-ga	p91	s22	2	聞えた	聞える	ga	richo	inter	0	1	0	
+p91-ni	p91	s22	2	聞えた	聞える	ni	ensan	inter	0	1	0	
+p92-ga2	p92	s23	2	あった	ある	ga2	richo	intra	0	0	0	
+p94-ga	p94	s24	2	思いあたって	思いあたう	ga	ensan	intra	0	0	0	
+p95-ga	p95	s24	2	叫んだ	叫ぶ	ga	ensan	dep	0	0	0	
+p96-ga	p96	s25	2	徴子ではないか	徴子	ga	richo	dep	0	0	1	ensan
+p97-ga	p97	s26	2	登り	登る	ga	ensan	intra	0	0	0	
+p100-ga	p100	s26	2	親しい	親しい	ga	ensan	intra	0	0	0	
+p100-ni	p100	s26	2	親しい	親しい	ni	richo	intra	0	0	0	
+p101-ga	p101	s26	2	友であった	友	ga	ensan	dep	0	0	0	
+p102-ga	p102	s27	2	温和な	温和だ	ga	ensan	dep	0	1	0	
+p103-ga	p103	s27	2	峻峭な	峻峭だ	ga	richo	dep	0	1	0	
+p107-ni	p107	s29	3	思われる	思う	ni	ensan	inter	0	2	0	
+p112-ga	p112	s30	3	答えた	答える	ga	richo	dep	0	0	0	
+p112-ni	p112	s30	3	答えた	答える	ni	ensan	inter	0	3	0	
+p113-ga	p113	s31	3	徴であると	徴	ga	richo	dep	0	0	1	richo
+p114-ga	p114	s32	4	忘れ	忘れる	ga	ensan	intra	0	0	0	
+p115-ga	p115	s32	4	下りて	下りる	ga	ensan	intra	0	0	0	
+p116-ga	p116	s32	4	近づき	近づく	ga	ensan	intra	0	0	0	
+p118-ga	p118	s32	4	叙した	叙す	ga	ensan	dep	0	0	0	
+p119-ga	p119	s33	4	出て来ないのかと	出る	ga	richo	inter	0	2	0	
+p120-ga	p120	s33	4	問うた	問うた	ga	ensan	inter	0	1	0	
+p120-ni	p120	s33	4	問うた	問うた	ni	richo	inter	0	2	0	
+p121-ga	p121	s34	4	答えて	答える	ga	richo	intra	0	0	0	
+p121-ni	p121	s34	4	答えて	答える	ni	ensan	inter	0	2	0	
+p122-ga	p122	s34	4	言う	言う	ga	richo	intra	0	0	0	
+p122-ni	p122	s34	4	言う	言う	ni	ensan	inter	0	2	0	
+p123-ga	p123	s35	4	なっている	なる	ga	richo	dep	0	0	1	richo
+p125-ga	p125	s36	4	さらせようか	さらせる	ga	richo	inter	0	1	1	richo
+p125-ni	p125	s36	4	さらせようか	さらせる	ni	ensan	intra	0	0	1	richo
+p126-ga	p126	s37	4	現せば	現す	ga	richo	dep	0	0	1	richo
+p126-ni	p126	s37	4	現せば	現す	ni	ensan	intra	0	1	1	richo
+p127-ga	p127	s37	4	起させるに	起す	ga	richo	intra	0	0	1	richo
+p127-ni	p127	s37	4	起させるに	起す	ni	ensan	dep	0	0	1	richo
+p129-ga	p129	s38	4	遇う	遇う	ga	richo	inter	0	1	1	richo
+p129-ni	p129	s38	4	遇う	遇う	ni	ensan	dep	0	0	1	richo
+p130-ga	p130	s38	4	得て	得る	ga	richo	inter	0	1	1	richo
+p131-ga	p131	s38	4	忘れる	忘れる	ga	richo	inter	0	1	1	richo
+p135-ga	p135	s39	4	厭わず	厭う	ga	ensan	intra	0	1	1	richo
+p135-wo	p135	s39	4	厭わず	厭う	wo	richo	intra	0	0	1	richo
+p136-ga	p136	s39	4	李徴であった	李徴	ga	richo	dep	0	0	1	richo
+p137-ga	p137	s39	4	交してくれないだろうか	交する	ga	ensan	intra	0	0	1	richo
+p137-ni	p137	s39	4	交してくれないだろうか	交する	ni	richo	dep	0	0	1	richo
+p138-ga	p138	s40	5	考えれば	考える	ga	ensan	intra	0	1	0	
+p142-ga	p142	s40	5	受容れて	受容れる	ga	ensan	intra	0	0	0	
+p143-ga	p143	s40	5	怪もうとしなかった	怪もう	ga	ensan	dep	0	0	0	
+p144-ga	p144	s41	5	命じて	命じる	ga	ensan	dep	0	0	0	
+p144-ni	p144	s41	5	命じて	命じる	ni	tomomawari	dep	0	0	0	
+p145-ga	p145	s41	5	停め	停める	ga	ensan	intra	0	0	0	
+p146-ga	p146	s41	5	立って	立つ	ga	ensan	intra	0	0	0	
+p147-ni	p147	s41	5	見えざる	見える	ni	ensan	intra	0	0	0	
+p148-ga	p148	s41	5	対談した	対談	ga	ensan	dep	0	0	0	
+p151-ga	p151	s43	5	親しかった	親しい	ga	richo_ensan	dep	0	1	0	
+p153-ni	p153	s43	5	語られた	語る	ni	ensan	intra	0	1	0	
+p154-ga	p154	s43	5	なるに	なる	ga	richo	intra	0	0	0	
+p155-ga	p155	s43	5	至ったかを	至る	ga	richo	dep	0	0	0	
+p156-ga	p156	s43	5	訊ねた	訊ねる	ga	ensan	dep	0	0	0	
+p156-ni	p156	s43	5	訊ねた	訊ねる	ni	richo	intra	0	0	0	
+p158-ga	p158	s44	5	語った	語る	ga	richo	dep	0	0	0	
+p158-ni	p158	s44	5	語った	語る	ni	ensan	inter	0	1	0	
+p160-ga	p160	s45	6	出て	出る	ga	richo	dep	0	0	1	richo
+p161-ga	p161	s45	6	泊った	泊る	ga	richo	intra	0	0	1	richo
+p162-ga	p162	s45	6	一睡してから	一睡	ga	richo	intra	0	0	1	richo
+p163-ga	p163	s45	6	覚ますと	覚ます	ga	richo	intra	0	0	1	richo
+p164-ga	p164	s45	6	呼んでいる	呼ぶ	ga	unspec_person	exophora	0		1	richo
+p164-wo	p164	s45	6	呼んでいる	呼ぶ	wo	richo	intra	0	0	1	richo
+p165-ga	p165	s46	6	応じて	応じる	ga	richo	intra	0	1	1	richo
+p166-ga	p166	s46	6	出て	出る	ga	richo	intra	0	1	1	richo
+p167-ga	p167	s46	6	見ると	見る	ga	richo	intra	0	1	1	richo
+p169-wo	p169	s46	6	招く	招く	wo	richo	dep	0	0	1	richo
+p171-ga	p171	s47	6	追うて	追うて	ga	richo	intra	0	0	1	richo
+p172-ga	p172	s47	6	走り出した	走る	ga	richo	dep	0	0	1	richo
+p174-ga	p174	s48	6	駈けて行く	駈ける	ga	richo	intra	0	1	1	richo
+p176-ga	p176	s48	6	知らぬ	知る	ga	richo	intra	0	1	1	richo
+p177-ga	p177	s48	6	攫んで	攫む	ga	richo	intra	0	0	1	richo
+p178-ga	p178	s48	6	走っていた	走る	ga	richo	dep	0	0	1	richo
+p180-ga	p180	s49	6	跳び越えて行った	跳び越える	ga	richo	inter	0	1	1	richo
+p181-ga2	p181	s50	6	付くと	付く	ga2	richo	inter	0	2	1	richo
+p184-ga	p184	s51	6	臨んで	臨む	ga	richo	inter	0	3	1	richo
+p185-ga	p185	s51	6	映して	映す	ga	richo	inter	0	3	1	richo
+p186-ga	p186	s51	6	見ると	見る	ga	richo	inter	0	3	1	richo
+p187-ga	p187	s51	6	なっていた	なる	ga	richo	inter	0	3	1	richo
+p188-ga	p188	s52	6	信じなかった	信じ	ga	richo	dep	0	0	1	richo
+p190-ga	p190	s53	6	考えた	考える	ga	richo	inter	0	1	1	richo
+p193-ga	p193	s54	6	知っているような	知る	ga	richo	intra	0	2	1	richo
+p194-ga	p194	s54	6	見たことがあったから	見る	ga	richo	dep	0	0	1	richo
+p196-ga	p196	s55	6	悟らねばならなかった	悟る	ga	richo	intra	0	1	1	richo
+p197-ga	p197	s55	6	茫然とした	茫然たる	ga	richo	dep	0	0	1	richo
+p198-ga	p198	s56	6	懼れた	懼れる	ga	richo	inter	0	1	1	richo
+p200-ga	p200	s57	6	思うて	思うて	ga	richo	inter	0	2	1	richo
+p202-ga	p202	s57	6	懼れた	懼れる	ga	richo	inter	0	2	1	richo
+p204-ni	p204	s59	6	分らぬ	分る	ni	unspec_person	exophora	0		1	richo
+p205-ni	p205	s60	6	判らぬ	判る	ni	unspec_person	exophora	0		1	richo
+p206-ni	p206	s61	6	分らずに	分る	ni	unspec_person	exophora	0		1	richo
+p207-ga	p207	s61	6	押付けられた	押付ける	ga	unspec_person	exophora	0		1	richo
+p209-ga	p209	s61	6	受取って	受取る	ga	unspec_person	exophora	0		1	richo
+p210-ni	p210	s61	6	分らずに	分る	ni	unspec_person	exophora	0		1	richo
+p211-ga	p211	s61	6	生きて行く	生きる	ga	unspec_person	exophora	0		1	richo
+p213-ga	p213	s62	6	想うた	想うた	ga	richo	dep	0	0	1	richo
+p215-ga	p215	s63	6	見た	見る	ga	richo	intra	0	1	1	richo
+p216-ga	p216	s63	6	消した	消す	ga	richo	dep	0	0	1	richo
+p217-ga	p217	s64	6	覚ました	覚ます	ga	richo	dep	0	0	1	richo
+p218-ga	p218	s64	6	塗れ	塗れる	ga	richo	intra	0	0	1	richo
+p223-ga	p223	s66	6	し続けて来たか	する	ga	richo	inter	0	2	1	richo
+p224-ga	p224	s66	6	語るに	語る	ga	richo	inter	0	2	1	richo
+p225-ga	p225	s66	6	忍びない	忍びない	ga	richo	inter	0	2	1	richo
+p228-ga	p228	s68	6	操れれば	操れる	ga	richo	inter	0	1	1	richo
+p230-ga	p230	s68	6	堪え得るし	堪える	ga	richo	inter	0	1	1	richo
+p231-ga	p231	s68	6	誦んずることも出来る	誦んずる	ga	richo	inter	0	1	1	richo
+p234-ga	p234	s69	6	見	見る	ga	richo	intra	0	0	1	richo
+p235-ga	p235	s69	6	ふりかえる	ふりかえる	ga	richo	intra	0	0	1	richo
+p239-ga	p239	s70	6	かえる	かえる	ga	richo	inter	0	1	1	richo
+p242-ga	p242	s71	6	なったかと	なる	ga	richo	intra	0	2	1	richo
+p243-ga	p243	s71	6	怪しんでいたのに	怪しむ	ga	richo	intra	0	2	1	richo
+p244-ga2	p244	s71	6	付いて	付く	ga2	richo	intra	0	2	1	richo
+p245-ga	p245	s71	6	見たら	見る	ga	richo	intra	0	2	1	richo
+p246-ga	p246	s71	6	人間だったのかと	人間	ga	richo	dep	0	0	1	richo
+p247-ga	p247	s71	6	考えていた	考える	ga	richo	intra	0	0	1	richo
+p256-ga	p256	s75	6	すれば	する	ga	richo	intra	0	2	1	richo
+p257-ga	p257	s75	6	忘れ果て	忘れる	ga	richo	dep	0	0	1	richo
+p259-ga	p259	s75	6	狂い廻り	狂う	ga	richo	intra	0	0	1	richo
+p261-ga	p261	s75	6	出会っても	出会う	ga	richo	intra	0	0	1	richo
+p261-ni	p261	s75	6	出会っても	出会う	ni	ensan	dep	0	0	1	richo
+p262-ga	p262	s75	6	認める	認める	ga	richo	intra	0	0	1	richo
+p262-wo	p262	s75	6	認める	認める	wo	ensan	dep	0	0	1	richo
+p263-ga	p263	s75	6	裂き喰うて	裂き喰うて	ga	richo	intra	0	0	1	richo
+p263-wo	p263	s75	6	裂き喰うて	裂き喰うて	wo	ensan	dep	0	0	1	richo
+p264-ga	p264	s75	6	感じないだろう	感じる	ga	richo	intra	0	0	1	richo
+p265-ga	p265	s76	6	ものだったんだろう	もの	ga	richo	inter	0	1	1	richo
+p266-ga	p266	s77	6	憶えているが	憶える	ga	richo	inter	0	2	1	richo
+p267-ga	p267	s77	6	忘れて了い	忘れる	ga	unspec_person	exophora	0		1	richo
+p268-ga	p268	s77	6	ものだったと	もの	ga	unspec_person	exophora	0		1	richo
+p269-ga	p269	s77	6	思い込んでいるのではないか	思う	ga	unspec_person	exophora	0		1	richo
+p273-ga	p273	s79	6	なれるだろう	なれる	ga	richo	dep	0	0	1	richo
+p276-ga	p276	s80	6	感じているのだ	感じる	ga	richo	dep	0	0	1	richo
+p280-ga	p280	s81	6	思っているだろう	思う	ga	richo	inter	0	1	1	richo
+p281-ga	p281	s82	6	人間だった	人間	ga	richo	dep	0	0	1	richo
+p282-ga2	p282	s82	6	なくなる	なくなる	ga2	richo	intra	0	0	1	richo
+p284-ni	p284	s83	6	分らない	分る	ni	unspec_person	exophora	0		1	richo
+p285-ni	p285	s84	6	分らない	分る	ni	unspec_person	exophora	0		1	richo
+p287-ga	p287	s85	6	成った	成る	ga	unspec_person	exophora	0		1	richo
+p288-ga	p288	s85	6	者でなければ	者	ga	unspec_person	exophora	0		1	richo
+p290-ga	p290	s87	6	人間でなくなって	人間	ga	richo	dep	0	0	1	richo
+p292-ga	p292	s87	6	頼んで置きたい	頼む	ga	richo	intra	0	0	1	richo
+p292-ni	p292	s87	6	頼んで置きたい	頼む	ni	ensan	inter	0	12	1	richo
+p293-ga2	p293	s87	6	ある	ある	ga2	richo	intra	0	0	1	richo
+p294-ga	p294	s88	7	のんで	のむ	ga	ensan	intra	0	0	0	
+p295-ga	p295	s88	7	語る	語る	ga	richo	inter	0	1	0	
+p295-ni	p295	s88	7	語る	語る	ni	ensan	intra	0	0	0	
+p297-ga	p297	s88	7	聞入っていた	聞入って	ga	ensan	intra	0	0	0	
+p298-ga	p298	s89	7	続けて	続ける	ga	richo	intra	0	0	0	
+p299-ga	p299	s89	7	言う	言う	ga	richo	dep	0	0	0	
+p299-ni	p299	s89	7	言う	言う	ni	ensan	inter	0	1	0	
+p302-ga	p302	s91	8	成す	成す	ga	richo	intra	0	0	1	richo
+p303-ga	p303	s91	8	いた	いる	ga	richo	dep	0	0	1	richo
+p305-ga	p305	s92	8	立至った	立至る	ga	richo	inter	0	1	1	richo
+p306-ga	p306	s93	8	作る	作る	ga	richo	inter	0	2	1	richo
+p308-ni	p308	s94	8	判らなくなっていよう	判る	ni	richo	inter	0	3	1	richo
+p309-ga	p309	s95	8	記誦せる	記誦	ga	richo	inter	0	4	1	richo
+p310-ga2	p310	s95	8	ある	ある	ga2	richo	inter	0	4	1	richo
+p311-ga	p311	s96	8	伝録して戴きたいのだ	伝録	ga	ensan	inter	0	8	1	richo
+p314-ga	p314	s97	8	したいのではない	する	ga	richo	inter	0	1	1	richo
+p315-ga	p315	s98	8	知らず	知る	ga	richo	intra	0	2	1	richo
+p316-ga	p316	s98	8	破り	破る	ga	richo	intra	0	2	1	richo
+p317-ga	p317	s98	8	狂わせてまで	狂う	ga	richo	intra	0	2	1	richo
+p318-ga	p318	s98	8	執着した	執着	ga	richo	dep	0	0	1	richo
+p319-ga	p319	s98	8	伝えないでは	伝える	ga	richo	intra	0	0	1	richo
+p319-ni	p319	s98	8	伝えないでは	伝える	ni	unspec_person	exophora	0		1	richo
+p320-ga	p320	s98	8	死んでも	死んで	ga	richo	intra	0	0	1	richo
+p321-ga	p321	s98	8	死に切れないのだ	死ぬ	ga	richo	intra	0	0	1	richo
+p322-ga	p322	s99	9	命じ	命ずる	ga	ensan	dep	0	0	0	
+p322-ni	p322	s99	9	命じ	命ずる	ni	tomomawari	dep	0	0	0	
+p323-ga	p323	s99	9	執って	執る	ga	ensan	intra	0	0	0	
+p324-ga	p324	s99	9	随って	随う	ga	tomomawari	intra	0	0	0	
+p324-wo	p324	s99	9	随って	随う	wo	richo	dep	0	0	0	
+p325-ga	p325	s99	9	書きとらせた	書く	ga	ensan	intra	0	0	0	
+p325-ni	p325	s99	9	書きとらせた	書く	ni	tomomawari	intra	0	0	0	
+p328-ga	p328	s101	9	一読して	一読	ga	ensan	inter	0	2	0	
+p329-ni	p329	s101	9	思わせる	思う	ni	ensan	inter	0	2	0	
+p331-ga	p331	s102	9	感嘆しながらも	感嘆	ga	ensan	intra	0	0	0	
+p334-ga	p334	s102	9	感じていた	感じる	ga	ensan	dep	0	0	0	
+p344-ga	p344	s105	10	吐き終った	吐く	ga	richo	dep	0	5	0	
+p345-ga	p345	s105	10	変え	変える	ga	richo	intra	0	0	0	
+p346-ga	p346	s105	10	嘲るか如くに	嘲る	ga	richo	dep	0	0	0	
+p346-wo	p346	s105	10	嘲るか如くに	嘲る	wo	richo	dep	0	0	0	
+p347-ga	p347	s105	10	言った	言う	ga	richo	intra	0	0	0	
+p347-ni	p347	s105	10	言った	言う	ni	ensan	inter	0	3	0	
+p351-ga	p351	s106	11	成り果てた	成る	ga	richo	intra	0	1	1	richo
+p353-ga	p353	s106	11	見ることがあるのだ	見る	ga	richo	dep	0	0	1	richo
+p354-ga	p354	s107	11	横たわって	横たわる	ga	richo	inter	0	1	1	richo
+p355-ga	p355	s107	11	見る	見る	ga	richo	inter	0	1	1	richo
+p357-ga	p357	s108	11	嗤ってくれ	嗤る	ga	ensan	inter	0	6	1	richo
+p357-wo	p357	s108	11	嗤ってくれ	嗤る	wo	richo	inter	0	2	1	richo
+p358-ga	p358	s109	11	成りそこなって	成る	ga	richo	intra	0	3	1	richo
+p359-ga	p359	s109	11	なった	なる	ga	richo	dep	0	3	1	richo
+p360-ga	p360	s109	11	哀れな	哀れだ	ga	richo	dep	0	3	1	richo
+p362-ga	p362	s110	11	思出しながら	思出す	ga	ensan	intra	0	0	0	
+p364-ga	p364	s110	11	聞いていた	聞く	ga	ensan	dep	0	0	0	
+p364-wo	p364	s110	11	聞いていた	聞く	wo	richo	intra	0	0	0	
+p366-ga	p366	s113	11	述べて見ようか	述べる	ga	richo	inter	0	3	1	richo
+p367-ga	p367	s114	11	生きている	生きる	ga	richo	dep	0	0	1	richo
+p369-ga	p369	s115	12	命じて	命じる	ga	ensan	intra	0	0	0	
+p369-ni	p369	s115	12	命じて	命じる	ni	tomomawari	dep	0	0	0	
+p370-ga	p370	s115	12	書きとらせた	書きとら	ga	ensan	dep	0	0	0	
+p370-ni	p370	s115	12	書きとらせた	書きとら	ni	tomomawari	intra	0	0	0	
+p371-ga	p371	s116	12	言う	言う	ga	richo	intra	0	0	0	
+p378-ga	p378	s118	17	忘れ	忘れる	ga	tomomawari	intra	0	0	0	
+p379-ga	p379	s118	17	粛然として	粛然たる	ga	tomomawari	intra	0	0	0	
+p380-ga	p380	s118	17	嘆じた	嘆ずる	ga	tomomawari	dep	0	0	0	
+p381-ga	p381	s119	17	続ける	続ける	ga	richo	intra	0	0	0	
+p383-ni	p383	s120	18	判らぬと	判る	ni	richo	inter	0	1	1	richo
+p384-ga	p384	s120	18	言ったが	言う	ga	richo	inter	0	1	1	richo
+p384-ni	p384	s120	18	言ったが	言う	ni	ensan	inter	0	5	1	richo
+p386-ga	p386	s120	18	思い当る	思い当る	ga	richo	inter	0	1	1	richo
+p388-ga	p388	s121	18	人間であった	人間	ga	richo	intra	0	2	1	richo
+p389-ga	p389	s121	18	避けた	避ける	ga	richo	dep	0	0	1	richo
+p390-ga	p390	s122	18	倨傲だ	倨傲だ	ga	richo	intra	0	0	1	richo
+p391-ga	p391	s122	18	尊大だと	尊大だ	ga	richo	intra	0	0	1	richo
+p392-ga	p392	s122	18	いった	いう	ga	unspec_person	exophora	0		1	richo
+p392-wo	p392	s122	18	いった	いう	wo	richo	dep	0	0	1	richo
+p395-ga	p395	s123	18	知らなかった	知る	ga	unspec_person	exophora	0		1	richo
+p396-ga	p396	s124	18	いわれた	いう	ga	richo	dep	0	2	1	richo
+p396-ni	p396	s124	18	いわれた	いう	ni	unspec_person	exophora	0		1	richo
+p397-ga2	p397	s124	18	無かったとは	無い	ga2	richo	dep	0	0	1	richo
+p398-ga	p398	s124	18	云わない	云う	ga	richo	intra	0	0	1	richo
+p400-ga	p400	s125	18	いうべき	いう	ga	richo	inter	0	1	1	richo
+p403-ga	p403	s126	18	成そうと	成す	ga	richo	intra	0	0	1	richo
+p404-ga	p404	s126	18	思いながら	思う	ga	richo	intra	0	0	1	richo
+p405-ga	p405	s126	18	進んで	進む	ga	richo	intra	0	0	1	richo
+p406-ga	p406	s126	18	就いたり	就いる	ga	richo	intra	0	0	1	richo
+p408-ga	p408	s126	18	交って	交る	ga	richo	intra	0	0	1	richo
+p409-ga	p409	s126	18	努めたりする	努める	ga	richo	intra	0	0	1	richo
+p410-ga	p410	s126	18	しなかった	する	ga	richo	dep	0	0	1	richo
+p411-ga	p411	s127	18	伍する	伍する	ga	richo	intra	0	0	1	richo
+p413-ga	p413	s127	18	しなかった	する	ga	richo	dep	0	0	1	richo
+p417-ga	p417	s129	18	非ざる	非ざる	ga	richo	intra	0	0	1	richo
+p418-ga	p418	s129	18	惧れるが	惧れる	ga	richo	intra	0	0	1	richo
+p420-ga	p420	s129	18	刻苦して	刻苦	ga	richo	intra	0	0	1	richo
+p421-ga	p421	s129	18	磨こうとも	磨く	ga	richo	intra	0	0	1	richo
+p422-ga	p422	s129	18	せず又	する	ga	richo	intra	0	0	1	richo
+p424-ga	p424	s129	18	信ずるが	信ずる	ga	richo	intra	0	0	1	richo
+p427-ga	p427	s129	18	伍することも出来なかった	伍する	ga	richo	intra	0	0	1	richo
+p428-ga	p428	s130	18	離れ	離れる	ga	richo	intra	0	0	1	richo
+p429-ga	p429	s130	18	遠ざかり	遠ざかる	ga	richo	dep	0	0	1	richo
+p433-ga	p433	s130	18	飼いふとらせる	飼いふとら	ga	richo	intra	0	0	1	richo
+p435-ga	p435	s131	18	使であり	使	ga	unspec_person	exophora	0		1	richo
+p442-wo	p442	s134	18	損い	損う	wo	richo	dep	0	0	1	richo
+p443-wo	p443	s134	18	苦しめ	苦しめる	wo	saishi	dep	0	0	1	richo
+p448-ga	p448	s135	18	思えば	思う	ga	richo	intra	0	1	1	richo
+p449-ga	p449	s135	18	有っていた	有る	ga	richo	dep	0	0	1	richo
+p450-ga	p450	s135	18	空費して	空費	ga	richo	intra	0	0	1	richo
+p451-ga	p451	s135	18	了った	了う	ga	richo	dep	0	0	1	richo
+p453-ga	p453	s136	18	為さぬには	為す	ga	unspec_person	exophora	0		1	richo
+p456-ga	p456	s136	18	為すには	為す	ga	unspec_person	exophora	0		1	richo
+p459-ga	p459	s136	18	弄しながら	弄する	ga	richo	intra	0	1	1	richo
+p460-ga	p460	s136	18	暴露するかも知れないとの	暴露	ga	richo	intra	0	1	1	richo
+p466-ga	p466	s137	18	才能でありながら	才能	ga	unspec_person	exophora	0		1	richo
+p467-ga	p467	s137	18	磨いたが	磨く	ga	unspec_person	exophora	0		1	richo
+p468-ga	p468	s137	18	堂々たる	堂々たる	ga	unspec_person	exophora	0		1	richo
+p469-ga	p469	s137	18	なった	なる	ga	unspec_person	exophora	0		1	richo
+p470-ga	p470	s137	18	いるのだ	いる	ga	unspec_person	exophora	0		1	richo
+p471-ga	p471	s138	18	成り果てた	成る	ga	richo	intra	0	1	1	richo
+p472-ga2	p472	s138	18	付いた	付く	ga2	richo	dep	0	0	1	richo
+p473-ga	p473	s139	18	思うと	思う	ga	richo	intra	0	1	1	richo
+p475-ga	p475	s139	18	感じる	感じる	ga	richo	dep	0	0	1	richo
+p477-ni	p477	s140	18	出来ない	出来る	ni	richo	dep	0	0	1	richo
+p480-ga	p480	s141	18	作ったにした	作る	ga	richo	dep	0	0	1	richo
+p481-ga	p481	s141	18	発表できよう	発表	ga	richo	intra	0	0	1	richo
+p481-ni	p481	s141	18	発表できよう	発表	ni	unspec_person	exophora	0		1	richo
+p483-ga	p483	s143	18	すればいいのだ	する	ga	richo	inter	0	1	1	richo
+p486-ga	p486	s145	18	堪らなくなる	堪る	ga	richo	dep	0	0	1	richo
+p487-ga	p487	s146	18	上り	上る	ga	richo	intra	0	0	1	richo
+p488-ga	p488	s146	18	向って	向う	ga	richo	intra	0	0	1	richo
+p489-ga	p489	s146	18	吼える	吼える	ga	richo	dep	0	0	1	richo
+p491-ga	p491	s147	18	訴えたいのだ	訴える	ga	richo	inter	0	1	1	richo
+p491-ni	p491	s147	18	訴えたいのだ	訴える	ni	unspec_person	exophora	0		1	richo
+p492-ga	p492	s148	18	向って	向う	ga	richo	intra	0	0	1	richo
+p493-ga	p493	s148	18	咆えた	咆える	ga	richo	dep	0	0	1	richo
+p494-ni	p494	s149	18	分って貰えないかと	分る	ni	unspec_person	exophora	0		1	richo
+p498-ga	p498	s151	18	怒り狂って	怒り狂う	ga	richo	dep	0	0	1	richo
+p499-ga	p499	s151	18	哮っているとしか	哮る	ga	richo	intra	0	0	1	richo
+p501-ga	p501	s152	18	躍り	躍る	ga	richo	intra	0	1	1	richo
+p502-ga	p502	s152	18	伏して	伏する	ga	richo	intra	0	1	1	richo
+p503-ga	p503	s152	18	嘆いても	嘆く	ga	richo	intra	0	1	1	richo
+p504-ga2	p504	s152	18	分ってくれる	分る	ga2	unspec_person	exophora	0		1	richo
+p505-ga2	p505	s152	18	ない	ない	ga2	unspec_person	exophora	0		1	richo
+p506-ga	p506	s153	18	人間だった	人間	ga	richo	intra	0	1	1	richo
+p508-ga	p508	s153	18	理解してくれなかったように	理解	ga	unspec_person	exophora	0		1	richo
+p508-ni	p508	s153	18	理解してくれなかったように	理解	ni	richo	intra	0	0	1	richo
+p515-ga	p515	s157	20	告げねばならぬ	告げる	ga	richo	inter	0	3	0	
+p515-ni	p515	s157	20	告げねばならぬ	告げる	ni	ensan	inter	0	42	0	
+p516-ga	p516	s158	20	酔わねばならぬ	酔う	ga	richo	intra	0	4	0	
+p517-ga	p517	s158	20	還らねばならぬ	還る	ga	richo	intra	0	4	0	
+p519-ga	p519	s158	20	言った	言う	ga	richo	intra	0	0	0	
+p519-ni	p519	s158	20	言った	言う	ni	ensan	inter	0	43	0	
+p520-ga	p520	s159	20	お別れする	別れ	ga	richo	inter	0	1	1	richo
+p521-ga2	p521	s159	20	ある	ある	ga2	richo	inter	0	1	1	richo
+p523-ga	p523	s161	20	いる	いる	ga	saishi	dep	0	0	1	richo
+p525-ga	p525	s162	20	知る	知る	ga	saishi	inter	0	1	1	richo
+p527-ga	p527	s163	20	帰ったら	帰る	ga	ensan	dep	0	0	1	richo
+p528-ga	p528	s163	20	死んだと	死ぬ	ga	richo	dep	0	0	1	richo
+p529-ga	p529	s163	20	告げて貰えないだろうか	告げてる	ga	ensan	intra	0	0	1	richo
+p529-ni	p529	s163	20	告げて貰えないだろうか	告げてる	ni	saishi	dep	0	0	1	richo
+p530-ga	p530	s164	20	明かさないで	明かす	ga	ensan	inter	0	1	1	richo
+p530-ni	p530	s164	20	明かさないで	明かす	ni	saishi	inter	0	1	1	richo
+p531-ga	p531	s164	20	欲しい	欲しい	ga	richo	inter	0	1	1	richo
+p534-ga	p534	s165	20	憐れんで	憐れむ	ga	ensan	inter	0	2	1	richo
+p534-wo	p534	s165	20	憐れんで	憐れむ	wo	saishi	intra	0	0	1	richo
+p535-ga	p535	s165	20	飢凍する	飢凍	ga	saishi	intra	0	0	1	richo
+p537-ga	p537	s165	20	計らって	計らる	ga	ensan	inter	0	2	1	richo
+p538-ga	p538	s165	20	戴けるならば	戴ける	ga	richo	intra	0	2	1	richo
+p538-ni	p538	s165	20	戴けるならば	戴ける	ni	ensan	inter	0	2	1	richo
+p542-ni	p542	s166	21	聞えた	聞える	ni	ensan	inter	0	3	0	
+p543-ga	p543	s167	21	泛べ	泛べ	ga	ensan	intra	0	0	0	
+p544-ga	p544	s167	21	欣んで	欣む	ga	ensan	intra	0	0	0	
+p545-ga	p545	s167	21	副いたい	副う	ga	ensan	intra	0	0	0	
+p545-ni	p545	s167	21	副いたい	副う	ni	richo	intra	0	0	0	
+p546-ga	p546	s167	21	答えた	答える	ga	ensan	dep	0	0	0	
+p546-ni	p546	s167	21	答えた	答える	ni	richo	intra	0	0	0	
+p549-ga	p549	s168	21	言った	言う	ga	richo	intra	0	0	0	
+p549-ni	p549	s168	21	言った	言う	ni	ensan	inter	0	1	0	
+p550-ga	p550	s169	22	人間だったなら	人間	ga	richo	dep	0	0	1	richo
+p551-ga	p551	s170	22	飢え	飢える	ga	saishi	intra	0	5	1	richo
+p552-ga	p552	s170	22	凍えようとする	凍える	ga	saishi	dep	0	5	1	richo
+p554-ga	p554	s170	22	かけているような	かける	ga	richo	intra	0	0	1	richo
+p555-ga	p555	s170	22	男だから	男	ga	richo	intra	0	0	1	richo
+p556-ga	p556	s170	22	堕すのだ	堕す	ga	richo	intra	0	0	1	richo
+p557-ga	p557	s171	23	附加えて	附加えて	ga	richo	intra	0	1	1	richo
+p558-ga	p558	s171	23	言う	言う	ga	richo	intra	0	1	1	richo
+p558-ni	p558	s171	23	言う	言う	ni	ensan	intra	0	4	1	richo
+p559-ga	p559	s171	23	通らないで欲しい	通る	ga	ensan	intra	0	0	1	richo
+p560-ga	p560	s171	23	酔っていて	酔う	ga	richo	dep	0	0	1	richo
+p561-ga	p561	s171	23	認めずに	認める	ga	richo	intra	0	0	1	richo
+p561-wo	p561	s171	23	認めずに	認める	wo	ensan	dep	0	0	1	richo
+p562-ga	p562	s171	23	襲いかかるかも知れないから	襲う	ga	richo	intra	0	0	1	richo
+p562-ni	p562	s171	23	襲いかかるかも知れないから	襲う	ni	ensan	dep	0	0	1	richo
+p563-ga	p563	s172	23	別れてから	別れる	ga	richo_ensan	inter	0	1	1	richo
+p565-ga	p565	s172	23	上ったら	上る	ga	ensan	inter	0	1	1	richo
+p566-ga	p566	s172	23	振りかえって	振りかえる	ga	ensan	inter	0	1	1	richo
+p567-ga	p567	s172	23	見て貰いたい	見る	ga	ensan	inter	0	1	1	richo
+p568-ga	p568	s173	23	掛けよう	掛ける	ga	richo	dep	0	0	1	richo
+p568-ni	p568	s173	23	掛けよう	掛ける	ni	ensan	inter	0	2	1	richo
+p569-ga	p569	s174	23	誇ろうとしてではない	誇る	ga	richo	inter	0	1	1	richo
+p571-ga	p571	s175	23	示して	示す	ga	richo	intra	0	0	1	richo
+p571-ni	p571	s175	23	示して	示す	ni	ensan	intra	0	4	1	richo
+p572-ga	p572	s175	23	過ぎて	過ぎる	ga	ensan	intra	0	4	1	richo
+p573-ga	p573	s175	23	会おうとの	会う	ga	ensan	intra	0	4	1	richo
+p573-ni	p573	s175	23	会おうとの	会う	ni	richo	dep	0	0	1	richo
+p574-ga	p574	s175	23	起させない	起す	ga	richo	intra	0	0	1	richo
+p574-ni	p574	s175	23	起させない	起す	ni	ensan	dep	0	0	1	richo
+p576-ga	p576	s176	24	向って	向う	ga	ensan	intra	0	0	0	
+p578-ga	p578	s176	24	述べ	述べる	ga	ensan	intra	0	0	0	
+p578-ni	p578	s176	24	述べ	述べる	ni	richo	inter	0	1	0	
+p579-ga	p579	s176	24	上った	上る	ga	ensan	dep	0	0	0	
+p580-ga	p580	s177	24	堪え得ざるが	堪える	ga	richo	inter	0	2	0	
+p582-ga	p582	s178	24	振返りながら	振返る	ga	ensan	intra	0	0	0	
+p584-ga	p584	s178	24	出発した	出発	ga	ensan	dep	0	0	0	
+p586-ga	p586	s179	25	ついた	つく	ga	tomomawari	dep	0	0	0	
+p587-ga	p587	s179	25	言われた	言う	ga	tomomawari	intra	0	0	0	
+p587-ni	p587	s179	25	言われた	言う	ni	richo	inter	0	4	0	
+p588-ga	p588	s179	25	振返って	振返る	ga	tomomawari	intra	0	0	0	
+p589-ga	p589	s179	25	眺めた	眺める	ga	tomomawari	dep	0	0	0	
+p590-ga	p590	s180	25	躍り出た	躍り出る	ga	richo	dep	0	0	0	
+p591-ga	p591	s180	25	見た	見る	ga	tomomawari	dep	0	0	0	
+p594-ga	p594	s181	25	仰いで	仰ぐ	ga	richo	intra	0	0	0	
+p595-ga	p595	s181	25	咆哮したかと	咆哮	ga	richo	intra	0	0	0	
+p597-ga	p597	s181	25	躍り入って	躍り入って	ga	richo	intra	0	0	0	
+p598-ga	p598	s181	25	見なかった	見る	ga	tomomawari	inter	0	1	0	
+b1-no	b1	s6	1	容貌も	容貌	no	richo	dep	0	0	0	
+b2-no	b2	s7	1	衣食の	衣食	no	saishi	dep	0	0	0	
+b3-no	b3	s8	1	詩業に	詩業	no	richo	dep	0	0	0	
+b4-no	b4	s9	1	下命を	下命	no	douhai	dep	0	0	0	
+b5-no	b5	s9	1	自尊心を	自尊心	no	richo	dep	0	0	0	
+b6-no	b6	s19	2	言葉を	言葉	no	ekiri	dep	0	0	0	
+b7-no	b7	s23	2	声に	声	no	richo	dep	0	0	0	
+b8-no	b8	s25	2	声は	声	no	richo	dep	0	0	1	ensan
+b9-no	b9	s27	2	性格が	性格	no	ensan	dep	0	0	0	
+b10-no	b10	s27	2	性情と	性情	no	richo	dep	0	0	0	
+b11-no	b11	s34	4	声が	声	no	richo	dep	0	0	0	
+b12-no	b12	s36	4	前に	前	no	ensan	dep	0	0	1	richo
+b13-no	b13	s39	4	友	友	no	ensan	dep	0	0	1	richo
+b14-no	b14	s42	5	消息	消息	no	richo	dep	0	0	0	
+b15-no	b15	s42	5	祝辞	祝辞	no	richo	intra	0	0	0	
+b16-no	b16	s43	5	語調で	語調	no	richo_ensan	dep	0	0	0	
+b17-no	b17	s63	6	中の	中	no	richo	dep	0	0	1	richo
+b18-no	b18	s64	6	中の	中	no	richo	dep	0	0	1	richo
+b19-no	b19	s64	6	口は	口	no	richo	dep	0	0	1	richo
+b20-no	b20	s67	6	心が	心	no	richo	dep	0	0	1	richo
+b21-no	b21	s69	6	心で	心	no	richo	dep	0	0	1	richo
+b22-no	b22	s69	6	行の	行	no	richo	dep	0	0	1	richo
+b23-no	b23	s69	6	運命を	運命	no	richo	dep	0	0	1	richo
+b24-no	b24	s73	6	中の	中	no	richo	dep	0	0	1	richo
+b25-no	b25	s73	6	心は	心	no	richo	dep	0	0	1	richo
+b26-no	b26	s75	6	過去を	過去	no	richo	dep	0	0	1	richo
+b27-no	b27	s79	6	中の	中	no	richo	dep	0	0	1	richo
+b28-no	b28	s79	6	心が	心	no	richo	dep	0	0	1	richo
+b29-no	b29	s80	6	中の	中	no	richo	dep	0	0	1	richo
+b30-no	b30	s100	9	声は	声	no	richo	dep	0	0	0	
+b31-no	b31	s105	10	声は	声	no	richo	dep	0	0	0	
+b32-no	b32	s106	11	詩集が	詩集	no	richo	dep	0	0	1	richo
+b33-no	b33	s110	11	癖を	癖	no	richo	dep	0	0	0	
+b34-no	b34	s116	12	詩に	詩	no	richo	dep	0	0	0	
+b35-no	b35	s119	17	声は	声	no	richo	dep	0	0	0	
+b36-no	b36	s129	18	珠に	珠	no	richo	dep	0	0	1	richo
+b37-no	b37	s129	18	珠なるべきを	珠	no	richo	dep	0	0	1	richo
+b38-no	b38	s130	18	内	内	no	richo	dep	0	0	1	richo
+b39-no	b39	s132	18	場合	場合	no	richo	dep	0	0	1	richo
+b40-no	b40	s134	18	外形を	外形	no	richo	dep	0	0	1	richo
+b41-no	b41	s135	18	才能を	才能	no	richo	intra	0	0	1	richo
+b42-no	b42	s136	18	凡てだったのだ	凡て	no	richo	dep	0	0	1	richo
+b43-no	b43	s144	18	空費された	空費	no	richo	dep	0	0	1	richo
+b44-no	b44	s150	18	声を	声	no	richo	dep	0	0	1	richo
+b45-no	b45	s152	18	気持を	気持	no	richo	dep	0	0	1	richo
+b46-no	b46	s153	18	内心を	内心	no	richo	intra	0	0	1	richo
+b47-no	b47	s154	18	毛皮の	毛皮	no	richo	dep	0	0	1	richo
+b48-no	b48	s158	20	声が	声	no	richo	dep	0	0	0	
+b49-no	b49	s160	20	ことだ	こと	no	saishi	intra	0	0	1	richo
+b50-no	b50	s162	20	運命に	運命	no	richo	dep	0	0	1	richo
+b51-no	b51	s165	20	孤弱を	孤弱	no	saishi	dep	0	0	1	richo
+b52-no	b52	s168	21	声は	声	no	richo	dep	0	0	0	
+b53-no	b53	s170	22	ことよりも	こと	no	saishi	dep	0	0	1	richo
+b54-no	b54	s170	22	詩業の	詩業	no	richo	dep	0	0	1	richo
+b55-no	b55	s181	25	姿を	姿	no	richo	dep	0	0	0	

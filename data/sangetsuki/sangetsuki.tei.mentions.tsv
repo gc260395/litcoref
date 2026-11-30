@@ -1,0 +1,186 @@
+mid	sid	para	text	entity	type	subtype	feature	in_quote	speaker
+m1	s1	1	李徴	richo	name			0	
+m2	s1	1	自ら	richo	np			0	
+m3	s5	1	李徴	richo	name			0	
+m4	s6	1	その	richo	pron	dem		0	
+m5	s7	1	妻子	saishi	np			0	
+m6	s8	1	己	richo	pron	refl		0	
+m7	s9	1	同輩	douhai	np			0	
+m8	s9	1	彼	richo	pron	3rd		0	
+m9	s9	1	その連中	douhai	np			0	
+m10	s9	1	李徴	richo	name			0	
+m11	s10	1	彼	richo	pron	3rd		0	
+m12	s13	1	彼	richo	pron	3rd		0	
+m13	s15	1	李徴	richo	name			0	
+m14	s16	2	陳郡の袁傪という者	ensan	name			0	
+m15	s17	2	駅吏	ekiri	np			0	
+m16	s17	2	人喰虎	richo	np		transformed	0	
+m17	s19	2	袁傪	ensan	name			0	
+m18	s19	2	供廻りの多勢な	tomomawari	np			0	
+m19	s19	2	駅吏	ekiri	np			0	
+m20	s20	2	一匹の猛虎	richo	np		transformed	0	
+m21	s21	2	虎	richo	np		transformed	0	
+m22	s21	2	袁傪	ensan	name			0	
+m23	s23	2	その	richo	pron	dem	transformed	0	
+m24	s23	2	袁傪	ensan	name			0	
+m25	s24	2	彼	ensan	pron	3rd		0	
+m26	s25	2	その	richo	pron	dem	transformed	1	ensan
+m27	s25	2	我が	ensan	pron	1st		1	ensan
+m28	s25	2	友	richo	np			1	ensan
+m29	s25	2	李徴子	richo	name			1	ensan
+m30	s26	2	袁傪	ensan	name			0	
+m31	s26	2	李徴	richo	name			0	
+m32	s26	2	李徴	richo	name			0	
+m33	s27	2	袁傪	ensan	name			0	
+m34	s27	2	李徴	richo	name			0	
+m35	s30	3	声	richo	np		metonymy	0	
+m36	s31	3	自分	richo	pron	1st		1	richo
+m37	s31	3	隴西の李徴	richo	name			1	richo
+m38	s32	4	袁傪	ensan	name			0	
+m39	s34	4	李徴	richo	name			0	
+m40	s35	4	自分	richo	pron	1st		1	richo
+m41	s36	4	故人	ensan	np			1	richo
+m42	s37	4	自分	richo	pron	1st		1	richo
+m43	s37	4	君	ensan	pron	2nd		1	richo
+m44	s38	4	故人	ensan	np			1	richo
+m45	s39	4	我が	richo	pron	1st		1	richo
+m46	s39	4	君	ensan	pron	2nd		1	richo
+m47	s39	4	友	richo	np			1	richo
+m48	s39	4	李徴	richo	name			1	richo
+m49	s39	4	この自分	richo	pron	3rd		1	richo
+m50	s40	5	袁傪	ensan	name			0	
+m51	s41	5	彼	ensan	pron	3rd		0	
+m52	s41	5	部下	tomomawari	np			0	
+m53	s41	5	自分	ensan	pron	1st		0	
+m54	s42	5	旧友	richo	np			0	
+m55	s42	5	袁傪	ensan	name			0	
+m56	s42	5	対する李	richo	name			0	
+m57	s43	5	者同志	richo_ensan	np			0	
+m58	s43	5	袁傪	ensan	name			0	
+m59	s43	5	李徴	richo	name			0	
+m60	s44	5	声	richo	np		metonymy	0	
+m61	s45	6	自分	richo	pron	1st		1	richo
+m62	s45	6	我が	richo	pron	1st		1	richo
+m63	s46	6	自分	richo	pron	1st		1	richo
+m64	s47	6	自分	richo	pron	1st		1	richo
+m65	s48	6	自分	richo	pron	1st		1	richo
+m66	s52	6	自分	richo	pron	1st		1	richo
+m67	s54	6	自分	richo	pron	1st		1	richo
+m68	s55	6	自分	richo	pron	1st		1	richo
+m69	s60	6	我々	richo	pron	1st		1	richo
+m70	s61	6	我々	richo	pron	refl		1	richo
+m71	s62	6	自分	richo	pron	1st		1	richo
+m72	s63	6	自分	richo	pron	1st		1	richo
+m73	s63	6	人間	richo	np		human	1	richo
+m74	s64	6	自分	richo	pron	1st		1	richo
+m75	s64	6	人間	richo	np		human	1	richo
+m76	s64	6	自分	richo	pron	1st		1	richo
+m77	s67	6	人間	richo	np		human	1	richo
+m78	s69	6	その人間	richo	np		human	1	richo
+m79	s69	6	虎	richo	np		transformed	1	richo
+m80	s69	6	己	richo	pron	1st		1	richo
+m81	s69	6	己	richo	pron	1st		1	richo
+m82	s71	6	己	richo	pron	1st		1	richo
+m83	s73	6	己	richo	pron	1st		1	richo
+m84	s73	6	人間	richo	np			1	richo
+m85	s75	6	己	richo	pron	1st		1	richo
+m86	s75	6	自分	richo	pron	refl		1	richo
+m87	s75	6	君	ensan	pron	2nd		1	richo
+m88	s75	6	故人	ensan	np			1	richo
+m89	s75	6	君	ensan	pron	2nd		1	richo
+m90	s79	6	己	richo	pron	1st		1	richo
+m91	s79	6	人間	richo	np			1	richo
+m92	s79	6	己	richo	pron	1st		1	richo
+m93	s80	6	己	richo	pron	1st		1	richo
+m94	s80	6	人間	richo	np		human	1	richo
+m95	s82	6	己	richo	pron	1st		1	richo
+m96	s85	6	己	richo	pron	1st		1	richo
+m97	s87	6	己	richo	pron	1st		1	richo
+m98	s88	7	袁傪	ensan	name			0	
+m99	s89	7	声	richo	np		metonymy	0	
+m100	s91	8	自分	richo	pron	1st		1	richo
+m101	s96	8	我が	richo	pron	1st		1	richo
+m102	s98	8	自分	richo	pron	1st		1	richo
+m103	s99	9	袁傪	ensan	name			0	
+m104	s99	9	部下	tomomawari	np			0	
+m105	s99	9	声	richo	np		metonymy	0	
+m106	s100	9	李徴	richo	name			0	
+m107	s102	9	袁傪	ensan	name			0	
+m108	s105	10	李徴	richo	name			0	
+m109	s105	10	自ら	richo	name			0	
+m110	s106	11	己	richo	pron	1st		1	richo
+m111	s106	11	己	richo	pron	1st		1	richo
+m112	s109	11	男	richo	np			1	richo
+m113	s110	11	袁傪	ensan	name			0	
+m114	s110	11	李徴	richo	name			0	
+m115	s114	11	この虎	richo	np		transformed	1	richo
+m116	s114	11	李徴	richo	name			1	richo
+m117	s115	12	袁傪	ensan	name			0	
+m118	s115	12	下吏	tomomawari	np			0	
+m119	s116	12	その	richo	pron	dem		0	
+m120	s118	17	人々	tomomawari	np			0	
+m121	s118	17	この詩人	richo	np			0	
+m122	s119	17	李徴	richo	name			0	
+m123	s121	18	己	richo	pron	1st		1	richo
+m124	s122	18	己	richo	pron	1st		1	richo
+m125	s124	18	自分	richo	pron	refl		1	richo
+m126	s126	18	己	richo	pron	1st		1	richo
+m127	s127	18	己	richo	pron	1st		1	richo
+m128	s128	18	我が	richo	pron	1st		1	richo
+m129	s129	18	己	richo	pron	1st		1	richo
+m130	s129	18	己	richo	pron	1st		1	richo
+m131	s130	18	己	richo	pron	1st		1	richo
+m132	s130	18	己	richo	pron	1st		1	richo
+m133	s132	18	己	richo	pron	1st		1	richo
+m134	s134	18	己	richo	pron	1st		1	richo
+m135	s134	18	妻子	saishi	np			1	richo
+m136	s134	18	己	richo	pron	1st		1	richo
+m137	s135	18	己	richo	pron	1st		1	richo
+m138	s135	18	己	richo	pron	1st		1	richo
+m139	s136	18	己	richo	pron	1st		1	richo
+m140	s137	18	己	richo	pron	1st		1	richo
+m141	s138	18	己	richo	pron	1st		1	richo
+m142	s139	18	己	richo	pron	1st		1	richo
+m143	s140	18	己	richo	pron	1st		1	richo
+m144	s141	18	己	richo	pron	1st		1	richo
+m145	s142	18	己	richo	pron	1st		1	richo
+m146	s144	18	己	richo	pron	1st		1	richo
+m147	s145	18	己	richo	pron	1st		1	richo
+m148	s146	18	己	richo	pron	1st		1	richo
+m149	s148	18	己	richo	pron	1st		1	richo
+m150	s150	18	己	richo	pron	1st		1	richo
+m151	s151	18	一匹の虎	richo	np		transformed	1	richo
+m152	s152	18	己	richo	pron	1st		1	richo
+m153	s153	18	己	richo	pron	1st		1	richo
+m154	s154	18	己	richo	pron	1st		1	richo
+m155	s158	20	李徴	richo	name			0	
+m156	s160	20	は	richo	pron	1st		1	richo
+m157	s160	20	我が	saishi	np			1	richo
+m158	s161	20	彼等	saishi	pron	3rd		1	richo
+m159	s162	20	己	richo	pron	1st		1	richo
+m160	s163	20	君	ensan	pron	2nd		1	richo
+m161	s163	20	己	richo	pron	1st		1	richo
+m162	s163	20	彼等	saishi	pron	3rd		1	richo
+m163	s165	20	彼等	saishi	pron	3rd		1	richo
+m164	s165	20	自分	richo	pron	refl		1	richo
+m165	s167	21	袁	ensan	name			0	
+m166	s167	21	李徴	richo	name			0	
+m167	s168	21	李徴	richo	name			0	
+m168	s169	22	己	richo	pron	1st		1	richo
+m169	s170	22	妻子	saishi	np			1	richo
+m170	s170	22	己	richo	pron	1st		1	richo
+m171	s171	23	袁傪	ensan	name			1	richo
+m172	s171	23	自分	richo	pron	1st		1	richo
+m173	s171	23	故人	ensan	np			1	richo
+m174	s173	23	自分	richo	pron	1st		1	richo
+m175	s175	23	我が	richo	pron	1st		1	richo
+m176	s175	23	自分	richo	pron	refl		1	richo
+m177	s175	23	君	ensan	pron	2nd		1	richo
+m178	s176	24	袁傪	ensan	name			0	
+m179	s178	24	袁傪	ensan	name			0	
+m180	s179	25	一行	tomomawari	np			0	
+m181	s179	25	彼等	tomomawari	pron	3rd		0	
+m182	s180	25	一匹の虎	richo	np		transformed	0	
+m183	s180	25	彼等	tomomawari	pron	3rd		0	
+m184	s181	25	虎	richo	np		transformed	0	
+m185	s181	25	その	richo	pron	dem	transformed	0	
