@@ -1,0 +1,480 @@
+key	pid	sid	para	predicate	lemma	case	entity	category	overridden	dist_sent	in_quote	speaker
+p1-ga	p1	s1	1	積み果てつ	積む	ga	unspec_person	exophora	0		0	
+p5-ga	p5	s3	1	集い来る	集う	ga	karuta-nakama	dep	0		0	
+p6-ga	p6	s3	1	宿りて	宿りて	ga	karuta-nakama	dep	0	0	0	
+p7-ga	p7	s3	1	残れるは	残れる	ga	oota-toyotarou	intra	0		0	
+p8-ga	p8	s3	1	なれば	なる	ga	oota-toyotarou	dep	0	0	0	
+p10-ga	p10	s4	1	こうむり	こうむり	ga	oota-toyotarou	inter	0	1	0	
+p11-ga	p11	s4	1	来し	来る	ga	oota-toyotarou	inter	0	1	0	
+p13-ga	p13	s4	1	見る	見る	ga	oota-toyotarou	inter	0	1	0	
+p14-ga	p14	s4	1	聞く	聞く	ga	oota-toyotarou	inter	0	1	0	
+p17-ga	p17	s4	1	任せて	任せる	ga	oota-toyotarou	inter	0	1	0	
+p18-ga	p18	s4	1	書きしるしつる	書く	ga	oota-toyotarou	inter	0	1	0	
+p20-ga	p20	s4	1	かなしけん	かなし	ga	oota-toyotarou	inter	0	1	0	
+p22-ni	p22	s4	1	もてはやされし	もてはやす	ni	unspec_person	exophora	0		0	
+p25-ga	p25	s4	1	おもえば	おもう	ga	oota-toyotarou	inter	0	1	0	
+p30-ga	p30	s4	1	見けん	見けんる	ga	unspec_person	exophora	0		0	
+p31-ga	p31	s5	1	上りし	上る	ga	oota-toyotarou	inter	0	2	0	
+p32-ga	p32	s5	1	買いし	買う	ga	oota-toyotarou	inter	0	2	0	
+p34-ga	p34	s5	1	物学び	物学び	ga	oota-toyotarou	inter	0	2	0	
+p36-ga	p36	s5	1	養い得たりけん	養う	ga	oota-toyotarou	inter	0	2	0	
+p41-ga	p41	s6	2	還る	還る	ga	oota-toyotarou	dep	0	3	0	
+p42-ga	p42	s6	2	航せし昔の	航	ga	oota-toyotarou	intra	0	0	0	
+p43-ga	p43	s6	2	ならず	なる	ga	oota-toyotarou	dep	0	0	0	
+p44-ga	p44	s6	2	飽き足らぬ	飽きる	ga	oota-toyotarou	intra	0	0	0	
+p46-ga	p46	s6	2	知りたり	知る	ga	oota-toyotarou	intra	0	0	0	
+p50-ga	p50	s7	2	悟り得たり	悟り	ga	oota-toyotarou	intra	0	0	0	
+p51-ga	p51	s8	2	写して	写す	ga	oota-toyotarou	intra	0	0	0	
+p52-ga	p52	s8	2	見せん	見せる	ga	oota-toyotarou	intra	0	0	0	
+p52-ni	p52	s8	2	見せん	見せる	ni	unspec_person	exophora	0		0	
+p57-ga	p57	s10	3	出でてより	出で	ga	oota-toyotarou	inter	0	2	0	
+p60-ga	p60	s11	3	結びて	結びて	ga	oota-toyotarou	inter	0	3	0	
+p61-ga	p61	s11	3	慰めあうが	慰める	ga	oota-toyotarou	inter	0	3	0	
+p64-ga	p64	s11	3	ことよせて	ことよせる	ga	oota-toyotarou	inter	0	3	0	
+p65-ga	p65	s11	3	籠りて	籠りて	ga	oota-toyotarou	inter	0	3	0	
+p66-ga	p66	s11	3	物言う	物言う	ga	oota-toyotarou	inter	0	3	0	
+p66-ni	p66	s11	3	物言う	物言う	ni	doukyou-no-hitobito	dep	0	0	0	
+p69-ga	p69	s11	3	悩ましたればなり	悩む	ga	oota-toyotarou	inter	0	3	0	
+p72-ni	p72	s12	3	見せず	見せる	ni	oota-toyotarou	intra	0	4	0	
+p73-ni	p73	s12	3	留めさせず	留める	ni	oota-toyotarou	intra	0	4	0	
+p74-ga	p74	s12	3	いとい	いとう	ga	oota-toyotarou	intra	0	4	0	
+p75-ga	p75	s12	3	はかなみて	はかなみる	ga	oota-toyotarou	intra	0	4	0	
+p78-ni	p78	s12	3	負わせ	負う	ni	oota-toyotarou	intra	0	4	0	
+p81-ga	p81	s12	3	文読	文読	ga	oota-toyotarou	intra	0	4	0	
+p83-ga	p83	s12	3	物見る	物見る	ga	oota-toyotarou	intra	0	4	0	
+p88-ni	p88	s12	3	喚び起こして	喚び起こす	ni	oota-toyotarou	intra	0	4	0	
+p91-ga	p91	s13	3	銷せん	銷せる	ga	oota-toyotarou	inter	0	1	0	
+p93-ga	p93	s14	3	詠じ	詠じ	ga	oota-toyotarou	inter	0	2	0	
+p94-ga	p94	s14	3	よめる	よめる	ga	oota-toyotarou	inter	0	2	0	
+p100-ga	p100	s15	3	思えど	思える	ga	oota-toyotarou	inter	0	3	0	
+p101-ga	p101	s15	3	なし	なし	ga	unspec_person	exophora	0		0	
+p102-ga	p102	s15	3	来て	来る	ga	boudo	dep	0	0	0	
+p103-ga	p103	s15	3	ひねるには	ひねる	ga	boudo	intra	0	0	0	
+p105-ga	p105	s15	3	綴りてみん	綴り	ga	oota-toyotarou	inter	0	3	0	
+p106-ga	p106	s16	4	幼き	幼きい	ga	oota-toyotarou	intra	0	0	0	
+p108-ga	p108	s16	4	受けし	受ける	ga	oota-toyotarou	intra	0	0	0	
+p112-ga	p112	s16	4	喪いつれど	喪う	ga	oota-toyotarou	dep	0	0	0	
+p112-wo	p112	s16	4	喪いつれど	喪う	wo	chichi	dep	0	0	0	
+p115-ga	p115	s16	4	ありし	ある	ga	oota-toyotarou	intra	0	0	0	
+p116-ga	p116	s16	4	出でて	出でる	ga	oota-toyotarou	intra	0	0	0	
+p117-ga	p117	s16	4	通いし	通う	ga	oota-toyotarou	intra	0	0	0	
+p118-ga	p118	s16	4	入りし	入る	ga	oota-toyotarou	intra	0	0	0	
+p122-ga	p122	s16	4	なして	なす	ga	haha	intra	0		0	
+p122-wo	p122	s16	4	なして	なす	wo	oota-toyotarou	intra	0	0	0	
+p123-ga	p123	s16	4	渡る	渡る	ga	haha	dep	0		0	
+p125-ga	p125	s17	4	受けて	受ける	ga	oota-toyotarou	intra	0	1	0	
+p128-ga	p128	s17	4	言われ	言う	ga	oota-toyotarou	intra	0	1	0	
+p128-ni	p128	s17	4	言われ	言う	ni	unspec_person	exophora	0		0	
+p129-ga	p129	s17	4	出仕して	出仕	ga	oota-toyotarou	intra	0	1	0	
+p130-ga	p130	s17	4	呼び迎え	呼び迎え	ga	oota-toyotarou	intra	0	1	0	
+p130-wo	p130	s17	4	呼び迎え	呼び迎え	wo	haha	dep	0	0	0	
+p132-ga	p132	s17	4	送る	送る	ga	oota-toyotarou	intra	0	1	0	
+p133-ga	p133	s17	4	覚え	覚え	ga	kanchou	dep	0	0	0	
+p134-ga	p134	s17	4	洋行して	洋行	ga	oota-toyotarou	intra	0	1	0	
+p135-ga	p135	s17	4	取り調べよとの	取り調べよ	ga	oota-toyotarou	intra	0	1	0	
+p136-ga	p136	s17	4	受け	受ける	ga	oota-toyotarou	intra	0	1	0	
+p136-ni	p136	s17	4	受け	受ける	ni	kanchou	intra	0	0	0	
+p137-ga	p137	s17	4	成さんも	成さん	ga	oota-toyotarou	intra	0	0	0	
+p138-ga	p138	s17	4	興さんも	興さん	ga	oota-toyotarou	dep	0	0	0	
+p139-ga	p139	s17	4	おもう	おもう	ga	oota-toyotarou	intra	0	0	0	
+p142-ga	p142	s17	4	踰えし	踰える	ga	haha	intra	0	0	0	
+p143-ga	p143	s17	4	別るるをも	別るる	ga	oota-toyotarou	intra	0	0	0	
+p143-ni	p143	s17	4	別るるをも	別るる	ni	haha	dep	0	0	0	
+p146-ga	p146	s17	4	思わず	思う	ga	oota-toyotarou	intra	0	0	0	
+p147-ga	p147	s17	4	離れて	離れる	ga	oota-toyotarou	intra	0	0	0	
+p148-ga	p148	s17	4	来ぬ	来る	ga	oota-toyotarou	intra	0	0	0	
+p150-ga	p150	s18	5	持ちて	持ちて	ga	oota-toyotarou	intra	0	0	0	
+p151-ga	p151	s18	5	立てり	立てりる	ga	oota-toyotarou	dep	0	0	0	
+p158-ga	p158	s21	5	来て	来る	ga	oota-toyotarou	inter	0	1	0	
+p160-ga	p160	s21	5	行く	行く	ga	shijo	dep	0		0	
+p161-wo	p161	s21	5	見よ	見よる	wo	shijo	dep	0	0	0	
+p162-ga	p162	s22	5	聳えたる	聳える	ga	shikan	dep	0		0	
+p164-ga	p164	s22	5	倚りたもう	倚る	ga	shikan	intra	0	0	0	
+p166-ga	p166	s22	5	飾り成したる	飾り	ga	shikan	intra	0	0	0	
+p167-ga	p167	s22	5	なしたる	なす	ga	shikan	intra	0	0	0	
+p168-ga	p168	s22	5	粧いしたる	粧い	ga	otome	intra	0	0	0	
+p174-ni	p174	s22	5	聞かせて	聞く	ni	oota-toyotarou	inter	0	2	0	
+p178-ga	p178	s22	5	望めば	望めば	ga	oota-toyotarou	inter	0	2	0	
+p183-ga	p183	s22	5	来しものの	来し	ga	oota-toyotarou	inter	0	2	0	
+p186-ga	p186	s23	5	遊びても	遊びて	ga	oota-toyotarou	intra	0	0	0	
+p187-ga	p187	s23	5	動かさじの	動かさじ	ga	oota-toyotarou	intra	0	0	0	
+p189-ga2	p189	s23	5	ありて	ありて	ga2	oota-toyotarou	intra	0	0	0	
+p190-wo	p190	s23	5	襲う	襲う	wo	oota-toyotarou	dep	0	0	0	
+p191-ga	p191	s23	5	遮り留めたりき	遮り留め	ga	oota-toyotarou	intra	0	0	0	
+p192-ga	p192	s24	6	引き鳴らして	引き鳴らす	ga	oota-toyotarou	dep	0	0	0	
+p193-ga	p193	s24	6	通じ	通ずる	ga	oota-toyotarou	intra	0	0	0	
+p193-ni	p193	s24	6	通じ	通ずる	ni	kanin	intra	0		0	
+p194-ga	p194	s24	6	出だして	出だす	ga	oota-toyotarou	intra	0	0	0	
+p194-ni	p194	s24	6	出だして	出だす	ni	kanin	intra	0		0	
+p195-ga	p195	s24	6	告げし	告げる	ga	oota-toyotarou	intra	0	0	0	
+p195-ni	p195	s24	6	告げし	告げる	ni	kanin	dep	0		0	
+p197-ga	p197	s24	6	迎え	迎える	ga	kanin	dep	0	0	0	
+p197-wo	p197	s24	6	迎え	迎える	wo	oota-toyotarou	dep	0	0	0	
+p201-ga	p201	s24	6	教え	教える	ga	kanin	intra	0	0	0	
+p201-ni	p201	s24	6	教え	教える	ni	oota-toyotarou	intra	0	0	0	
+p202-ga	p202	s24	6	伝えもせんと	伝える	ga	kanin	intra	0	0	0	
+p202-ni	p202	s24	6	伝えもせんと	伝える	ni	oota-toyotarou	intra	0	0	0	
+p203-ga	p203	s24	6	約しき	約しき	ga	kanin	intra	0	0	0	
+p203-ni	p203	s24	6	約しき	約しき	ni	oota-toyotarou	intra	0	0	0	
+p205-ga	p205	s25	6	学びし	学ぶ	ga	oota-toyotarou	intra	0	0	0	
+p207-ga	p207	s26	6	見し	見る	ga	kanin	intra	0	0	0	
+p207-wo	p207	s26	6	見し	見る	wo	oota-toyotarou	dep	0	0	0	
+p208-ga	p208	s26	6	学び得つると	学ぶ	ga	oota-toyotarou	intra	0	0	0	
+p209-ga	p209	s26	6	問わぬ	問う	ga	kanin	intra	0	0	0	
+p209-ni	p209	s26	6	問わぬ	問う	ni	oota-toyotarou	intra	0	0	0	
+p211-ga	p211	s27	7	ば得たりければ	得る	ga	oota-toyotarou	inter	0	1	0	
+p211-ni	p211	s27	7	ば得たりければ	得る	ni	unspec_person	exophora	0		0	
+p212-ga	p212	s27	7	入りて	入りる	ga	oota-toyotarou	inter	0	1	0	
+p213-ga	p213	s27	7	修めんと	修める	ga	oota-toyotarou	inter	0	1	0	
+p214-ga	p214	s27	7	記させつ	記す	ga	oota-toyotarou	inter	0	1	0	
+p214-ni	p214	s27	7	記させつ	記す	ni	unspec_person	exophora	0		0	
+p219-ga	p219	s28	8	作りて	作りて	ga	oota-toyotarou	inter	0	2	0	
+p220-ga	p220	s28	8	送り	送る	ga	oota-toyotarou	inter	0	2	0	
+p222-ga	p222	s28	8	写し留めて	写し留める	ga	oota-toyotarou	inter	0	2	0	
+p223-ga	p223	s28	8	かなし	かなす	ga	oota-toyotarou	inter	0	2	0	
+p225-ga	p225	s29	8	思い計りしがごとく	思い計り	ga	oota-toyotarou	inter	0	3	0	
+p229-ga	p229	s29	8	心迷いながらも	心迷う	ga	oota-toyotarou	inter	0	3	0	
+p230-ga	p230	s29	8	列なる	列なる	ga	oota-toyotarou	inter	0	3	0	
+p231-ga	p231	s29	8	おもい定めて	おもう	ga	oota-toyotarou	inter	0	3	0	
+p232-ga	p232	s29	8	収め	収める	ga	oota-toyotarou	inter	0	3	0	
+p233-ga	p233	s29	8	往きて	往きて	ga	oota-toyotarou	inter	0	3	0	
+p234-ga	p234	s29	8	聴きつ	聴く	ga	oota-toyotarou	inter	0	3	0	
+p234-ni	p234	s29	8	聴きつ	聴く	ni	houka	intra	0	0	0	
+p241-ga	p241	s30	9	守り	守る	ga	oota-toyotarou	intra	0	0	0	
+p242-ga	p242	s30	9	従い	従う	ga	oota-toyotarou	intra	0	0	0	
+p242-ni	p242	s30	9	従い	従う	ni	haha	intra	0	0	0	
+p243-ga	p243	s30	9	褒むるが	褒むる	ga	unspec_person	exophora	0		0	
+p243-wo	p243	s30	9	褒むるが	褒むる	wo	oota-toyotarou	intra	0	0	0	
+p244-ga	p244	s30	9	怠らず	怠る	ga	oota-toyotarou	intra	0	0	0	
+p245-ga	p245	s30	9	学びし	学び	ga	oota-toyotarou	intra	0	0	0	
+p246-ga	p246	s30	9	善き	善い	ga	oota-toyotarou	dep	0	0	0	
+p247-ga	p247	s30	9	得たりと	得る	ga	kanchou	intra	0	0	0	
+p247-wo	p247	s30	9	得たりと	得る	wo	oota-toyotarou	dep	0	0	0	
+p248-ga	p248	s30	9	奨ますが	奨ます	ga	kanchou	intra	0	0	0	
+p252-ga	p252	s30	9	なりて	なりて	ga	oota-toyotarou	intra	0	0	0	
+p253-ga	p253	s30	9	悟らざりしが	悟る	ga	oota-toyotarou	dep	0	0	0	
+p254-ga	p254	s30	9	なりて	なりる	ga	oota-toyotarou	intra	0	0	0	
+p256-ga	p256	s30	9	当りたれば	当りたれば	ga	oota-toyotarou	intra	0	0	0	
+p259-ga	p259	s30	9	潜みたりし	潜みたり	ga	oota-toyotarou	intra	0	0	0	
+p260-ga	p260	s30	9	あらわれて	あらわれる	ga	oota-toyotarou	intra	0	0	0	
+p261-ga	p261	s30	9	ならぬ	なる	ga	oota-toyotarou	dep	0	0	0	
+p262-ga	p262	s30	9	攻むるに	攻むる	ga	oota-toyotarou	dep	0	0	0	
+p262-wo	p262	s30	9	攻むるに	攻むる	wo	oota-toyotarou	dep	0	0	0	
+p263-ga	p263	s30	9	似たり	似たり	ga	oota-toyotarou	dep	0	0	0	
+p264-ga	p264	s31	9	雄飛すべき	雄飛	ga	oota-toyotarou	intra	0	0	0	
+p265-ga	p265	s31	9	なるにも	なる	ga	oota-toyotarou	intra	0	0	0	
+p266-ga	p266	s31	9	よろしからずまた	よろしい	ga	oota-toyotarou	intra	0	0	0	
+p268-ga	p268	s31	9	諳じて	諳じる	ga	oota-toyotarou	intra	0	0	0	
+p269-ga	p269	s31	9	断ずる	断ずる	ga	oota-toyotarou	intra	0	0	0	
+p270-ga	p270	s31	9	なるにも	なる	ga	oota-toyotarou	intra	0	0	0	
+p271-ga	p271	s31	9	ふさわしからざるを	ふさわしから	ga	oota-toyotarou	intra	0	0	0	
+p272-ga	p272	s31	9	悟りたりと	悟り	ga	oota-toyotarou	dep	0	0	0	
+p273-ga	p273	s31	9	思いぬ	思い	ga	oota-toyotarou	intra	0	0	0	
+p275-ga	p275	s32	9	思う	思う	ga	oota-toyotarou	dep	0	0	0	
+p276-ga	p276	s32	9	活きたる	活く	ga	oota-toyotarou	dep	0	0	0	
+p277-ga	p277	s32	9	なさんとし	なす	ga	haha	dep	0	0	0	
+p277-wo	p277	s32	9	なさんとし	なす	wo	oota-toyotarou	dep	0	0	0	
+p278-ga	p278	s32	9	活きたる	活く	ga	oota-toyotarou	dep	0	0	0	
+p279-ga	p279	s32	9	やしけん	や	ga	kanchou	dep	0	0	0	
+p281-ga	p281	s33	9	堪うべけれど	堪う	ga	oota-toyotarou	inter	0	1	0	
+p283-ga	p283	s33	9	忍ぶべからず	忍ぶ	ga	oota-toyotarou	inter	0	1	0	
+p285-ga	p285	s34	9	いらえしつる	いらえる	ga	oota-toyotarou	dep	0	2	0	
+p285-ni	p285	s34	9	いらえしつる	いらえる	ni	kanchou	intra	0	2	0	
+p286-ga	p286	s34	9	寄する	寄する	ga	oota-toyotarou	intra	0	0	0	
+p286-ni	p286	s34	9	寄する	寄する	ni	kanchou	dep	0	0	0	
+p288-ga	p288	s34	9	かかずろうべきに	かかずろう	ga	oota-toyotarou	intra	0	0	0	
+p290-ga	p290	s34	9	論じて	論じる	ga	oota-toyotarou	dep	0	0	0	
+p291-ga	p291	s34	9	得たらんには	得たらる	ga	oota-toyotarou	intra	0	0	0	
+p294-ga	p294	s34	9	広言しつ	広言	ga	oota-toyotarou	intra	0	0	0	
+p294-ni	p294	s34	9	広言しつ	広言	ni	kanchou	intra	0	0	0	
+p295-ga	p295	s35	9	して	する	ga	oota-toyotarou	inter	0	1	0	
+p296-ga	p296	s35	9	寄せ	寄せる	ga	oota-toyotarou	inter	0	1	0	
+p297-ga	p297	s35	9	嚼む	嚼む	ga	oota-toyotarou	inter	0	1	0	
+p298-ga	p298	s35	9	入りぬ	入る	ga	oota-toyotarou	inter	0	1	0	
+p299-ga	p299	s36	10	用いるべき	用いる	ga	kanchou	intra	0	0	0	
+p299-wo	p299	s36	10	用いるべき	用いる	wo	oota-toyotarou	dep	0	2	0	
+p300-ga	p300	s36	10	作らんと	作る	ga	kanchou	intra	0	0	0	
+p301-ga	p301	s37	10	いだきて	いだきる	ga	oota-toyotarou	intra	0	1	0	
+p302-ga	p302	s37	10	面もちしたる	面もち	ga	oota-toyotarou	dep	0	1	0	
+p303-ga	p303	s37	10	喜ぶべき	喜ぶ	ga	kanchou	inter	0	1	0	
+p311-ga	p311	s39	10	猜疑しまた	猜疑	ga	ryuugakusei-hitomure	intra	0	0	0	
+p311-wo	p311	s39	10	猜疑しまた	猜疑	wo	oota-toyotarou	dep	0	0	0	
+p312-ga	p312	s39	10	讒誣するに	讒誣	ga	ryuugakusei-hitomure	intra	0	0	0	
+p312-wo	p312	s39	10	讒誣するに	讒誣	wo	oota-toyotarou	dep	0	0	0	
+p313-ga	p313	s39	10	至りぬ	至る	ga	ryuugakusei-hitomure	dep	0	0	0	
+p316-ga	p316	s41	11	挙げず	挙げる	ga	oota-toyotarou	intra	0	0	0	
+p317-ga	p317	s41	11	取らぬを	取る	ga	oota-toyotarou	dep	0	0	0	
+p320-ga	p320	s41	11	帰して	帰す	ga	ryuugakusei-hitomure	intra	0	0	0	
+p321-ga	p321	s41	11	嘲り	嘲る	ga	ryuugakusei-hitomure	intra	0	0	0	
+p321-wo	p321	s41	11	嘲り	嘲る	wo	oota-toyotarou	intra	0	0	0	
+p323-ga	p323	s41	11	嫉みたりけん	嫉み	ga	ryuugakusei-hitomure	dep	0	0	0	
+p323-wo	p323	s41	11	嫉みたりけん	嫉み	wo	oota-toyotarou	intra	0	0	0	
+p324-ga	p324	s42	11	知らねばなり	知る	ga	ryuugakusei-hitomure	inter	0	1	0	
+p324-wo	p324	s42	11	知らねばなり	知る	wo	oota-toyotarou	dep	0	0	0	
+p326-ni	p326	s43	11	知らざりしを	知る	ni	oota-toyotarou	intra	0	0	0	
+p327-ni	p327	s43	11	知らるべき	知らる	ni	ryuugakusei-hitomure	dep	0	0	0	
+p334-ga	p334	s46	11	幼き	幼きい	ga	oota-toyotarou	intra	0	0	0	
+p335-ga	p335	s46	11	守りて	守りて	ga	oota-toyotarou	intra	0	0	0	
+p336-ga	p336	s46	11	あゆみしも	あゆむ	ga	oota-toyotarou	dep	0	0	0	
+p342-ga	p342	s46	11	欺き	欺く	ga	oota-toyotarou	intra	0	0	0	
+p342-wo	p342	s46	11	欺き	欺く	wo	oota-toyotarou	intra	0	0	0	
+p343-ga	p343	s46	11	欺きつるにて	欺く	ga	oota-toyotarou	intra	0	0	0	
+p343-wo	p343	s46	11	欺きつるにて	欺く	wo	unspec_person	exophora	0		0	
+p344-ga	p344	s46	11	たどらせたる	たどる	ga	unspec_person	exophora	0		0	
+p345-ga	p345	s46	11	たどりしのみ	たどり	ga	oota-toyotarou	intra	0	0	0	
+p347-ga	p347	s47	11	棄てて	棄てる	ga	oota-toyotarou	inter	0	1	0	
+p348-ga	p348	s47	11	かえりみぬ	かえりみる	ga	oota-toyotarou	inter	0	1	0	
+p349-ga2	p349	s47	11	ありしに	ある	ga2	oota-toyotarou	inter	0	1	0	
+p350-ga2	p350	s47	11	あらず	ある	ga2	oota-toyotarou	inter	0	1	0	
+p351-ga	p351	s48	11	恐れて	恐れる	ga	oota-toyotarou	intra	0	2	0	
+p352-ga	p352	s48	11	縛せしのみ	縛	ga	oota-toyotarou	dep	0	0	0	
+p353-ga	p353	s49	11	立ち出づる	立ち出づる	ga	oota-toyotarou	intra	0	1	0	
+p355-ga	p355	s49	11	疑わずまた	疑う	ga	oota-toyotarou	intra	0	0	0	
+p359-ga	p359	s49	11	信じたりき	信ずる	ga	oota-toyotarou	intra	0	0	0	
+p363-ga	p363	s51	11	思いし	思う	ga	oota-toyotarou	intra	0	2	0	
+p364-ga	p364	s51	11	せきあえぬ	せきあえる	ga	oota-toyotarou	intra	0	2	0	
+p365-ga	p365	s51	11	濡らしつるを	濡らす	ga	oota-toyotarou	dep	0	2	0	
+p368-ga	p368	s51	11	思いしが	思う	ga	oota-toyotarou	intra	0	0	0	
+p374-ga	p374	s52	11	失いて	失いて	ga	oota-toyotarou	intra	0	0	0	
+p374-wo	p374	s52	11	失いて	失いて	wo	chichi	dep	0	0	0	
+p375-ga	p375	s52	11	育てられしに	育てる	ga	oota-toyotarou	intra	0	0	0	
+p375-ni	p375	s52	11	育てられしに	育てる	ni	haha	intra	0	0	0	
+p378-ga	p378	s53	12	嘲るは	嘲る	ga	ryuugakusei-hitomure	dep	0	0	0	
+p378-wo	p378	s53	12	嘲るは	嘲る	wo	oota-toyotarou	inter	0	1	0	
+p380-ga	p380	s54	12	嫉むは	嫉む	ga	ryuugakusei-hitomure	inter	0	1	0	
+p380-wo	p380	s54	12	嫉むは	嫉む	wo	oota-toyotarou	inter	0	2	0	
+p387-ga	p387	s56	13	塗りて	塗りて	ga	onna	intra	0		0	
+p389-ga	p389	s56	13	まとい	まとう	ga	onna	intra	0		0	
+p390-ga	p390	s56	13	坐して	坐す	ga	onna	intra	0		0	
+p391-ga	p391	s56	13	ひく	ひく	ga	onna	dep	0		0	
+p391-wo	p391	s56	13	ひく	ひく	wo	kyaku	dep	0	0	0	
+p392-ga	p392	s56	13	見ては	見る	ga	oota-toyotarou	inter	0	1	0	
+p392-wo	p392	s56	13	見ては	見る	wo	onna	dep	0	0	0	
+p393-ga	p393	s56	13	往きて	往きる	ga	oota-toyotarou	inter	0	1	0	
+p394-ga	p394	s56	13	就かん	就く	ga	oota-toyotarou	inter	0	1	0	
+p394-ni	p394	s56	13	就かん	就く	ni	onna	dep	0	0	0	
+p395-ga2	p395	s56	13	なく	ない	ga2	oota-toyotarou	inter	0	1	0	
+p397-ga	p397	s56	13	戴き	戴く	ga	reebeman	intra	0		0	
+p398-ga	p398	s56	13	挟ませて	挟む	ga	reebeman	intra	0		0	
+p400-ga	p400	s56	13	物言う	物言う	ga	reebeman	dep	0		0	
+p401-ga	p401	s56	13	見ては	見る	ga	oota-toyotarou	inter	0	1	0	
+p401-wo	p401	s56	13	見ては	見る	wo	reebeman	dep	0	0	0	
+p402-ga	p402	s56	13	往きて	往きて	ga	oota-toyotarou	inter	0	1	0	
+p403-ga	p403	s56	13	遊ばん	遊ぶ	ga	oota-toyotarou	inter	0	1	0	
+p404-ga2	p404	s56	13	なし	ない	ga2	oota-toyotarou	inter	0	1	0	
+p405-ga2	p405	s57	13	なければ	ない	ga2	oota-toyotarou	inter	0	2	0	
+p406-ga	p406	s57	13	なる	なる	ga	ryuugakusei-hitomure	intra	0	4	0	
+p407-ga	p407	s57	13	交わらん	交わら	ga	oota-toyotarou	inter	0	2	0	
+p408-ga2	p408	s57	13	なし	ない	ga2	oota-toyotarou	inter	0	2	0	
+p410-ga	p410	s58	13	嘲り	嘲る	ga	ryuugakusei-hitomure	intra	0	0	0	
+p410-wo	p410	s58	13	嘲り	嘲る	wo	oota-toyotarou	dep	0	0	0	
+p411-ga	p411	s58	13	嫉むのみならでまた	嫉む	ga	ryuugakusei-hitomure	intra	0	0	0	
+p411-wo	p411	s58	13	嫉むのみならでまた	嫉む	wo	oota-toyotarou	dep	0	0	0	
+p412-ga	p412	s58	13	猜疑することとなりぬ	猜疑	ga	ryuugakusei-hitomure	dep	0	0	0	
+p412-wo	p412	s58	13	猜疑することとなりぬ	猜疑	wo	oota-toyotarou	dep	0	0	0	
+p413-ga	p413	s59	13	負いて	負いる	ga	oota-toyotarou	dep	0	0	0	
+p415-ga	p415	s59	13	閲し尽くす	閲し	ga	oota-toyotarou	intra	0	0	0	
+p417-ga	p417	s60	14	漫歩して	漫歩	ga	oota-toyotarou	intra	0	0	0	
+p418-ga	p418	s60	14	過ぎ	過ぎる	ga	oota-toyotarou	intra	0	0	0	
+p419-ga	p419	s60	14	帰らんと	帰る	ga	oota-toyotarou	intra	0	0	0	
+p420-ga	p420	s60	14	来ぬ	来る	ga	oota-toyotarou	dep	0	0	0	
+p421-ga	p421	s61	14	渡り来て	渡り来て	ga	oota-toyotarou	intra	0	0	0	
+p424-ga	p424	s61	14	入り	入る	ga	oota-toyotarou	dep	0	0	0	
+p428-ga	p428	s61	14	佇みたる	佇み	ga	yudaya-kyouto-no-okina	dep	0	0	0	
+p434-ga	p434	s61	14	望む	望む	ga	oota-toyotarou	intra	0	0	0	
+p436-ga	p436	s61	14	佇みし	佇み	ga	oota-toyotarou	intra	0	0	0	
+p438-ga	p438	s61	14	知らず	知る	ga	oota-toyotarou	intra	0	0	0	
+p439-ga	p439	s62	15	過ぎんとする	過ぎる	ga	oota-toyotarou	inter	0	1	0	
+p441-ga	p441	s62	15	倚りて	倚りて	ga	erisu	intra	0		0	
+p442-ga	p442	s62	15	呑みつつ	呑む	ga	erisu	intra	0		0	
+p443-ga	p443	s62	15	泣く	泣く	ga	erisu	dep	0		0	
+p444-ga	p444	s62	15	あるを	ある	ga	erisu	dep	0	0	0	
+p445-ga	p445	s62	15	見たり	見る	ga	oota-toyotarou	inter	0	1	0	
+p445-wo	p445	s62	15	見たり	見る	wo	erisu	intra	0	0	0	
+p447-ga	p447	s63	15	被りし	被り	ga	erisu	inter	0	1	0	
+p451-ga	p451	s63	15	着たる	着る	ga	erisu	inter	0	1	0	
+p454-ni	p454	s63	15	見えず	見える	ni	oota-toyotarou	inter	0	2	0	
+p455-ga	p455	s64	15	驚かされて	驚く	ga	erisu	inter	0	2	0	
+p455-ni	p455	s64	15	驚かされて	驚く	ni	oota-toyotarou	intra	0	0	0	
+p456-ga	p456	s64	15	かえりみたる	かえる	ga	erisu	inter	0	2	0	
+p457-ni	p457	s64	15	なければ	ない	ni	oota-toyotarou	dep	0	0	0	
+p458-ga	p458	s64	15	写すべくも	写す	ga	oota-toyotarou	intra	0	0	0	
+p459-ga2	p459	s64	15	あらず	ある	ga2	oota-toyotarou	intra	0	0	0	
+p466-ga	p466	s65	15	一顧したるのみにて	一顧	ga	oota-toyotarou	intra	0	1	0	
+p471-ga	p471	s66	16	あいて	あいる	ga	erisu	intra	0	0	0	
+p472-ga	p472	s66	16	顧みる	顧みる	ga	erisu	intra	0	0	0	
+p473-ga2	p473	s66	16	なく	ない	ga2	erisu	intra	0	0	0	
+p474-ga	p474	s66	16	立ちて	立ちて	ga	erisu	intra	0	0	0	
+p475-ga	p475	s66	16	泣くにや	泣く	ga	erisu	dep	0	0	0	
+p476-ga	p476	s67	16	臆病なる	臆病なる	ga	oota-toyotarou	dep	0	0	0	
+p479-ga	p479	s67	16	倚り	倚る	ga	oota-toyotarou	intra	0	0	0	
+p479-ni	p479	s67	16	倚り	倚る	ni	erisu	inter	0	1	0	
+p480-ga	p480	s67	16	泣きたもうか	泣く	ga	erisu	inter	0	1	1	oota-toyotarou
+p483-ga	p483	s67	16	借し易きことも	借す	ga	oota-toyotarou	dep	0	0	1	oota-toyotarou
+p483-ni	p483	s67	16	借し易きことも	借す	ni	erisu	inter	0	1	1	oota-toyotarou
+p484-ga2	p484	s67	16	あらん	ある	ga2	oota-toyotarou	intra	0	0	1	oota-toyotarou
+p485-ga	p485	s68	16	いいかけたるが	いう	ga	oota-toyotarou	intra	0	1	0	
+p485-ni	p485	s68	16	いいかけたるが	いう	ni	erisu	inter	0	2	0	
+p486-ga	p486	s68	16	大胆なるに	大胆だ	ga	oota-toyotarou	dep	0	0	0	
+p487-ga	p487	s68	16	あきれたり	あきれたり	ga	oota-toyotarou	dep	0	0	0	
+p488-ga	p488	s69	17	驚きて	驚きる	ga	erisu	intra	0	0	0	
+p489-ga	p489	s69	17	うち守りしが	うち守る	ga	erisu	intra	0	0	0	
+p489-wo	p489	s69	17	うち守りしが	うち守る	wo	oota-toyotarou	intra	0	0	0	
+p491-ga	p491	s70	17	善き	善い	ga	oota-toyotarou	intra	0	0	1	erisu
+p492-ni	p492	s70	17	見ゆ	見ゆ	ni	erisu	intra	0	1	1	erisu
+p494-ga	p494	s70	17	酷くはあらじ	酷く	ga	shaumuberuhi	dep	0	0	1	erisu
+p500-ga	p500	s72	18	救いたまえ	救う	ga	oota-toyotarou	intra	0	2	1	erisu
+p500-wo	p500	s72	18	救いたまえ	救う	wo	erisu	dep	0	0	1	erisu
+p503-ga	p503	s72	18	ならんを	なる	ga	erisu	intra	0	0	1	erisu
+p504-ga	p504	s72	18	従わねば	従う	ga	erisu	intra	0	0	1	erisu
+p504-ni	p504	s72	18	従わねば	従う	ni	shaumuberuhi	intra	0	0	1	erisu
+p505-ga	p505	s72	18	打ちき	打つ	ga	erisu-no-haha	dep	0	0	1	erisu
+p505-wo	p505	s72	18	打ちき	打つ	wo	erisu	dep	0	0	1	erisu
+p506-ga	p506	s72	18	死にたり	死ぬ	ga	erisu-no-chichi	dep	0	0	1	erisu
+p509-ga2	p509	s72	18	なし	ない	ga2	erisu_erisu-no-haha	intra	0	0	1	erisu
+p511-ga	p511	s74	19	うつむきたる	うつむく	ga	erisu	dep	0	2	0	
+p512-ga	p512	s74	19	顫う	顫う	ga	erisu	intra	0	0	0	
+p514-ga	p514	s75	20	送り行かんに	送る	ga	oota-toyotarou	inter	0	1	1	oota-toyotarou
+p514-wo	p514	s75	20	送り行かんに	送る	wo	erisu	intra	0	0	1	oota-toyotarou
+p515-ga	p515	s75	20	鎮めたまえ	鎮める	ga	erisu	dep	0	0	1	oota-toyotarou
+p516-ga	p516	s75	20	聞かせた	聞く	ga	erisu	intra	0	0	1	oota-toyotarou
+p516-ni	p516	s75	20	聞かせた	聞く	ni	unspec_person	exophora	0		1	oota-toyotarou
+p519-ga	p519	s76	20	物語りする	物語り	ga	erisu	intra	0	0	0	
+p521-ga	p521	s76	20	倚りしが	倚り	ga	erisu	intra	0	0	0	
+p521-ni	p521	s76	20	倚りしが	倚り	ni	oota-toyotarou	intra	0	0	0	
+p522-ga	p522	s76	20	もたげまた	もつ	ga	erisu	intra	0	0	0	
+p523-ga	p523	s76	20	見たるがごとく	見たる	ga	erisu	intra	0	0	0	
+p523-wo	p523	s76	20	見たるがごとく	見たる	wo	oota-toyotarou	dep	0	0	0	
+p524-ga	p524	s76	20	恥じて	恥じる	ga	erisu	intra	0	0	0	
+p525-ga	p525	s76	20	飛びのきつ	飛びのきつ	ga	erisu	dep	0	0	0	
+p526-ga	p526	s77	21	見るが	見る	ga	unspec_person	exophora	0		0	
+p526-wo	p526	s77	21	見るが	見る	wo	erisu	intra	0	1	0	
+p527-ga	p527	s77	21	行く	行く	ga	erisu	dep	0	1	0	
+p528-ga	p528	s77	21	つきて	つきて	ga	oota-toyotarou	inter	0	1	0	
+p528-ni	p528	s77	21	つきて	つきて	ni	erisu	intra	0	0	0	
+p530-ga	p530	s77	21	入れば	入る	ga	oota_erisu	inter	0	1	0	
+p533-ga	p533	s78	21	上ぼりて	上ぼりる	ga	oota_erisu	inter	0	2	0	
+p534-ga	p534	s78	21	折りて	折りる	ga	oota_erisu	inter	0	2	0	
+p535-ga	p535	s78	21	潜るべき	潜る	ga	oota_erisu	inter	0	2	0	
+p538-ga	p538	s79	21	ねじ曲げたるに	ねじ曲げる	ga	erisu	intra	0	0	0	
+p539-ga	p539	s79	21	掛けて	掛ける	ga	erisu	intra	0	0	0	
+p541-ga	p541	s79	21	引きしに	引き	ga	erisu	intra	0	0	0	
+p543-ga	p543	s79	21	声して	声	ga	erisu-no-haha	dep	0	0	0	
+p545-ga	p545	s79	21	問う	問う	ga	erisu-no-haha	intra	0	0	0	
+p545-ni	p545	s79	21	問う	問う	ni	erisu	dep	0	0	0	
+p546-ga	p546	s80	21	帰りぬと	帰りる	ga	erisu	dep	0	0	0	
+p547-ga	p547	s80	21	答うる	答うる	ga	erisu	intra	0	0	0	
+p547-ni	p547	s80	21	答うる	答うる	ni	erisu-no-haha	intra	0	1	0	
+p550-ga	p550	s80	21	引き開けしは	引き開け	ga	erisu-no-haha	intra	0	1	0	
+p552-ga	p552	s80	21	悪しき	悪しい	ga	erisu-no-haha	intra	0	1	0	
+p554-ga2	p554	s80	21	あらねど	ある	ga2	erisu-no-haha	intra	0	1	0	
+p555-ga	p555	s80	21	しる	しる	ga	erisu-no-haha	intra	0	1	0	
+p557-ga	p557	s80	21	着	着る	ga	erisu-no-haha	intra	0	0	0	
+p559-ga	p559	s80	21	穿きたり	穿く	ga	erisu-no-haha	dep	0	0	0	
+p560-ga	p560	s81	21	会釈して	会釈	ga	erisu	intra	0	0	0	
+p560-ni	p560	s81	21	会釈して	会釈	ni	oota-toyotarou	dep	0	0	0	
+p561-ga	p561	s81	21	入るを	入る	ga	erisu	intra	0	0	0	
+p562-ga	p562	s81	21	待ち兼ねしごとく	待ち	ga	erisu-no-haha	dep	0	0	0	
+p564-ga	p564	s81	21	たて	たてる	ga	erisu-no-haha	intra	0	0	0	
+p566-ga	p566	s82	22	茫然として	茫然たる	ga	oota-toyotarou	intra	0	0	0	
+p567-ga	p567	s82	22	立ちたりしが	立ちたり	ga	oota-toyotarou	dep	0	0	0	
+p568-ga	p568	s82	22	すかして	すかす	ga	oota-toyotarou	intra	0	0	0	
+p569-ga	p569	s82	22	見れば	見る	ga	oota-toyotarou	intra	0	0	0	
+p576-ga	p576	s84	22	言い争うごとき	言い争う	ga	erisu_erisu-no-haha	inter	0	3	0	
+p580-ga	p580	s85	22	詫びて	詫びる	ga	erisu-no-haha	intra	0	0	0	
+p580-ni	p580	s85	22	詫びて	詫びる	ni	oota-toyotarou	intra	0	3	0	
+p581-ga	p581	s85	22	迎え入れつ	迎え入れつ	ga	erisu-no-haha	dep	0	0	0	
+p581-wo	p581	s85	22	迎え入れつ	迎え入れつ	wo	oota-toyotarou	dep	0	0	0	
+p593-ga	p593	s89	22	伏したるは	伏する	ga	erisu-no-chichi	intra	0	6	0	
+p594-ga	p594	s89	22	なき	ない	ga	erisu-no-chichi	dep	0	6	0	
+p597-ga	p597	s90	22	開きて	開きて	ga	erisu-no-haha	inter	0	5	0	
+p598-ga	p598	s90	22	導きつ	導く	ga	erisu-no-haha	inter	0	5	0	
+p598-wo	p598	s90	22	導きつ	導く	wo	oota-toyotarou	dep	0	0	0	
+p613-ga	p613	s94	22	おびて	おびる	ga	erisu	intra	0	0	0	
+p614-ga	p614	s94	22	立てり	立て	ga	erisu	dep	0	0	0	
+p616-ga	p616	s95	23	美なり	美	ga	erisu	dep	0	0	0	
+p622-ga	p622	s98	23	出でし	出で	ga	erisu-no-haha	intra	0	0	0	
+p624-ga	p624	s98	23	訛りたる	訛る	ga	erisu	intra	0	0	0	
+p625-ga	p625	s98	23	言う	言う	ga	erisu	dep	0	0	0	
+p625-ni	p625	s98	23	言う	言う	ni	oota-toyotarou	inter	0	8	0	
+p626-ga	p626	s99	23	許したまえ	許す	ga	oota-toyotarou	intra	0	9	1	erisu
+p626-wo	p626	s99	23	許したまえ	許す	wo	erisu	intra	0	1	1	erisu
+p627-ga	p627	s99	23	導きし	導き	ga	erisu	intra	0	1	1	erisu
+p627-wo	p627	s99	23	導きし	導き	wo	oota-toyotarou	dep	0	0	1	erisu
+p629-ga	p629	s99	23	善き	善い	ga	oota-toyotarou	intra	0	0	1	erisu
+p630-ga	p630	s99	23	なるべし	なる	ga	oota-toyotarou	dep	0	0	1	erisu
+p632-ga	p632	s99	23	憎みた	憎む	ga	oota-toyotarou	intra	0	0	1	erisu
+p632-wo	p632	s99	23	憎みた	憎む	wo	erisu	intra	0	0	1	erisu
+p635-ga	p635	s100	23	思いし	思う	ga	erisu	inter	0	1	1	erisu
+p635-wo	p635	s100	23	思いし	思う	wo	shaumuberuhi	dep	0	28	1	erisu
+p637-ga	p637	s100	23	知らで	知らで	ga	oota-toyotarou	intra	0	0	1	erisu
+p637-wo	p637	s100	23	知らで	知らで	wo	shaumuberuhi	dep	0	0	1	erisu
+p640-ga	p640	s101	23	座頭なり	座頭	ga	shaumuberuhi	dep	0	0	1	erisu
+p641-ga	p641	s102	23	なりしより	なる	ga	erisu	intra	0	3	1	erisu
+p644-ga	p644	s102	23	助けんと	助ける	ga	shaumuberuhi	intra	0	0	1	erisu
+p644-wo	p644	s102	23	助けんと	助ける	wo	erisu_erisu-no-haha	dep	0	0	1	erisu
+p645-ga	p645	s102	23	思いしに	思う	ga	erisu	intra	0	3	1	erisu
+p646-ga	p646	s102	23	つけこみて	つけこみる	ga	shaumuberuhi	intra	0	0	1	erisu
+p648-ga	p648	s102	23	せんとは	せん	ga	shaumuberuhi	intra	0	0	1	erisu
+p649-ga	p649	s102	23	救いたまえ	救い	ga	oota-toyotarou	intra	0	2	1	erisu
+p649-wo	p649	s102	23	救いたまえ	救い	wo	erisu	dep	0	0	1	erisu
+p654-ga	p654	s102	23	さきて	さきる	ga	erisu	intra	0	0	1	erisu
+p655-ga	p655	s102	23	還し参らせん	還す	ga	erisu	intra	0	0	1	erisu
+p655-ni	p655	s102	23	還し参らせん	還す	ni	oota-toyotarou	dep	0	0	1	erisu
+p656-ga	p656	s102	23	食わずとも	食う	ga	erisu	intra	0	0	1	erisu
+p659-ga	p659	s103	23	涙ぐみて	涙ぐみて	ga	erisu	intra	0	0	0	
+p660-ga	p660	s103	23	ふるわせたり	ふるう	ga	erisu	dep	0	0	0	
+p661-ga	p661	s104	23	見上げたる	見上げる	ga	erisu	intra	0	0	0	
+p661-wo	p661	s104	23	見上げたる	見上げる	wo	oota-toyotarou	inter	0	2	0	
+p662-ga	p662	s104	23	いわせぬ	いう	ga	erisu	intra	0	0	0	
+p662-ni	p662	s104	23	いわせぬ	いう	ni	unspec_person	exophora	0		0	
+p664-ga	p664	s105	23	知りて	知りて	ga	erisu	intra	0	0	0	
+p666-ga	p666	s105	23	知らぬにや	知る	ga	erisu	dep	0	0	0	
+p670-ga	p670	s106	24	はずして	はずす	ga	oota-toyotarou	intra	0	0	0	
+p671-ga	p671	s106	24	置きぬ	置き	ga	oota-toyotarou	dep	0	0	0	
+p672-ga	p672	s107	24	凌ぎたまえ	凌ぐ	ga	erisu	inter	0	2	1	oota-toyotarou
+p673-ga	p673	s107	24	尋ね来ん	尋ねる	ga	shichiya-no-tsukai	intra	0	0	1	oota-toyotarou
+p673-ni	p673	s107	24	尋ね来ん	尋ねる	ni	oota-toyotarou	dep	0	0	1	oota-toyotarou
+p674-ga	p674	s107	24	取らすべきに	取る	ga	oota-toyotarou	intra	0	0	1	oota-toyotarou
+p674-ni	p674	s107	24	取らすべきに	取る	ni	shichiya-no-tsukai	intra	0	0	1	oota-toyotarou
+p675-ga	p675	s108	25	驚き	驚く	ga	erisu	intra	0	0	0	
+p676-ga	p676	s108	25	感ぜしさま	感ぜしる	ga	erisu	intra	0	0	0	
+p677-ni	p677	s108	25	見えて	見える	ni	oota-toyotarou	intra	0	1	0	
+p679-ga	p679	s108	25	いだしたる	いだす	ga	oota-toyotarou	intra	0	0	0	
+p679-ni	p679	s108	25	いだしたる	いだす	ni	erisu	intra	0	0	0	
+p680-ga	p680	s108	25	あてたるが	あてる	ga	erisu	intra	0	0	0	
+p683-ga	p683	s108	25	濺ぎつ	濺ぎ	ga	erisu	dep	0	0	0	
+p685-ga	p685	s110	26	謝せんとて	謝せる	ga	erisu	dep	0	2	0	
+p685-ni	p685	s110	26	謝せんとて	謝せる	ni	oota-toyotarou	intra	0	2	0	
+p686-ga	p686	s110	26	来し	来	ga	erisu	dep	0	2	0	
+p687-ga	p687	s110	26	し	する	ga	oota-toyotarou	intra	0	0	0	
+p688-ga	p688	s110	26	して	する	ga	oota-toyotarou	intra	0	0	0	
+p689-ga	p689	s110	26	兀坐する	兀坐	ga	oota-toyotarou	intra	0	0	0	
+p690-ga	p690	s110	26	咲かせてけり	咲く	ga	erisu	dep	0	0	0	
+p695-ni	p695	s111	26	知られぬれば	知る	ni	ryuugakusei-hitomure	dep	0	0	0	
+p696-ga	p696	s111	26	もて	もる	ga	ryuugakusei-hitomure	intra	0	0	0	
+p696-wo	p696	s111	26	もて	もる	wo	oota-toyotarou	dep	0	0	0	
+p697-ga	p697	s111	26	漁する	漁する	ga	oota-toyotarou	intra	0	0	0	
+p698-ga	p698	s111	26	したり	したり	ga	ryuugakusei-hitomure	dep	0	0	0	
+p698-wo	p698	s111	26	したり	したり	wo	oota-toyotarou	intra	0	0	0	
+p700-ni	p700	s112	26	存じたりしを	存じたり	ni	oota_erisu	intra	0	0	0	
+b1-no	b1	s16	4	心は	心	no	haha	dep	0	0	0	
+b2-no	b2	s17	4	覚え	覚え	no	kanchou	dep	0	0	0	
+b3-no	b3	s29	8	講筵に	講筵	no	houka	dep	0	0	0	
+b4-no	b4	s30	9	遺言を	遺言	no	chichi	dep	0	0	0	
+b5-no	b5	s30	9	教えに	教え	no	haha	dep	0	0	0	
+b6-no	b6	s52	11	心は	心	no	oota-toyotarou	dep	0	0	0	
+b7-no	b7	s52	11	手に	手	no	haha	dep	0	0	0	
+b8-no	b8	s53	12	嘲るは	嘲る	no	ryuugakusei-hitomure	dep	0	0	0	
+b9-no	b9	s55	12	心を	心	no	oota-toyotarou	dep	0	0	0	
+b10-no	b10	s65	15	物問い	物問い	no	erisu	intra	0	0	0	
+b11-no	b11	s72	18	彼の	彼	no	erisu	dep	0	0	1	erisu
+b12-no	b12	s72	18	言葉に	言葉	no	shaumuberuhi	dep	0	0	1	erisu
+b13-no	b13	s74	19	項にのみ	項	no	erisu	dep	0	0	0	
+b14-no	b14	s77	21	あとに	あと	no	erisu	dep	0	0	0	
+b15-no	b15	s79	21	声して	声	no	erisu-no-haha	dep	0	0	0	
+b16-no	b16	s83	22	名	名	no	erisu-no-chichi	dep	0	0	0	
+b17-no	b17	s100	23	葬	葬	no	erisu-no-chichi	dep	0	0	1	erisu
+b18-no	b18	s102	23	言葉に	言葉	no	erisu-no-haha	dep	0	0	1	erisu
+b19-no	b19	s104	23	目には	目	no	erisu	dep	0	0	0	
+b20-no	b20	s105	23	目の	目	no	erisu	dep	0	0	0	

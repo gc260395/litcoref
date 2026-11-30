@@ -1,0 +1,191 @@
+mid	sid	para	text	entity	type	subtype	feature	in_quote	speaker
+m1	s3	1	骨牌仲間	karuta-nakama	np			0	
+m2	s3	1	余一人	oota-toyotarou	pron	1st		0	
+m3	s6	2	我	oota-toyotarou	pron	1st		0	
+m4	s6	2	我	oota-toyotarou	pron	1st		0	
+m5	s7	2	われ	oota-toyotarou	pron	1st		0	
+m6	s7	2	わが	oota-toyotarou	pron	1st		0	
+m7	s8	2	わが	oota-toyotarou	pron	1st		0	
+m8	s11	3	同行の人々	doukyou-no-hitobito	np			0	
+m9	s12	3	わが	oota-toyotarou	pron	1st		0	
+m10	s15	3	房奴	boudo	np			0	
+m11	s16	4	余	oota-toyotarou	pron	1st		0	
+m12	s16	4	父	chichi	np			0	
+m13	s16	4	太田豊太郎という名	oota-toyotarou	name			0	
+m14	s16	4	の	oota-toyotarou	pron	1st		0	
+m15	s16	4	母	haha	np			0	
+m16	s17	4	母	haha	np			0	
+m17	s17	4	官長	kanchou	np			0	
+m18	s17	4	わが	oota-toyotarou	pron	1st		0	
+m19	s17	4	わが家	oota-toyotarou	pron	1st		0	
+m20	s17	4	母	haha	np			0	
+m21	s18	5	余	oota-toyotarou	pron	1st		0	
+m22	s19	5	わが	oota-toyotarou	pron	1st		0	
+m23	s20	5	わが	oota-toyotarou	pron	1st		0	
+m24	s21	5	士女	shijo	np			0	
+m25	s22	5	士官	shikan	np			0	
+m26	s22	5	少女	otome	np			0	
+m27	s23	5	わが	oota-toyotarou	pron	1st		0	
+m28	s23	5	我	oota-toyotarou	pron	1st		0	
+m29	s24	6	余	oota-toyotarou	pron	1st		0	
+m30	s24	6	官員	kanin	np			0	
+m31	s24	6	余	oota-toyotarou	pron	1st		0	
+m32	s25	6	わが	oota-toyotarou	pron	1st		0	
+m33	s26	6	彼ら	kanin	pron	3rd		0	
+m34	s26	6	余	oota-toyotarou	pron	1st		0	
+m35	s29	8	法家	houka	np			0	
+m36	s30	9	余	oota-toyotarou	pron	1st		0	
+m37	s30	9	父	chichi	np			0	
+m38	s30	9	母	haha	np			0	
+m39	s30	9	官長	kanchou	np			0	
+m40	s30	9	働き手	oota-toyotarou	np			0	
+m41	s30	9	自ら	oota-toyotarou	pron	refl		0	
+m42	s30	9	我	oota-toyotarou	pron	1st		0	
+m43	s30	9	我	oota-toyotarou	pron	1st		0	
+m44	s30	9	我	oota-toyotarou	pron	1st		0	
+m45	s31	9	余	oota-toyotarou	pron	1st		0	
+m46	s31	9	わが	oota-toyotarou	pron	1st		0	
+m47	s32	9	余	oota-toyotarou	pron	1st		0	
+m48	s32	9	わが	oota-toyotarou	pron	1st		0	
+m49	s32	9	母	haha	np			0	
+m50	s32	9	余	oota-toyotarou	pron	1st		0	
+m51	s32	9	辞書	oota-toyotarou	np		metaphorical	0	
+m52	s32	9	わが	oota-toyotarou	pron	1st		0	
+m53	s32	9	官長	kanchou	np			0	
+m54	s32	9	余	oota-toyotarou	pron	1st		0	
+m55	s32	9	法律	oota-toyotarou	np		metaphorical	0	
+m56	s34	9	余	oota-toyotarou	pron	1st		0	
+m57	s34	9	官長	kanchou	np			0	
+m58	s36	10	官長	kanchou	np			0	
+m59	s36	10	器械	oota-toyotarou	np		metaphorical	0	
+m60	s37	10	男	oota-toyotarou	np			0	
+m61	s38	10	余	oota-toyotarou	pron	1st		0	
+m62	s39	10	わが	oota-toyotarou	pron	1st		0	
+m63	s39	10	留学生	ryuugakusei	np			0	
+m64	s39	10	ある	ryuugakusei-hitomure	np			0	
+m65	s39	10	余	oota-toyotarou	pron	1st		0	
+m66	s39	10	かの人々	ryuugakusei-hitomure	np			0	
+m67	s39	10	余	oota-toyotarou	pron	1st		0	
+m68	s39	10	余	oota-toyotarou	pron	1st		0	
+m69	s41	11	かの人々	ryuugakusei-hitomure	np			0	
+m70	s41	11	余	oota-toyotarou	pron	1st		0	
+m71	s42	11	余	oota-toyotarou	pron	1st		0	
+m72	s43	11	わが	oota-toyotarou	pron	1st		0	
+m73	s43	11	人	ryuugakusei-hitomure	np			0	
+m74	s44	11	わが	oota-toyotarou	pron	1st		0	
+m75	s45	11	わが	oota-toyotarou	pron	1st		0	
+m76	s46	11	余	oota-toyotarou	pron	1st		0	
+m77	s48	11	自ら	oota-toyotarou	pron	refl		0	
+m78	s48	11	わが	oota-toyotarou	pron	1st		0	
+m79	s49	11	わが	oota-toyotarou	pron	1st		0	
+m80	s49	11	わが	oota-toyotarou	pron	1st		0	
+m81	s51	11	われ	oota-toyotarou	pron	1st		0	
+m82	s51	11	わが	oota-toyotarou	pron	1st		0	
+m83	s52	11	この	oota-toyotarou	pron	dem		0	
+m84	s52	11	父	chichi	np			0	
+m85	s52	11	母	haha	np			0	
+m86	s53	12	かの人々	ryuugakusei-hitomure	np			0	
+m87	s55	12	この	oota-toyotarou	pron	dem		0	
+m88	s56	13	客	kyaku	np			0	
+m89	s56	13	女	onna	np			0	
+m90	s56	13	これ	onna	np			0	
+m91	s56	13	レエベマン	reebeman	np			0	
+m92	s56	13	これ	reebeman	pron	dem		0	
+m93	s57	13	かの活溌なる同郷の人々	ryuugakusei-hitomure	np			0	
+m94	s58	13	かの人々	ryuugakusei-hitomure	np			0	
+m95	s58	13	余	oota-toyotarou	pron	1st		0	
+m96	s58	13	余	oota-toyotarou	pron	1st		0	
+m97	s58	13	余	oota-toyotarou	pron	1st		0	
+m98	s59	13	余	oota-toyotarou	pron	1st		0	
+m99	s60	14	余	oota-toyotarou	pron	1st		0	
+m100	s60	14	わが	oota-toyotarou	pron	1st		0	
+m101	s61	14	余	oota-toyotarou	pron	1st		0	
+m102	s61	14	猶太教徒の翁	yudaya-kyouto-no-okina	np			0	
+m103	s62	15	ひとりの少女	erisu	np			0	
+m104	s64	15	わが	oota-toyotarou	pron	1st		0	
+m105	s64	15	余	oota-toyotarou	pron	1st		0	
+m106	s65	15	この	erisu	pron	dem		0	
+m107	s65	15	わが	oota-toyotarou	pron	1st		0	
+m108	s66	16	彼	erisu	pron	3rd		0	
+m109	s67	16	わが	oota-toyotarou	pron	1st		0	
+m110	s67	16	余	oota-toyotarou	pron	1st		0	
+m111	s67	16	繋累なき外人	oota-toyotarou	np			1	oota-toyotarou
+m112	s68	16	われ	oota-toyotarou	pron	1st		0	
+m113	s68	16	わが	oota-toyotarou	pron	1st		0	
+m114	s69	17	彼	erisu	pron	3rd		0	
+m115	s69	17	わが	oota-toyotarou	pron	1st		0	
+m116	s69	17	わが	oota-toyotarou	pron	1st		0	
+m117	s70	17	君	oota-toyotarou	pron	2nd		1	erisu
+m118	s70	17	彼	shaumuberuhi	pron	3rd		1	erisu
+m119	s70	17	わが	erisu	pron	1st		1	erisu
+m120	s70	17	母	erisu-no-haha	np			1	erisu
+m121	s72	18	われ	erisu	pron	1st		1	erisu
+m122	s72	18	君	oota-toyotarou	pron	2nd		1	erisu
+m123	s72	18	わが	erisu	pron	1st		1	erisu
+m124	s72	18	母	erisu-no-haha	np			1	erisu
+m125	s72	18	わが	erisu	pron	1st		1	erisu
+m126	s72	18	彼	shaumuberuhi	pron	3rd		1	erisu
+m127	s72	18	われ	erisu	pron	1st		1	erisu
+m128	s72	18	父	erisu-no-chichi	np			1	erisu
+m129	s74	19	わが	oota-toyotarou	pron	1st		0	
+m130	s74	19	このうつむきたる少女	erisu	np			0	
+m131	s75	20	君	erisu	pron	2nd		1	oota-toyotarou
+m132	s76	20	彼	erisu	pron	3rd		0	
+m133	s76	20	わが	oota-toyotarou	pron	1st		0	
+m134	s76	20	われ	oota-toyotarou	pron	1st		0	
+m135	s76	20	わが	oota-toyotarou	pron	1st		0	
+m136	s77	21	少女	erisu	np			0	
+m137	s79	21	少女	erisu	np			0	
+m138	s79	21	老媼	erisu-no-haha	np			0	
+m139	s80	21	エリス	erisu	name			0	
+m140	s80	21	老媼	erisu-no-haha	np			0	
+m141	s81	21	エリス	erisu	name			0	
+m142	s81	21	余	oota-toyotarou	pron	1st		0	
+m143	s81	21	かれ	erisu-no-haha	pron	3rd		0	
+m144	s82	22	余	oota-toyotarou	pron	1st		0	
+m145	s82	22	エルンスト・ワイゲルト	erisu-no-chichi	name			0	
+m146	s83	22	少女	erisu	np			0	
+m147	s83	22	父	erisu-no-chichi	np			0	
+m148	s85	22	老媼	erisu-no-haha	np			0	
+m149	s85	22	余	oota-toyotarou	pron	1st		0	
+m150	s89	22	なき人	erisu-no-chichi	np			0	
+m151	s90	22	余	oota-toyotarou	pron	1st		0	
+m152	s94	22	少女	erisu	np			0	
+m153	s95	23	彼	erisu	pron	3rd		0	
+m154	s98	23	老媼	erisu-no-haha	np			0	
+m155	s98	23	少女	erisu	np			0	
+m156	s99	23	君	oota-toyotarou	pron	2nd		1	erisu
+m157	s99	23	君	oota-toyotarou	pron	2nd		1	erisu
+m158	s99	23	われ	erisu	pron	1st		1	erisu
+m159	s100	23	父	erisu-no-chichi	np			1	erisu
+m160	s100	23	シャウムベルヒ	shaumuberuhi	name			1	erisu
+m161	s100	23	君	oota-toyotarou	pron	2nd		1	erisu
+m162	s100	23	彼	shaumuberuhi	pron	3rd		1	erisu
+m163	s101	23	彼	shaumuberuhi	pron	3rd		1	erisu
+m164	s102	23	彼	shaumuberuhi	pron	3rd		1	erisu
+m165	s102	23	われら	erisu_erisu-no-haha	pron	1st		1	erisu
+m166	s102	23	われ	erisu	pron	1st		1	erisu
+m167	s102	23	君	oota-toyotarou	pron	2nd		1	erisu
+m168	s102	23	わが	erisu	pron	1st		1	erisu
+m169	s102	23	母	erisu-no-haha	np			1	erisu
+m170	s103	23	彼	erisu	pron	3rd		0	
+m171	s104	23	その	erisu	pron	dem		0	
+m172	s105	23	この	erisu	pron	dem		0	
+m173	s105	23	自ら	erisu	pron	refl		0	
+m174	s106	24	わが	oota-toyotarou	pron	1st		0	
+m175	s106	24	余	oota-toyotarou	pron	1st		0	
+m176	s107	24	質屋の使い	shichiya-no-tsukai	np			1	oota-toyotarou
+m177	s107	24	太田	oota-toyotarou	name			1	oota-toyotarou
+m178	s108	25	少女	erisu	np			0	
+m179	s108	25	余	oota-toyotarou	pron	1st		0	
+m180	s108	25	わが	oota-toyotarou	pron	1st		0	
+m181	s110	26	自ら	oota-toyotarou	pron	refl		0	
+m182	s110	26	わが	oota-toyotarou	pron	1st		0	
+m183	s110	26	少女	erisu	np			0	
+m184	s110	26	わが	oota-toyotarou	pron	1st		0	
+m185	s111	26	余	oota-toyotarou	pron	1st		0	
+m186	s111	26	少女	erisu	name			0	
+m187	s111	26	同郷人	ryuugakusei-hitomure	np			0	
+m188	s111	26	彼ら	ryuugakusei-hitomure	pron	3rd		0	
+m189	s111	26	余	oota-toyotarou	pron	1st		0	
+m190	s112	26	われら二人	oota_erisu	pron	1st		0	
