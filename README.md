@@ -13,7 +13,7 @@ evaluating parsers and large language models on the same task.
 - **Evaluation:** slot-level scoring of KWJA and of LLMs (local through Ollama,
   commercial through LiteLLM), with the prompts and model outputs used.
 
-Archived release: 10.5281/zenodo.24684970
+Archived release: https://doi.org/10.5281/zenodo.24684970
 
 ## Repository layout
 
