@@ -387,7 +387,7 @@ def build_header(tei, meta, ents, mentions, corpus: Corpus, knp_path, text_path)
         sub(rs, "resp", "reference and zero anaphora annotation")
         sub(rs, "name", meta["annotator"])
     ps = sub(fd, "publicationStmt")
-    sub(ps, "p", "Released under CC BY 4.0 as part of litcoref v0.1 (DOI …). Annotation schema v" + SCHEMA_VERSION + ".")
+    sub(ps, "p", "Released under CC BY 4.0 as part of litcoref v0.1 (DOI: https://doi.org/10.5281/zenodo.24683865). Annotation schema v" + SCHEMA_VERSION + ".")
     sd = sub(fd, "sourceDesc")
     bibl = sub(sd, "bibl")
     if meta.get("author"):
