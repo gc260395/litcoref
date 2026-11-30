@@ -1,0 +1,946 @@
+﻿key	sid	case	predicate	gold	n_wrong	top_wrong	category	dist_sent	text	kwja	gpt_a3_full	gpt_a3_window	gpt_b3_full	qwen_a3_full	qwen_a3_window	qwen_b3_full	sonnet_a3_full	sonnet_a3_window	sonnet_b3_full	wrong_by	sentence
+p45-ga	s11	ga	旅に		10	richo×10	empty_in_gold		地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	一年の後、公用で【旅に】出、汝水のほとりに宿った時、遂に発狂した。
+p91-ga	s22	ga	聞えた	richo	10	none×9	inter	1	地の文	other	none	none	none	none	none	none	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	叢の中から人間の声で「あぶないところだった」と繰返し呟くのが【聞えた。】
+p135-wo	s39	wo	厭わず	richo	10	none×9	intra	0	会話文	other	none	none	none	none	none	none	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	どうか、ほんの暫くでいいから、我が醜悪な今の外形を【厭わず、】曾て君の友李徴であったこの自分と話を交してくれないだろうか。
+p159-ga	s45	ga	旅に		10	richo×10	empty_in_gold		会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	今から一年程前、自分が【旅に】出て汝水のほとりに泊った夜のこと、一睡してから、ふと眼を覚ますと、戸外で誰かが我が名を呼んでいる。
+p204-ni	s59	ni	分らぬ	unspec_person	10	richo×6	exophora		会話文	none	none	richo	richo	none	richo	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	【分らぬ。】
+p206-ni	s61	ni	分らずに	unspec_person	10	none×7	exophora		会話文	none	none	none	none	none	none	none	richo_ensan	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	理由も【分らずに】押付けられたものを大人しく受取って、理由も分らずに生きて行くのが、我々生きもののさだめだ。
+p207-ga	s61	ga	押付けられた	unspec_person	10	none×7	exophora		会話文	other	none	none	none	none	richo	richo	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	理由も分らずに【押付けられた】ものを大人しく受取って、理由も分らずに生きて行くのが、我々生きもののさだめだ。
+p265-ga	s76	ga	ものだったんだろう	richo	10	none×9	inter	1	会話文	other	none	none	none	none	none	none	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	一体、獣でも人間でも、もとは何か他の【ものだったんだろう。】
+p268-ga	s77	ga	ものだったと	unspec_person	10	none×5	exophora		会話文	other	none	richo	none	richo	richo	richo	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	初めはそれを憶えているが、次第に忘れて了い、初めから今の形の【ものだったと】思い込んでいるのではないか？
+p291-ga	s87	ga	了う		10	richo×10	empty_in_gold		会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	己がすっかり人間でなくなって【了う】前に、一つ頼んで置きたいことがある。
+p295-ni	s88	ni	語る	ensan	10	none×7	intra	0	地の文	none	none	none	none	richo	richo	richo	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	袁傪はじめ一行は、息をのんで、叢中の声の【語る】不思議に聞入っていた。
+p319-ni	s98	ni	伝えないでは	unspec_person	10	none×9	exophora		会話文	other	none	none	none	none	none	none	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	作の巧拙は知らず、とにかく、産を破り心を狂わせてまで自分が生涯それに執着したところのものを、一部なりとも後代に【伝えないでは、】死んでも死に切れないのだ。
+p407-ga	s126	ga	求めて		10	richo×10	empty_in_gold		会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	己は詩によって名を成そうと思いながら、進んで師に就いたり、【求めて】詩友と交って切磋琢磨に努めたりすることをしなかった。
+p481-ni	s141	ni	発表できよう	unspec_person	10	none×8	exophora		会話文	none	none	none	none	richo	none	none	none	none	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	たとえ、今、己が頭の中で、どんな優れた詩を作ったにしたところで、どういう手段で【発表できよう。】
+p61-ga	s15	ga	なかった	unspec_person	9	none×6	exophora		地の文	other	none	none	unspec_person	richo	none	richo	none	none	none	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	その後李徴がどうなったかを知る者は、誰も【なかった。】
+p103-ga	s27	ga	峻峭な	richo	9	none×6	dep	1	地の文	richo	none	ensan	none	ensan	none	ensan	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	温和な袁傪の性格が、【峻峭な】李徴の性情と衝突しなかったためであろう。
+p210-ni	s61	ni	分らずに	unspec_person	9	none×6	exophora		会話文	none	none	none	unspec_person	none	none	none	richo	richo	richo_ensan	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	理由も分らずに押付けられたものを大人しく受取って、理由も【分らずに】生きて行くのが、我々生きもののさだめだ。
+p218-ga	s64	ga	塗れ	richo	9	none×8	intra	0	会話文	other	none	none	none	none	none	richo	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	再び自分の中の人間が目を覚ました時、自分の口は兎の血に【塗れ、】あたりには兎の毛が散らばっていた。
+p272-ga	s79	ga	しあわせに		9	richo×9	empty_in_gold		会話文	richo	richo	richo	none	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	己の中の人間の心がすっかり消えて了えば、恐らく、その方が、己は【しあわせに】なれるだろう。
+p288-ga	s85	ga	者でなければ	unspec_person	9	none×6	exophora		会話文	richo	unspec_person	none	none	richo	none	richo	none	none	none	kwja gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	己と同じ身の上に成った【者でなければ。】
+p299-ni	s89	ni	言う	ensan	9	none×9	inter	1	地の文	none	none	none	none	none	none	none	ensan	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	声は続けて【言う。】
+p324-wo	s99	wo	随って	richo	9	none×9	dep	0	地の文	none	none	none	none	none	none	none	none	richo	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	袁傪は部下に命じ、筆を執って叢中の声に【随って】書きとらせた。
+p328-ga	s101	ga	一読して	ensan	9	none×6	inter	2	地の文	other	none	none	none	none	none	none	unspec_person	unspec_person	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window	長短凡そ三十篇、格調高雅、意趣卓逸、【一読して】作者の才の非凡を思わせるものばかりである。
+p329-ni	s101	ni	思わせる	ensan	9	none×5	inter	2	地の文	none	none	none	none	richo	richo	richo	none	unspec_person	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window	長短凡そ三十篇、格調高雅、意趣卓逸、一読して作者の才の非凡を【思わせる】ものばかりである。
+p400-ga	s125	ga	いうべき	richo	9	none×6	inter	1	会話文	unspec_person	none	none	none	none	none	none	unspec_person	richo	unspec_person	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	しかし、それは臆病な自尊心とでも【いうべき】ものであった。
+p412-ga	s127	ga	潔しと		9	richo×9	empty_in_gold		会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	かといって、又、己は俗物の間に伍することも【潔しと】しなかった。
+p468-ga	s137	ga	堂々たる	unspec_person	9	none×8	exophora		会話文	other	unspec_person	none	none	none	none	none	none	none	none	kwja gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	己よりも遥かに乏しい才能でありながら、それを専一に磨いたがために、【堂々たる】詩家となった者が幾らでもいるのだ。
+p538-ni	s165	ni	戴けるならば	ensan	9	none×4	inter	2	会話文	none	richo	none	none	saishi	ensan	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって【戴けるならば、】自分にとって、恩倖、これに過ぎたるは莫い。
+p548-ga	s168	ga	戻って		9	richo×9	empty_in_gold		地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	李徴の声はしかし忽ち又先刻の自嘲的な調子に【戻って、】言った。
+p26-ga	s6	ga	肉落ち骨秀で	richo	8	none×7	intra	0	地の文	other	richo	richo	none	none	none	none	none	none	none	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	この頃からその容貌も峭刻となり、【肉落ち骨秀で、】眼光のみ徒らに炯々として、曾て進士に登第した頃の豊頬の美少年の俤は、何処に求めようもない。
+p60-ga	s15	ga	知る	unspec_person	8	none×5	exophora		地の文	other	none	none	none	richo	none	richo	none	unspec_person	unspec_person	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full	その後李徴がどうなったかを【知る】者は、誰もなかった。
+p69-ga	s17	ga	出る	richo	8	none×5	dep	0	地の文	richo	none	richo	none	ekiri	ekiri	ekiri	none	none	none	gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	次の朝未だ暗い中に出発しようとしたところ、駅吏が言うことに、これから先の道に人喰虎が【出る】故、旅人は白昼でなければ、通れない。
+p153-ni	s43	ni	語られた	ensan	8	none×6	intra	1	地の文	none	none	none	none	ensan	ensan	richo	none	none	richo_ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	青年時代に親しかった者同志の、あの隔てのない語調で、それ等が【語られた】後、袁傪は、李徴がどうして今の身となるに至ったかを訊ねた。
+p205-ni	s60	ni	判らぬ	unspec_person	8	richo×4	exophora		会話文	richo	unspec_person	richo_ensan	unspec_person	none	none	richo	richo	richo	richo_ensan	kwja gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	全く何事も我々には【判らぬ。】
+p267-ga	s77	ga	忘れて了い	unspec_person	8	richo×5	exophora		会話文	richo	none	none	unspec_person	richo	richo	richo	unspec_person	richo	none	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	初めはそれを憶えているが、次第に【忘れて了い、】初めから今の形のものだったと思い込んでいるのではないか？
+p277-ga	s81	ga	恐しく		8	richo×8	empty_in_gold		会話文	other	richo	richo	none	richo	richo	richo	richo	richo	richo	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	ああ、全く、どんなに、【恐しく、】哀しく、切なく思っているだろう！
+p278-ga	s81	ga	哀しく		8	richo×8	empty_in_gold		会話文	richo	none	richo	none	richo	richo	richo	richo	richo	richo	kwja gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	ああ、全く、どんなに、恐しく、【哀しく、】切なく思っているだろう！
+p311-ni	s96	ni	伝録して戴きたいのだ		8	richo×4	empty_in_gold		会話文	other	richo	richo	ensan	ensan	ensan	ensan	none	richo	richo	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	これを我が為に【伝録して戴きたいのだ。】
+p324-ni	s99	ni	随って		8	richo×7	empty_in_gold		地の文	richo	richo	richo	none	richo	richo_ensan	richo	richo	none	richo	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	袁傪は部下に命じ、筆を執って叢中の声に【随って】書きとらせた。
+p347-ni	s105	ni	言った	ensan	8	none×8	inter	3	地の文	none	none	none	none	none	none	none	ensan	none	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	旧詩を吐き終った李徴の声は、突然調子を変え、自らを嘲るか如くに【言った。】
+p363-ga	s110	ga	哀しく		8	ensan×8	empty_in_gold		地の文	ensan	none	ensan	none	ensan	ensan	ensan	ensan	ensan	ensan	kwja gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	（袁傪は昔の青年李徴の自嘲癖を思出しながら、【哀しく】聞いていた。
+p364-wo	s110	wo	聞いていた	richo	8	none×8	intra	0	地の文	none	none	none	none	none	none	none	none	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full	（袁傪は昔の青年李徴の自嘲癖を思出しながら、哀しく【聞いていた。】
+p382-ga	s120	ga	なったか		8	richo×8	empty_in_gold		会話文	none	richo	richo	richo	richo	richo	richo	richo	richo	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window	何故こんな運命に【なったか】判らぬと、先刻は言ったが、しかし、考えように依れば、思い当ることが全然ないでもない。
+p462-ga	s136	ga	厭う		8	richo×8	empty_in_gold		会話文	richo	richo	richo	richo	richo	richo	richo	none	richo	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	人生は何事をも為さぬには余りに長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を【厭う】怠惰とが己の凡てだったのだ。
+p466-ga	s137	ga	才能でありながら	unspec_person	8	none×6	exophora		会話文	none	richo	unspec_person	none	richo	none	none	unspec_person	none	none	kwja gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	己よりも遥かに乏しい【才能でありながら、】それを専一に磨いたがために、堂々たる詩家となった者が幾らでもいるのだ。
+p533-ga	s165	ga	お願だが		8	richo×6	empty_in_gold		会話文	none	ensan	ensan	none	richo	richo	richo	richo	richo	richo	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	厚かましい【お願だが、】彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p538-ga	s165	ga	戴けるならば	richo	8	ensan×8	intra	2	会話文	richo	ensan	ensan	ensan	ensan	richo	ensan	ensan	ensan	ensan	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって【戴けるならば、】自分にとって、恩倖、これに過ぎたるは莫い。
+p567-ni	s172	ni	見て貰いたい		8	ensan×4	empty_in_gold		会話文	ensan	richo	none	ensan	richo	ensan	ensan	none	richo	richo	kwja gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	又、今別れてから、前方百歩の所にある、あの丘に上ったら、此方を振りかえって【見て貰いたい。】
+p596-ga	s181	ga	思うと又		8	richo×6	empty_in_gold		地の文	richo	richo	richo	richo	tomomawari	richo	richo	none	tomomawari	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	虎は、既に白く光を失った月を仰いで、二声三声咆哮したかと【思うと、又、】元の叢に躍り入って、再びその姿を見なかった。
+p25-ga	s6	ga	なり	richo	7	none×6	intra	0	地の文	other	none	none	none	richo	richo	richo	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	この頃からその容貌も峭刻と【なり、】肉落ち骨秀で、眼光のみ徒らに炯々として、曾て進士に登第した頃の豊頬の美少年の俤は、何処に求めようもない。
+p38-ni	s9	ni	かけなかった	douhai	7	none×5	intra	0	地の文	other	none	none	none	richo	douhai	douhai	none	none	douhai	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full sonnet_a3_full sonnet_a3_window	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にも【かけなかった】その連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p44-ni	s10	ni	抑え難くなった	richo	7	none×7	intra	0	地の文	none	none	none	none	none	none	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	彼は怏々として楽しまず、狂悖の性は愈々【抑え難くなった。】
+p52-ni	s12	ni	分らぬ	richo	7	none×7	inter	2	地の文	none	none	none	none	none	none	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	或夜半、急に顔色を変えて寝床から起上ると、何か訳の【分らぬ】ことを叫びつつそのまま下にとび下りて、闇の中へ駈出した。
+p96-ga	s25	ga	徴子ではないか	richo	7	none×4	dep	0	会話文	other	none	none	none	ensan	ensan	richo	richo	none	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window sonnet_a3_window	「その声は、我が友、李【徴子ではないか？」】
+p102-ga	s27	ga	温和な	ensan	7	none×6	dep	1	地の文	other	none	none	none	ensan	none	ensan	none	ensan	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_window sonnet_a3_full sonnet_b3_full	【温和な】袁傪の性格が、峻峭な李徴の性情と衝突しなかったためであろう。
+p112-ni	s30	ni	答えた	ensan	7	none×7	inter	3	地の文	none	none	none	none	none	none	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	ややあって、低い声が【答えた。】
+p119-ga	s33	ga	出て来ないのかと	richo	7	ensan×6	inter	2	地の文	other	ensan	richo	ensan	ensan	ensan	ensan	richo	ensan	richo	kwja gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	そして、何故叢から【出て来ないのかと】問うた。
+p121-ni	s34	ni	答えて	ensan	7	none×6	inter	2	地の文	other	none	none	none	none	none	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	李徴の声が【答えて】言う。
+p122-ni	s34	ni	言う	ensan	7	none×7	inter	2	地の文	none	none	none	none	none	none	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	李徴の声が答えて【言う。】
+p147-ni	s41	ni	見えざる	ensan	7	none×4	intra	0	地の文	none	none	none	none	unspec_person	unspec_person	richo	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	彼は部下に命じて行列の進行を停め、自分は叢の傍に立って、【見えざる】声と対談した。
+p164-wo	s45	wo	呼んでいる	richo	7	none×6	intra	0	会話文	other	none	none	none	none	none	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	今から一年程前、自分が旅に出て汝水のほとりに泊った夜のこと、一睡してから、ふと眼を覚ますと、戸外で誰かが我が名を【呼んでいる。】
+p195-ga	s55	ga	夢でないと		7	richo×7	empty_in_gold		会話文	none	richo	richo	richo	richo	richo	none	none	richo	richo	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window sonnet_a3_window sonnet_b3_full	どうしても【夢でないと】悟らねばならなかった時、自分は茫然とした。
+p209-ga	s61	ga	受取って	unspec_person	7	richo×3	exophora		会話文	other	unspec_person	unspec_person	richo	none	none	none	unspec_person	richo	richo	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	理由も分らずに押付けられたものを大人しく【受取って、】理由も分らずに生きて行くのが、我々生きもののさだめだ。
+p231-ni	s68	ni	誦んずることも出来る		7	richo×7	empty_in_gold		会話文	none	richo	none	richo	richo	none	richo	richo	richo	richo	gpt_a3_full gpt_b3_full qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	そういう時には、曾ての日と同じく、人語も操れれば、複雑な思考にも堪え得るし、経書の章句を【誦んずることも出来る。】
+p258-ga	s75	ga	して		7	richo×7	empty_in_gold		会話文	none	richo	richo	none	richo	richo	richo	richo	richo	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎と【して】狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p269-ga	s77	ga	思い込んでいるのではないか	unspec_person	7	richo×5	exophora		会話文	richo	unspec_person	richo	unspec_person	richo	richo	richo	none	unspec_person	none	kwja gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	初めはそれを憶えているが、次第に忘れて了い、初めから今の形のものだったと【思い込んでいるのではないか？】
+p301-ga	s91	ga	して		7	richo×7	empty_in_gold		会話文	none	none	richo	none	richo	richo	richo	richo	richo	richo	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	自分は元来詩人と【して】名を成す積りでいた。
+p384-ni	s120	ni	言ったが	ensan	7	none×7	inter	5	会話文	none	none	none	none	none	none	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	何故こんな運命になったか判らぬと、先刻は【言ったが、】しかし、考えように依れば、思い当ることが全然ないでもない。
+p391-ga	s122	ga	尊大だと	richo	7	unspec_person×4	intra	0	会話文	richo	unspec_person	unspec_person	unspec_person	none	none	richo	unspec_person	richo	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window sonnet_a3_full sonnet_b3_full	人々は己を倨傲だ、【尊大だと】いった。
+p396-ni	s124	ni	いわれた	unspec_person	7	none×7	exophora		会話文	unspec_person	unspec_person	none	none	none	none	none	none	none	unspec_person	gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window	勿論、曾ての郷党の鬼才と【いわれた】自分に、自尊心が無かったとは云わない。
+p434-ga	s130	ga	なった		7	richo×7	empty_in_gold		会話文	richo	richo	richo	richo	richo	richo	richo	none	none	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	己は次第に世と離れ、人と遠ざかり、憤悶と慙恚とによって益々己の内なる臆病な自尊心を飼いふとらせる結果に【なった。】
+p438-ga	s131	ga	いう		7	unspec_person×4	empty_in_gold		会話文	unspec_person	richo	richo	none	narrator	none	none	unspec_person	unspec_person	unspec_person	kwja gpt_a3_full gpt_a3_window qwen_a3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	人間は誰でも猛獣使であり、その猛獣に当るのが、各人の性情だと【いう。】
+p452-ga	s135	ga	訳だ		7	richo×7	empty_in_gold		会話文	none	richo	richo	none	richo	none	richo	richo	richo	richo	gpt_a3_full gpt_a3_window qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	今思えば、全く、己は、己の有っていた僅かばかりの才能を空費して了った【訳だ。】
+p476-ga	s140	ga	しての		7	richo×7	empty_in_gold		会話文	none	richo	none	none	richo	richo	richo	richo	richo	richo	gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	己には最早人間と【しての】生活は出来ない。
+p519-ni	s158	ni	言った	ensan	7	none×7	inter	43	地の文	none	none	none	none	none	none	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	酔わねばならぬ時が、（虎に還らねばならぬ時が）近づいたから、と、李徴の声が【言った。】
+p526-ga	s162	ga	ない		7	saishi×4	empty_in_gold		会話文	other	saishi	richo	none	richo	none	richo	saishi	saishi	saishi	gpt_a3_full gpt_a3_window qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	固より、己の運命に就いては知る筈が【ない。】
+p530-ni	s164	ni	明かさないで	saishi	7	none×4	inter	1	会話文	saishi	none	none	none	ensan	ensan	ensan	saishi	none	saishi	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	決して今日のことだけは【明かさないで】欲しい。
+p531-ni	s164	ni	欲しい		7	ensan×4	empty_in_gold		会話文	saishi	none	none	none	saishi	ensan	ensan	ensan	ensan	richo	kwja qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	決して今日のことだけは明かさないで【欲しい。】
+p533-ni	s165	ni	お願だが		7	ensan×6	empty_in_gold		会話文	none	saishi	none	none	ensan	ensan	ensan	ensan	ensan	ensan	gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	厚かましい【お願だが、】彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p536-ga	s165	ga	ないように		7	ensan×3	empty_in_gold		会話文	other	ensan	ensan	none	ensan	richo	richo	saishi	saishi	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することの【ないように】計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p549-ni	s168	ni	言った	ensan	7	none×7	inter	1	地の文	none	none	none	none	none	none	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	李徴の声はしかし忽ち又先刻の自嘲的な調子に戻って、【言った。】
+p580-ga	s177	ga	堪え得ざるが	richo	7	none×6	inter	2	地の文	other	none	none	none	richo	none	none	richo	richo	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_window qwen_b3_full sonnet_b3_full	叢の中からは、又、【堪え得ざるが】如き悲泣の声が洩れた。
+p583-ga	s178	ga	涙の		7	ensan×7	empty_in_gold		地の文	none	ensan	ensan	ensan	ensan	ensan	ensan	none	ensan	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	袁傪も幾度か叢を振返りながら、【涙の】中に出発した。
+p587-ni	s179	ni	言われた	richo	7	none×4	inter	4	地の文	unspec_person	richo	none	richo	none	none	none	tomomawari	richo	tomomawari	kwja gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	一行が丘の上についた時、彼等は、【言われた】通りに振返って、先程の林間の草地を眺めた。
+p1-ga	s1	ga	若くして	richo	6	none×6	intra	0	地の文	richo	none	none	none	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	隴西の李徴は博学才穎、天宝の末年、【若くして】名を虎榜に連ね、ついで江南尉に補せられたが、性、狷介、自ら恃むところ頗る厚く、賤吏に甘んずるを潔しとしなかった。
+p37-ga	s9	ga	して		6	richo×6	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物と【して】歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p62-ga	s16	ga	いう		6	ensan×6	empty_in_gold		地の文	none	ensan	ensan	ensan	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	翌年、監察御史、陳郡の袁傪と【いう】者、勅命を奉じて嶺南に使し、途に商於の地に宿った。
+p74-ga	s18	ga	宜しいでしょうと		6	ensan×5	empty_in_gold		地の文	other	none	ensan	none	ekiri	ensan	ensan	ensan	none	ensan	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	今はまだ朝が早いから、今少し待たれたが【宜しいでしょうと。】
+p76-wo	s19	wo	恃み	tomomawari	6	none×5	intra	0	地の文	other	none	none	tomomawari	none	none	none	tomomawari	tomomawari	tomomawari	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は、しかし、供廻りの多勢なのを【恃み、】駅吏の言葉を斥けて、出発した。
+p81-ga	s20	ga	叢の		6	richo×6	empty_in_gold		地の文	none	richo	richo	richo	richo	none	richo	richo	none	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_b3_full sonnet_a3_full	残月の光をたよりに林中の草地を通って行った時、果して一匹の猛虎が【叢の】中から躍り出た。
+p84-ga	s21	ga	見えたが	richo	6	none×6	dep	0	地の文	richo	richo	richo	richo	none	none	none	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	虎は、あわや袁傪に躍りかかるかと【見えたが、】忽ち身を飜して、元の叢に隠れた。
+p98-ga	s26	ga	少かった		6	richo×3	empty_in_gold		地の文	other	richo	richo	richo	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は李徴と同年に進士の第に登り、友人の【少かった】李徴にとっては、最も親しい友であった。
+p99-ni	s26	ni	とっては		6	richo×6	empty_in_gold		地の文	none	none	richo	none	richo	richo	richo	none	richo	richo	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	袁傪は李徴と同年に進士の第に登り、友人の少かった李徴に【とっては、】最も親しい友であった。
+p101-ni	s26	ni	友であった		6	richo×6	empty_in_gold		地の文	none	none	none	richo	richo	richo	richo	none	richo	richo	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	袁傪は李徴と同年に進士の第に登り、友人の少かった李徴にとっては、最も親しい【友であった。】
+p107-ni	s29	ni	思われる	ensan	6	none×5	inter	2	地の文	none	none	none	none	ensan	ensan	ensan	narrator	ensan	none	kwja gpt_a3_full gpt_a3_window gpt_b3_full sonnet_a3_full sonnet_b3_full	しのび泣きかと【思われる】微かな声が時々洩れるばかりである。
+p118-ni	s32	ni	叙した		6	richo×6	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	袁傪は恐怖を忘れ、馬から下りて叢に近づき、懐かしげに久闊を【叙した。】
+p132-ga	s38	ga	懐かしい		6	richo×6	empty_in_gold		会話文	none	richo	richo	richo	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	しかし、今、図らずも故人に遇うことを得て、愧赧の念をも忘れる程に【懐かしい。】
+p132-ni	s38	ni	懐かしい		6	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	しかし、今、図らずも故人に遇うことを得て、愧赧の念をも忘れる程に【懐かしい。】
+p141-ga	s40	ga	素直に		6	ensan×6	empty_in_gold		地の文	none	ensan	ensan	ensan	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	後で考えれば不思議だったが、その時、袁傪は、この超自然の怪異を、実に【素直に】受容れて、少しも怪もうとしなかった。
+p148-ni	s41	ni	対談した		6	richo×5	empty_in_gold		地の文	none	none	none	none	richo	ensan	richo	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	彼は部下に命じて行列の進行を停め、自分は叢の傍に立って、見えざる声と【対談した。】
+p158-ni	s44	ni	語った	ensan	6	none×6	inter	1	地の文	none	none	none	none	none	ensan	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_b3_full	草中の声は次のように【語った。】
+p164-ga	s45	ga	呼んでいる	unspec_person	6	richo×3	exophora		会話文	other	unspec_person	none	unspec_person	richo	richo	richo	unspec_person	none	unspec_person	kwja gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	今から一年程前、自分が旅に出て汝水のほとりに泊った夜のこと、一睡してから、ふと眼を覚ますと、戸外で誰かが我が名を【呼んでいる。】
+p211-ga	s61	ga	生きて行く	unspec_person	6	none×3	exophora		会話文	other	unspec_person	unspec_person	unspec_person	none	none	none	unspec_person	richo	richo_ensan	kwja qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window sonnet_b3_full	理由も分らずに押付けられたものを大人しく受取って、理由も分らずに【生きて行く】のが、我々生きもののさだめだ。
+p216-ga	s63	ga	消した	richo	6	none×6	dep	0	会話文	richo	richo	richo	richo	none	none	none	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	しかし、その時、眼の前を一匹の兎が駈け過ぎるのを見た途端に、自分の中の人間は忽ち姿を【消した。】
+p231-ga	s68	ga	誦んずることも出来る	richo	6	none×6	inter	1	会話文	richo	none	richo	none	none	richo	none	none	richo	none	gpt_a3_full gpt_b3_full qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_b3_full	そういう時には、曾ての日と同じく、人語も操れれば、複雑な思考にも堪え得るし、経書の章句を【誦んずることも出来る。】
+p262-wo	s75	wo	認める	ensan	6	none×6	dep	0	会話文	none	none	none	ensan	none	ensan	none	ensan	none	ensan	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_b3_full sonnet_a3_window	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と【認める】ことなく、君を裂き喰うて何の悔も感じないだろう。
+p275-ga	s80	ga	恐しく		6	richo×6	empty_in_gold		会話文	other	richo	richo	richo	none	none	richo	richo	richo	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_b3_full sonnet_a3_full sonnet_a3_window	だのに、己の中の人間は、その事を、この上なく【恐しく】感じているのだ。
+p279-ga	s81	ga	切なく		6	richo×6	empty_in_gold		会話文	none	richo	richo	none	richo	richo	none	none	richo	richo	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window sonnet_a3_window sonnet_b3_full	ああ、全く、どんなに、恐しく、哀しく、【切なく】思っているだろう！
+p287-ga	s85	ga	成った	unspec_person	6	richo×3	exophora		会話文	other	none	unspec_person	none	richo	richo	richo	unspec_person	unspec_person	unspec_person	kwja gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	己と同じ身の上に【成った】者でなければ。
+p295-ga	s88	ga	語る	richo	6	ensan×3	inter	1	地の文	other	richo	none	none	ensan	ensan	ensan	richo	richo	richo	kwja gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	袁傪はじめ一行は、息をのんで、叢中の声の【語る】不思議に聞入っていた。
+p324-ga	s99	ga	随って	tomomawari	6	ensan×5	intra	0	地の文	ensan	none	ensan	tomomawari	ensan	ensan	ensan	tomomawari	tomomawari	tomomawari	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は部下に命じ、筆を執って叢中の声に【随って】書きとらせた。
+p325-ni	s99	ni	書きとらせた	tomomawari	6	none×3	intra	0	地の文	none	tomomawari	tomomawari	tomomawari	richo	richo_ensan	richo	none	tomomawari	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	袁傪は部下に命じ、筆を執って叢中の声に随って【書きとらせた。】
+p371-ga	s116	ga	言う	richo	6	none×5	intra	0	地の文	ensan	none	none	none	none	richo	richo	none	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full sonnet_a3_full	その詩に【言う。】
+p378-ga	s118	ga	忘れ	tomomawari	6	unspec_person×3	intra	0	地の文	tomomawari	tomomawari	unspec_person	unspec_person	none	none	unspec_person	tomomawari	tomomawari	richo_ensan	gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_b3_full	人々は最早、事の奇異を【忘れ、】粛然として、この詩人の薄倖を嘆じた。
+p379-ga	s118	ga	粛然として	tomomawari	6	none×4	intra	0	地の文	tomomawari	none	unspec_person	none	none	none	unspec_person	tomomawari	tomomawari	tomomawari	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	人々は最早、事の奇異を忘れ、【粛然として、】この詩人の薄倖を嘆じた。
+p383-ni	s120	ni	判らぬと	richo	6	none×6	inter	1	会話文	none	none	none	richo	none	none	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	何故こんな運命になったか【判らぬと、】先刻は言ったが、しかし、考えように依れば、思い当ることが全然ないでもない。
+p432-ga	s130	ga	臆病な		6	richo×6	empty_in_gold		会話文	other	richo	richo	richo	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	己は次第に世と離れ、人と遠ざかり、憤悶と慙恚とによって益々己の内なる【臆病な】自尊心を飼いふとらせる結果になった。
+p443-ga	s134	ga	苦しめ		6	richo×6	empty_in_gold		会話文	other	none	richo	richo	richo	richo	richo	none	richo	none	gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	これが己を損い、妻子を【苦しめ、】友人を傷つけ、果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p453-ga	s136	ga	為さぬには	unspec_person	6	richo×4	exophora		会話文	other	richo	none	unspec_person	richo	richo	richo	unspec_person	unspec_person	unspec_person	kwja gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	人生は何事をも【為さぬには】余りに長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p456-ga	s136	ga	為すには	unspec_person	6	richo×5	exophora		会話文	unspec_person	richo	richo	unspec_person	none	richo	richo	unspec_person	richo	unspec_person	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	人生は何事をも為さぬには余りに長いが、何事かを【為すには】余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p504-ga	s152	ga	分ってくれる		6	unspec_person×3	empty_in_gold		会話文	other	none	none	unspec_person	richo	richo	richo	unspec_person	none	unspec_person	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	天に躍り地に伏して嘆いても、誰一人己の気持を【分ってくれる】者はない。
+p515-ni	s157	ni	告げねばならぬ	ensan	6	none×5	inter	42	地の文	unspec_person	none	none	none	none	ensan	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_b3_full	最早、別れを【告げねばならぬ。】
+p534-ga	s165	ga	憐れんで	ensan	6	richo×6	inter	2	会話文	richo	richo	ensan	richo	richo	richo	richo	ensan	ensan	ensan	kwja gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を【憐れんで、】今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p537-ni	s165	ni	計らって		6	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	saishi	richo	saishi	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように【計らって】戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p541-ni	s165	ni	莫い		6	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは【莫い。】
+p557-ni	s171	ni	附加えて		6	ensan×6	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	ensan	ensan	ensan	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	そうして、【附加えて】言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を認めずに襲いかかるかも知れないから。
+p559-ni	s171	ni	通らないで欲しい		6	ensan×4	empty_in_gold		会話文	none	ensan	ensan	none	ensan	richo	ensan	none	richo	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を【通らないで欲しい、】その時には自分が酔っていて故人を認めずに襲いかかるかも知れないから。
+p575-ga	s175	ga	為であると		6	richo×6	empty_in_gold		会話文	none	richo	richo	none	richo	none	richo	richo	richo	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に起させない【為であると。】
+p585-ga	s179	ga	丘の		6	tomomawari×6	empty_in_gold		地の文	other	tomomawari	tomomawari	none	tomomawari	tomomawari	tomomawari	none	tomomawari	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	一行が【丘の】上についた時、彼等は、言われた通りに振返って、先程の林間の草地を眺めた。
+p6-ga	s1	ga	厚く	richo	5	none×5	intra	0	地の文	none	richo	richo	none	richo	richo	richo	none	none	none	kwja gpt_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に補せられたが、性、狷介、自ら恃むところ頗る【厚く、】賤吏に甘んずるを潔しとしなかった。
+p57-ga	s14	ga	捜索しても	unspec_person	5	richo×3	exophora		地の文	richo	unspec_person	unspec_person	none	richo	none	richo	unspec_person	unspec_person	unspec_person	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	附近の山野を【捜索しても、】何の手掛りもない。
+p68-ni	s17	ni	言う	ensan	5	none×5	inter	1	地の文	none	none	none	none	ensan	ensan	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_b3_full	次の朝未だ暗い中に出発しようとしたところ、駅吏が【言う】ことに、これから先の道に人喰虎が出る故、旅人は白昼でなければ、通れない。
+p75-ga	s19	ga	多勢な	tomomawari	5	ensan×3	intra		地の文	other	tomomawari	tomomawari	none	ensan	ensan	ensan	tomomawari	tomomawari	tomomawari	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は、しかし、供廻りの【多勢な】のを恃み、駅吏の言葉を斥けて、出発した。
+p84-ni	s21	ni	見えたが	ensan	5	none×2	intra	0	地の文	unspec_person	ensan	ensan	none	ensan	ensan	ensan	narrator	narrator	none	kwja gpt_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	虎は、あわや袁傪に躍りかかるかと【見えたが、】忽ち身を飜して、元の叢に隠れた。
+p87-ni	s22	ni	あぶない		5	ensan×5	empty_in_gold		会話文	none	ensan	ensan	none	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	叢の中から人間の声で【「あぶない】ところだった」と繰返し呟くのが聞えた。
+p92-ni	s23	ni	あった		5	ensan×3	empty_in_gold		地の文	other	none	none	none	none	richo	richo	ensan	ensan	ensan	qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	その声に袁傪は聞き憶えが【あった。】
+p93-ga	s24	ga	咄嗟に		5	ensan×5	empty_in_gold		地の文	none	ensan	none	ensan	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	驚懼の中にも、彼は【咄嗟に】思いあたって、叫んだ。
+p117-ga	s32	ga	懐かしげに		5	ensan×5	empty_in_gold		地の文	ensan	none	none	none	ensan	ensan	ensan	none	ensan	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	袁傪は恐怖を忘れ、馬から下りて叢に近づき、【懐かしげに】久闊を叙した。
+p124-ga	s36	ga	あさましい		5	richo×5	empty_in_gold		会話文	other	richo	richo	none	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	どうして、おめおめと故人の前に【あさましい】姿をさらせようか。
+p124-ni	s36	ni	あさましい		5	ensan×5	empty_in_gold		会話文	none	ensan	ensan	none	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	どうして、おめおめと故人の前に【あさましい】姿をさらせようか。
+p126-ni	s37	ni	現せば	ensan	5	none×5	intra	1	会話文	none	ensan	none	ensan	ensan	ensan	ensan	none	none	none	kwja gpt_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	かつ又、自分が姿を【現せば、】必ず君に畏怖嫌厭の情を起させるに決っているからだ。
+p130-ni	s38	ni	得て		5	ensan×5	empty_in_gold		会話文	none	ensan	none	ensan	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	しかし、今、図らずも故人に遇うことを【得て、】愧赧の念をも忘れる程に懐かしい。
+p137-ni	s39	ni	交してくれないだろうか	richo	5	ensan×3	dep	0	会話文	none	richo	richo	none	ensan	ensan	ensan	richo	richo	richo	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	どうか、ほんの暫くでいいから、我が醜悪な今の外形を厭わず、曾て君の友李徴であったこの自分と話を【交してくれないだろうか。】
+p139-ga	s40	ga	不思議だったが		5	ensan×4	empty_in_gold		地の文	ensan	none	none	none	ensan	ensan	ensan	none	narrator	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	後で考えれば【不思議だったが、】その時、袁傪は、この超自然の怪異を、実に素直に受容れて、少しも怪もうとしなかった。
+p155-ga	s43	ga	至ったかを	richo	5	ensan×4	dep	0	地の文	richo	richo	ensan	richo	ensan	ensan	ensan	richo	none	richo	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	青年時代に親しかった者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに【至ったかを】訊ねた。
+p173-ga	s48	ga	無我夢中で		5	richo×5	empty_in_gold		会話文	none	richo	richo	none	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	【無我夢中で】駈けて行く中に、何時しか途は山林に入り、しかも、知らぬ間に自分は左右の手で地を攫んで走っていた。
+p225-ga	s66	ga	忍びない	richo	5	none×4	inter	2	会話文	other	none	richo	none	richo	none	richo	richo	richo	none	kwja gpt_a3_full gpt_b3_full qwen_a3_window sonnet_b3_full	それ以来今までにどんな所行をし続けて来たか、それは到底語るに【忍びない。】
+p229-ga	s68	ga	複雑な		5	richo×5	empty_in_gold		会話文	other	richo	richo	none	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	そういう時には、曾ての日と同じく、人語も操れれば、【複雑な】思考にも堪え得るし、経書の章句を誦んずることも出来る。
+p232-ga	s69	ga	しての		5	richo×5	empty_in_gold		会話文	none	none	none	none	richo	none	richo	richo	richo	richo	qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	その人間の心で、虎と【しての】己の残虐な行のあとを見、己の運命をふりかえる時が、最も情なく、恐しく、憤ろしい。
+p285-ni	s84	ni	分らない	unspec_person	5	none×3	exophora		会話文	other	none	unspec_person	unspec_person	none	narrator	none	unspec_person	unspec_person	unspec_person	kwja gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	誰にも【分らない。】
+p294-ga	s88	ga	のんで	ensan	5	tomomawari×4	intra	0	地の文	other	tomomawari	ensan	tomomawari	ensan	ensan	ensan	tomomawari	tomomawari	ensan	kwja gpt_a3_full gpt_b3_full sonnet_a3_full sonnet_a3_window	袁傪はじめ一行は、息を【のんで、】叢中の声の語る不思議に聞入っていた。
+p296-ga	s88	ga	不思議に		5	ensan×3	empty_in_gold		地の文	none	tomomawari	ensan	none	ensan	none	ensan	none	tomomawari	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_b3_full sonnet_a3_window	袁傪はじめ一行は、息をのんで、叢中の声の語る【不思議に】聞入っていた。
+p308-ni	s94	ni	判らなくなっていよう	richo	5	none×5	inter	3	会話文	none	none	none	none	richo	none	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_window	遺稿の所在も最早【判らなくなっていよう。】
+p311-ga	s96	ga	伝録して戴きたいのだ	ensan	5	richo×5	inter	8	会話文	richo	ensan	ensan	richo	richo	richo	richo	ensan	ensan	ensan	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	これを我が為に【伝録して戴きたいのだ。】
+p327-ga	s100	ga	響いた		5	richo×5	empty_in_gold		地の文	other	none	none	none	richo	richo	richo	richo	none	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	李徴の声は叢の中から朗々と【響いた。】
+p348-ga	s106	ga	羞しい		5	richo×5	empty_in_gold		会話文	other	none	none	richo	richo	richo	richo	none	richo	none	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	【羞しい】ことだが、今でも、こんなあさましい身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に見ることがあるのだ。
+p349-ga	s106	ga	ことだが		5	richo×5	empty_in_gold		会話文	none	richo	richo	none	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	羞しい【ことだが、】今でも、こんなあさましい身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に見ることがあるのだ。
+p356-ga	s107	ga	夢にだよ		5	richo×5	empty_in_gold		会話文	none	richo	none	none	none	richo	none	richo	richo	richo	gpt_a3_full qwen_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	岩窟の中に横たわって見る【夢にだよ。】
+p357-ni	s108	ni	嗤ってくれ		5	richo×3	empty_in_gold		会話文	none	none	none	none	ensan	richo	ensan	richo	none	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_b3_full	【嗤ってくれ。】
+p373-ga	s117	ga	異物		5	richo×5	empty_in_gold		地の文	none	richo	richo	none	none	none	none	richo	richo	richo	gpt_a3_full gpt_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	偶因狂疾成殊類　災患相仍不可逃今日爪牙誰敢敵　当時声跡共相高我為【異物】蓬茅下　君已乗軺気勢豪此夕渓山対明月　不成長嘯但成臯時に、残月、光冷やかに、白露は地に滋く、樹間を渡る冷風は既に暁の近きを告げていた。
+p380-ga	s118	ga	嘆じた	tomomawari	5	unspec_person×4	dep	0	地の文	tomomawari	tomomawari	unspec_person	unspec_person	unspec_person	none	unspec_person	tomomawari	tomomawari	tomomawari	gpt_a3_window gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	人々は最早、事の奇異を忘れ、粛然として、この詩人の薄倖を【嘆じた。】
+p417-ga	s129	ga	非ざる	richo	5	none×4	intra	0	会話文	other	none	none	none	richo	richo	richo	richo	none	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full sonnet_a3_window	己の珠に【非ざる】ことを惧れるが故に、敢て刻苦して磨こうともせず、又、己の珠なるべきを半ば信ずるが故に、碌々として瓦に伍することも出来なかった。
+p419-ga	s129	ga	故に		5	richo×5	empty_in_gold		会話文	none	richo	richo	none	richo	richo	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	己の珠に非ざることを惧れるが【故に、】敢て刻苦して磨こうともせず、又、己の珠なるべきを半ば信ずるが故に、碌々として瓦に伍することも出来なかった。
+p435-ga	s131	ga	使であり	unspec_person	5	none×4	exophora		会話文	other	unspec_person	unspec_person	none	none	none	none	unspec_person	unspec_person	unspec_person	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	人間は誰でも猛獣【使であり、】その猛獣に当るのが、各人の性情だという。
+p441-ga	s133	ga	虎だったのだ		5	richo×5	empty_in_gold		会話文	other	none	richo	none	richo	richo	richo	none	richo	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	【虎だったのだ。】
+p460-ga	s136	ga	暴露するかも知れないとの	richo	5	none×4	intra	1	会話文	other	none	none	none	richo	richo	richo	richo	none	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full sonnet_a3_window	人生は何事をも為さぬには余りに長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を【暴露するかも知れないとの】卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p469-ga	s137	ga	なった	unspec_person	5	richo×3	exophora		会話文	other	unspec_person	unspec_person	unspec_person	richo	richo	richo	unspec_person	none	unspec_person	kwja qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	己よりも遥かに乏しい才能でありながら、それを専一に磨いたがために、堂々たる詩家と【なった】者が幾らでもいるのだ。
+p470-ga	s137	ga	いるのだ	unspec_person	5	richo×2	exophora		会話文	other	unspec_person	unspec_person	unspec_person	richo	none	richo	unspec_person	none	unspec_person	kwja qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	己よりも遥かに乏しい才能でありながら、それを専一に磨いたがために、堂々たる詩家となった者が幾らでも【いるのだ。】
+p474-ga	s139	ga	灼かれるような		5	richo×5	empty_in_gold		会話文	richo	none	richo	none	richo	richo	richo	none	none	none	kwja gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	それを思うと、己は今も胸を【灼かれるような】悔を感じる。
+p494-ni	s149	ni	分って貰えないかと	unspec_person	5	richo×3	exophora		会話文	other	unspec_person	unspec_person	unspec_person	none	unspec_person	richo	unspec_person	richo	richo	kwja qwen_a3_full qwen_b3_full sonnet_a3_window sonnet_b3_full	誰かにこの苦しみが【分って貰えないかと。】
+p508-ga	s153	ga	理解してくれなかったように	unspec_person	5	none×3	exophora		会話文	other	none	unspec_person	unspec_person	none	richo	none	unspec_person	unspec_person	unspec_person	kwja gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	ちょうど、人間だった頃、己の傷つき易い内心を誰も【理解してくれなかったように。】
+p508-ni	s153	ni	理解してくれなかったように	richo	5	none×5	intra	0	会話文	none	none	none	richo	richo	none	richo	richo	none	richo	kwja gpt_a3_full gpt_a3_window qwen_a3_window sonnet_a3_window	ちょうど、人間だった頃、己の傷つき易い内心を誰も【理解してくれなかったように。】
+p524-ga	s162	ga	就いては		5	saishi×3	empty_in_gold		会話文	none	none	none	none	richo	none	richo	saishi	saishi	saishi	qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	固より、己の運命に【就いては】知る筈がない。
+p528-ni	s163	ni	死んだと		5	saishi×5	empty_in_gold		会話文	none	saishi	saishi	none	saishi	saishi	saishi	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	君が南から帰ったら、己は既に【死んだと】彼等に告げて貰えないだろうか。
+p534-wo	s165	wo	憐れんで	saishi	5	none×4	intra	0	会話文	other	none	saishi	saishi	none	none	none	saishi	saishi	saishi	kwja gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を【憐れんで、】今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p547-ga	s168	ga	自嘲的な		5	richo×5	empty_in_gold		地の文	other	none	richo	none	richo	richo	richo	none	richo	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	李徴の声はしかし忽ち又先刻の【自嘲的な】調子に戻って、言った。
+p559-ga	s171	ga	通らないで欲しい	ensan	5	richo×5	intra	0	会話文	ensan	richo	richo	richo	richo	ensan	richo	ensan	ensan	ensan	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_full qwen_b3_full	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を【通らないで欲しい、】その時には自分が酔っていて故人を認めずに襲いかかるかも知れないから。
+p563-ga	s172	ga	別れてから	richo_ensan	5	ensan×3	inter	1	会話文	ensan	richo_ensan	richo_ensan	none	ensan	richo	ensan	richo_ensan	richo_ensan	richo_ensan	kwja gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	又、今【別れてから、】前方百歩の所にある、あの丘に上ったら、此方を振りかえって見て貰いたい。
+p577-ga	s176	ga	懇ろに		5	ensan×5	empty_in_gold		地の文	none	ensan	ensan	none	ensan	ensan	ensan	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は叢に向って、【懇ろに】別れの言葉を述べ、馬に上った。
+p578-ni	s176	ni	述べ	richo	5	none×5	inter	1	地の文	none	none	none	none	richo	richo	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full qwen_b3_full	袁傪は叢に向って、懇ろに別れの言葉を【述べ、】馬に上った。
+p598-ga	s181	ga	見なかった	tomomawari	5	richo×4	inter	1	地の文	richo	richo	tomomawari	tomomawari	none	richo	richo	tomomawari	tomomawari	tomomawari	kwja gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	虎は、既に白く光を失った月を仰いで、二声三声咆哮したかと思うと、又、元の叢に躍り入って、再びその姿を【見なかった。】
+p18-ga	s3	ga	しての		4	richo×4	empty_in_gold		地の文	none	none	none	none	richo	none	none	richo	richo	richo	qwen_a3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	下吏となって長く膝を俗悪な大官の前に屈するよりは、詩家と【しての】名を死後百年に遺そうとしたのである。
+p28-ga	s6	ga	登第した	richo	4	none×3	intra	0	地の文	other	richo	richo	richo	none	none	none	richo	richo	richo	kwja qwen_a3_full qwen_a3_window qwen_b3_full	この頃からその容貌も峭刻となり、肉落ち骨秀で、眼光のみ徒らに炯々として、曾て進士に【登第した】頃の豊頬の美少年の俤は、何処に求めようもない。
+p35-ga	s8	ga	ためでもある		4	richo×4	empty_in_gold		地の文	other	richo	none	none	none	richo	richo	none	richo	none	gpt_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	一方、これは、己の詩業に半ば絶望した【ためでもある。】
+p38-wo	s9	wo	かけなかった		4	douhai×3	empty_in_gold		地の文	other	douhai	none	richo	none	none	none	douhai	douhai	none	gpt_a3_full gpt_b3_full sonnet_a3_full sonnet_a3_window	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にも【かけなかった】その連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p39-ni	s9	ni	拝さねばならぬ	douhai	4	none×4	intra	0	地の文	none	none	none	none	douhai	douhai	douhai	douhai	douhai	douhai	kwja gpt_a3_full gpt_a3_window gpt_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を【拝さねばならぬ】ことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p40-ga	s9	ga	傷けたかは		4	richo×3	empty_in_gold		地の文	other	none	none	none	richo	richo	richo	none	none	douhai	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に【傷けたかは、】想像に難くない。
+p41-ni	s9	ni	難くない		4	narrator×3	empty_in_gold		地の文	other	none	none	none	none	richo	none	narrator	narrator	narrator	qwen_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に【難くない。】
+p44-ga	s10	ga	抑え難くなった		4	richo×4	empty_in_gold		地の文	other	none	richo	none	richo	richo	richo	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	彼は怏々として楽しまず、狂悖の性は愈々【抑え難くなった。】
+p49-ga	s12	ga	急に		4	richo×4	empty_in_gold		地の文	none	none	richo	none	richo	richo	richo	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	或夜半、【急に】顔色を変えて寝床から起上ると、何か訳の分らぬことを叫びつつそのまま下にとび下りて、闇の中へ駈出した。
+p59-ga	s15	ga	なったかを	richo	4	none×3	dep	0	地の文	richo	richo	none	unspec_person	richo	none	richo	richo	none	richo	gpt_a3_window gpt_b3_full qwen_a3_window sonnet_a3_window	その後李徴がどう【なったかを】知る者は、誰もなかった。
+p71-ga	s17	ga	通れない	unspec_person	4	ekiri×2	exophora		地の文	other	unspec_person	unspec_person	unspec_person	ekiri	none	ekiri	unspec_person	unspec_person	unspec_person	kwja qwen_a3_full qwen_a3_window qwen_b3_full	次の朝未だ暗い中に出発しようとしたところ、駅吏が言うことに、これから先の道に人喰虎が出る故、旅人は白昼でなければ、【通れない。】
+p73-ni	s18	ni	待たれたが		4	ensan×2	empty_in_gold		地の文	none	none	none	none	ensan	ensan	ekiri	none	none	ekiri	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_b3_full	今はまだ朝が早いから、今少し【待たれたが】宜しいでしょうと。
+p74-ni	s18	ni	宜しいでしょうと		4	ensan×2	empty_in_gold		地の文	none	none	none	none	ensan	tomomawari	ekiri	none	ensan	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	今はまだ朝が早いから、今少し待たれたが【宜しいでしょうと。】
+p83-ga	s21	ga	躍りかかるかと	richo	4	none×4	intra	0	地の文	richo	richo	none	none	none	richo	none	richo	richo	richo	gpt_a3_window gpt_b3_full qwen_a3_full qwen_b3_full	虎は、あわや袁傪に【躍りかかるかと】見えたが、忽ち身を飜して、元の叢に隠れた。
+p89-ni	s22	ni	繰返し		4	ensan×4	empty_in_gold		地の文	none	none	ensan	none	ensan	ensan	ensan	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	叢の中から人間の声で「あぶないところだった」と【繰返し】呟くのが聞えた。
+p98-ni	s26	ni	少かった		4	richo×4	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	richo	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	袁傪は李徴と同年に進士の第に登り、友人の【少かった】李徴にとっては、最も親しい友であった。
+p104-ga	s27	ga	衝突しなかった		4	ensan×4	empty_in_gold		地の文	other	none	none	ensan	ensan	ensan	ensan	none	none	none	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	温和な袁傪の性格が、峻峭な李徴の性情と【衝突しなかった】ためであろう。
+p105-ga	s27	ga	ためであろう		4	narrator×3	empty_in_gold		地の文	other	none	none	none	ensan	none	none	narrator	narrator	narrator	qwen_a3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	温和な袁傪の性格が、峻峭な李徴の性情と衝突しなかった【ためであろう。】
+p111-ga	s30	ga	低い		4	richo×4	empty_in_gold		地の文	richo	none	none	none	richo	richo	richo	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	ややあって、【低い】声が答えた。
+p119-ni	s33	ni	出て来ないのかと		4	richo×4	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	richo	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	そして、何故叢から【出て来ないのかと】問うた。
+p120-ni	s33	ni	問うた	richo	4	none×3	inter	2	地の文	ensan	richo	none	none	richo	richo	none	richo	richo	richo	kwja gpt_a3_window gpt_b3_full qwen_b3_full	そして、何故叢から出て来ないのかと【問うた。】
+p128-ga	s37	ga	決っているからだ		4	richo×4	empty_in_gold		会話文	richo	none	none	none	richo	richo	richo	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	かつ又、自分が姿を現せば、必ず君に畏怖嫌厭の情を起させるに【決っているからだ。】
+p133-ni	s39	ni	いいから		4	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	richo	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	どうか、ほんの暫くで【いいから、】我が醜悪な今の外形を厭わず、曾て君の友李徴であったこの自分と話を交してくれないだろうか。
+p134-ga	s39	ga	醜悪な		4	richo×4	empty_in_gold		会話文	other	richo	none	none	richo	richo	richo	none	none	none	gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	どうか、ほんの暫くでいいから、我が【醜悪な】今の外形を厭わず、曾て君の友李徴であったこの自分と話を交してくれないだろうか。
+p135-ga	s39	ga	厭わず	ensan	4	richo×4	intra	1	会話文	richo	ensan	ensan	ensan	richo	richo	richo	ensan	ensan	ensan	kwja qwen_a3_full qwen_a3_window qwen_b3_full	どうか、ほんの暫くでいいから、我が醜悪な今の外形を【厭わず、】曾て君の友李徴であったこの自分と話を交してくれないだろうか。
+p137-ga	s39	ga	交してくれないだろうか	ensan	4	richo×4	intra	0	会話文	richo	ensan	ensan	ensan	richo	richo	richo	ensan	ensan	ensan	kwja qwen_a3_full qwen_a3_window qwen_b3_full	どうか、ほんの暫くでいいから、我が醜悪な今の外形を厭わず、曾て君の友李徴であったこの自分と話を【交してくれないだろうか。】
+p138-ga	s40	ga	考えれば	ensan	4	unspec_person×2	intra	1	地の文	ensan	ensan	narrator	none	ensan	ensan	ensan	unspec_person	ensan	unspec_person	gpt_a3_window gpt_b3_full sonnet_a3_full sonnet_b3_full	後で【考えれば】不思議だったが、その時、袁傪は、この超自然の怪異を、実に素直に受容れて、少しも怪もうとしなかった。
+p140-ga	s40	ga	自然の		4	ensan×4	empty_in_gold		地の文	other	none	ensan	none	ensan	ensan	ensan	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	後で考えれば不思議だったが、その時、袁傪は、この超【自然の】怪異を、実に素直に受容れて、少しも怪もうとしなかった。
+p147-ga	s41	ga	見えざる		4	ensan×3	empty_in_gold		地の文	other	none	none	ensan	ensan	richo	ensan	none	none	none	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	彼は部下に命じて行列の進行を停め、自分は叢の傍に立って、【見えざる】声と対談した。
+p150-ga	s42	ga	祝辞		4	richo×3	empty_in_gold		地の文	other	none	none	none	none	none	ensan	richo	richo	richo	qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	都の噂、旧友の消息、袁傪が現在の地位、それに対する李徴の【祝辞。】
+p150-ni	s42	ni	祝辞		4	ensan×3	empty_in_gold		地の文	none	none	none	none	none	none	richo	ensan	ensan	ensan	qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	都の噂、旧友の消息、袁傪が現在の地位、それに対する李徴の【祝辞。】
+p153-ga	s43	ga	語られた		4	richo_ensan×2	empty_in_gold		地の文	other	none	none	none	none	richo	ensan	richo_ensan	richo_ensan	none	qwen_a3_window qwen_b3_full sonnet_a3_full sonnet_a3_window	青年時代に親しかった者同志の、あの隔てのない語調で、それ等が【語られた】後、袁傪は、李徴がどうして今の身となるに至ったかを訊ねた。
+p155-ni	s43	ni	至ったかを		4	richo×4	empty_in_gold		地の文	other	none	none	none	richo	richo	richo	none	richo	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	青年時代に親しかった者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに【至ったかを】訊ねた。
+p156-ni	s43	ni	訊ねた	richo	4	none×4	intra	0	地の文	none	none	none	none	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full	青年時代に親しかった者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに至ったかを【訊ねた。】
+p168-ga	s46	ga	頻りに		4	richo×4	empty_in_gold		会話文	none	none	richo	richo	none	richo	richo	none	none	none	gpt_a3_window gpt_b3_full qwen_a3_window qwen_b3_full	声に応じて外へ出て見ると、声は闇の中から【頻りに】自分を招く。
+p169-ga	s46	ga	招く		4	richo×4	empty_in_gold		会話文	other	richo	richo	none	none	richo	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_window qwen_b3_full	声に応じて外へ出て見ると、声は闇の中から頻りに自分を【招く。】
+p170-ga	s47	ga	覚えず		4	richo×4	empty_in_gold		会話文	richo	none	none	none	richo	richo	richo	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	【覚えず、】自分は声を追うて走り出した。
+p175-ga	s48	ga	入り		4	richo×4	empty_in_gold		会話文	other	none	richo	none	richo	richo	richo	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	無我夢中で駈けて行く中に、何時しか途は山林に【入り、】しかも、知らぬ間に自分は左右の手で地を攫んで走っていた。
+p179-ga	s49	ga	充ち満ちたような		4	richo×4	empty_in_gold		会話文	other	none	richo	none	richo	richo	richo	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	何か身体中に力が【充ち満ちたような】感じで、軽々と岩石を跳び越えて行った。
+p181-ga	s50	ga	付くと		4	richo×4	empty_in_gold		会話文	other	richo	none	none	richo	richo	richo	none	none	none	gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	気が【付くと、】手先や肱のあたりに毛を生じているらしい。
+p182-ga	s50	ga	生じているらしい		4	richo×4	empty_in_gold		会話文	richo	none	none	none	richo	richo	richo	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	気が付くと、手先や肱のあたりに毛を【生じているらしい。】
+p189-ga	s53	ga	違いないと		4	richo×4	empty_in_gold		会話文	other	richo	richo	none	none	none	none	richo	richo	none	gpt_a3_full gpt_a3_window sonnet_a3_full sonnet_a3_window	次に、これは夢に【違いないと】考えた。
+p192-ga	s54	ga	夢だぞと		4	richo×4	empty_in_gold		会話文	other	richo	richo	none	none	richo	none	richo	none	none	gpt_a3_full gpt_a3_window qwen_a3_window sonnet_a3_full	夢の中で、これは【夢だぞと】知っているような夢を、自分はそれまでに見たことがあったから。
+p203-ga	s58	ga	なったのだろう		4	richo×4	empty_in_gold		会話文	richo	none	none	none	richo	richo	richo	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	しかし、何故こんな事に【なったのだろう。】
+p220-ga	s65	ga	しての		4	richo×4	empty_in_gold		会話文	none	none	none	none	richo	none	none	richo	richo	richo	qwen_a3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	これが虎と【しての】最初の経験であった。
+p233-ga	s69	ga	残虐な		4	richo×4	empty_in_gold		会話文	other	none	richo	none	richo	richo	richo	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	その人間の心で、虎としての己の【残虐な】行のあとを見、己の運命をふりかえる時が、最も情なく、恐しく、憤ろしい。
+p236-ni	s69	ni	なく		4	richo×4	empty_in_gold		会話文	none	none	none	none	none	none	richo	richo	richo	richo	qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	その人間の心で、虎としての己の残虐な行のあとを見、己の運命をふりかえる時が、最も情【なく、】恐しく、憤ろしい。
+p239-ga	s70	ga	かえる	richo	4	none×4	inter	1	会話文	richo	none	richo	none	none	none	richo	richo	richo	richo	gpt_a3_full gpt_b3_full qwen_a3_full qwen_a3_window	しかし、その、人間に【かえる】数時間も、日を経るに従って次第に短くなって行く。
+p244-ga	s71	ga	付いて		4	richo×4	empty_in_gold		会話文	other	richo	none	none	richo	richo	richo	none	none	none	gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	今までは、どうして虎などになったかと怪しんでいたのに、この間ひょいと気が【付いて】見たら、己はどうして以前、人間だったのかと考えていた。
+p282-ni	s82	ni	なくなる		4	richo×4	empty_in_gold		会話文	none	none	none	none	richo	none	none	richo	richo	richo	qwen_a3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	己が人間だった記憶の【なくなる】ことを。
+p284-ni	s83	ni	分らない	unspec_person	4	richo×2	exophora		会話文	other	unspec_person	unspec_person	unspec_person	none	richo	richo	unspec_person	unspec_person	unspec_person	kwja qwen_a3_full qwen_a3_window qwen_b3_full	この気持は誰にも【分らない。】
+p286-ga	s85	ga	同じ		4	unspec_person×2	empty_in_gold		会話文	other	unspec_person	unspec_person	none	richo	none	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_a3_full qwen_b3_full	己と【同じ】身の上に成った者でなければ。
+p286-ni	s85	ni	同じ		4	richo×3	empty_in_gold		会話文	none	none	none	none	richo	none	unspec_person	richo	none	richo	qwen_a3_full qwen_b3_full sonnet_a3_full sonnet_b3_full	己と【同じ】身の上に成った者でなければ。
+p298-ga	s89	ga	続けて	richo	4	none×4	intra	0	地の文	none	none	none	none	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window gpt_b3_full	声は【続けて】言う。
+p304-ga	s92	ga	成らざるに		4	richo×4	empty_in_gold		会話文	richo	none	none	none	richo	richo	richo	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	しかも、業未だ【成らざるに、】この運命に立至った。
+p309-ga	s95	ga	記誦せる	richo	4	none×3	inter	4	会話文	other	none	none	richo	richo	richo	none	richo	richo	richo	kwja gpt_a3_full gpt_a3_window qwen_b3_full	ところで、その中、今も尚【記誦せる】ものが数十ある。
+p310-ni	s95	ni	ある		4	richo×4	empty_in_gold		会話文	none	none	none	none	none	none	richo	richo	richo	richo	qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	ところで、その中、今も尚記誦せるものが数十【ある。】
+p312-ga	s97	ga	仍って		4	richo×4	empty_in_gold		会話文	none	none	richo	none	none	none	none	richo	richo	richo	gpt_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	何も、これに【仍って】一人前の詩人面をしたいのではない。
+p326-ga	s100	ga	朗々と		4	richo×4	empty_in_gold		地の文	none	none	none	richo	richo	richo	richo	none	none	none	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	李徴の声は叢の中から【朗々と】響いた。
+p332-ga	s102	ga	漠然と		4	ensan×4	empty_in_gold		地の文	none	ensan	none	none	ensan	ensan	ensan	none	none	none	gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	しかし、袁傪は感嘆しながらも【漠然と】次のように感じていた。
+p333-ga	s102	ga	次のように		4	ensan×4	empty_in_gold		地の文	none	none	ensan	none	ensan	ensan	ensan	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	しかし、袁傪は感嘆しながらも漠然と【次のように】感じていた。
+p337-ga	s103	ga	疑いない		4	ensan×4	empty_in_gold		地の文	ensan	none	none	none	ensan	ensan	ensan	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	成程、作者の素質が第一流に属するものであることは【疑いない。】
+p346-wo	s105	wo	嘲るか如くに	richo	4	none×4	dep	0	地の文	richo	richo	richo	none	none	none	none	richo	richo	richo	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	旧詩を吐き終った李徴の声は、突然調子を変え、自らを【嘲るか如くに】言った。
+p352-ga	s106	ga	置かれている		4	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	unspec_person	none	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_full	羞しいことだが、今でも、こんなあさましい身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に【置かれている】様を、夢に見ることがあるのだ。
+p357-ga	s108	ga	嗤ってくれ	ensan	4	richo×4	inter	6	会話文	richo	ensan	ensan	ensan	richo	richo	richo	ensan	ensan	ensan	kwja qwen_a3_full qwen_a3_window qwen_b3_full	【嗤ってくれ。】
+p357-wo	s108	wo	嗤ってくれ	richo	4	none×4	inter	2	会話文	none	richo	richo	richo	none	none	none	richo	richo	richo	kwja qwen_a3_full qwen_a3_window qwen_b3_full	【嗤ってくれ。】
+p360-ga	s109	ga	哀れな	richo	4	none×4	dep	3	会話文	richo	none	none	none	richo	none	richo	richo	richo	richo	gpt_a3_full gpt_a3_window gpt_b3_full qwen_a3_window	詩人に成りそこなって虎になった【哀れな】男を。
+p402-ga	s126	ga	よって		4	richo×4	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	richo	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	己は詩に【よって】名を成そうと思いながら、進んで師に就いたり、求めて詩友と交って切磋琢磨に努めたりすることをしなかった。
+p405-ga	s126	ga	進んで	richo	4	none×4	intra	0	会話文	richo	richo	none	none	richo	richo	richo	none	richo	none	gpt_a3_window gpt_b3_full sonnet_a3_full sonnet_b3_full	己は詩によって名を成そうと思いながら、【進んで】師に就いたり、求めて詩友と交って切磋琢磨に努めたりすることをしなかった。
+p431-ga	s130	ga	なる		4	richo×4	empty_in_gold		会話文	other	richo	none	none	richo	richo	richo	none	none	none	gpt_a3_full qwen_a3_full qwen_a3_window qwen_b3_full	己は次第に世と離れ、人と遠ざかり、憤悶と慙恚とによって益々己の内【なる】臆病な自尊心を飼いふとらせる結果になった。
+p444-ga	s134	ga	傷つけ		4	richo×4	empty_in_gold		会話文	other	none	none	richo	richo	richo	richo	none	none	none	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	これが己を損い、妻子を苦しめ、友人を【傷つけ、】果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p446-ni	s134	ni	ふさわしい		4	richo×4	empty_in_gold		会話文	other	none	none	none	none	none	richo	richo	richo	richo	qwen_b3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	これが己を損い、妻子を苦しめ、友人を傷つけ、果ては、己の外形をかくの如く、内心に【ふさわしい】ものに変えて了ったのだ。
+p467-ga	s137	ga	磨いたが	unspec_person	4	richo×3	exophora		会話文	other	unspec_person	unspec_person	unspec_person	richo	richo	richo	unspec_person	unspec_person	unspec_person	kwja qwen_a3_full qwen_a3_window qwen_b3_full	己よりも遥かに乏しい才能でありながら、それを専一に【磨いたが】ために、堂々たる詩家となった者が幾らでもいるのだ。
+p472-ni	s138	ni	付いた		4	richo×4	empty_in_gold		会話文	other	none	none	richo	none	richo	none	richo	richo	none	gpt_b3_full qwen_a3_window sonnet_a3_full sonnet_a3_window	虎と成り果てた今、己は漸くそれに気が【付いた。】
+p478-ga	s141	ga	頭の		4	richo×4	empty_in_gold		会話文	none	none	none	richo	richo	richo	richo	none	none	none	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	たとえ、今、己が【頭の】中で、どんな優れた詩を作ったにしたところで、どういう手段で発表できよう。
+p491-ni	s147	ni	訴えたいのだ	unspec_person	4	none×3	exophora		会話文	other	unspec_person	unspec_person	unspec_person	none	none	none	unspec_person	unspec_person	unspec_person	kwja qwen_a3_full qwen_a3_window qwen_b3_full	この胸を灼く悲しみを誰かに【訴えたいのだ。】
+p520-ni	s159	ni	お別れする		4	ensan×4	empty_in_gold		会話文	none	none	none	none	none	ensan	none	ensan	ensan	ensan	qwen_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	だが、【お別れする】前にもう一つ頼みがある。
+p522-ga	s160	ga	ことだ		4	richo×4	empty_in_gold		会話文	richo	none	none	none	richo	richo	richo	none	none	none	kwja qwen_a3_full qwen_a3_window qwen_b3_full	それは我が妻子の【ことだ。】
+p525-ga	s162	ga	知る	saishi	4	richo×4	inter	1	会話文	saishi	saishi	richo	saishi	richo	richo	richo	saishi	saishi	saishi	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	固より、己の運命に就いては【知る】筈がない。
+p529-ga	s163	ga	告げて貰えないだろうか	ensan	4	richo×4	intra	0	会話文	ensan	ensan	ensan	richo	richo	richo	richo	ensan	ensan	ensan	gpt_b3_full qwen_a3_full qwen_a3_window qwen_b3_full	君が南から帰ったら、己は既に死んだと彼等に【告げて貰えないだろうか。】
+p530-ga	s164	ga	明かさないで	ensan	4	richo×4	inter	1	会話文	richo	ensan	ensan	ensan	richo	richo	richo	ensan	ensan	ensan	kwja qwen_a3_full qwen_a3_window qwen_b3_full	決して今日のことだけは【明かさないで】欲しい。
+p532-ni	s165	ni	厚かましい		4	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	richo	none	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	【厚かましい】お願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p536-ni	s165	ni	ないように		4	saishi×2	empty_in_gold		会話文	none	none	saishi	none	saishi	ensan	tomomawari	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することの【ないように】計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p537-ga	s165	ga	計らって	ensan	4	richo×4	inter	2	会話文	richo	ensan	ensan	ensan	richo	richo	richo	ensan	ensan	ensan	kwja qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように【計らって】戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p539-ni	s165	ni	とって		4	ensan×2	empty_in_gold		会話文	none	none	none	none	ensan	ensan	none	none	richo	richo	qwen_a3_full qwen_a3_window sonnet_a3_window sonnet_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分に【とって、】恩倖、これに過ぎたるは莫い。
+p542-ni	s166	ni	聞えた	ensan	4	none×4	inter	3	地の文	none	none	ensan	none	ensan	ensan	none	ensan	ensan	ensan	kwja gpt_a3_full gpt_b3_full qwen_b3_full	言終って、叢中から慟哭の声が【聞えた。】
+p558-ni	s171	ni	言う	ensan	4	none×4	intra	4	会話文	none	none	none	none	ensan	ensan	ensan	ensan	ensan	ensan	kwja gpt_a3_full gpt_a3_window gpt_b3_full	そうして、附加えて【言う】ことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を認めずに襲いかかるかも知れないから。
+p562-ni	s171	ni	襲いかかるかも知れないから	ensan	4	none×4	dep	0	会話文	none	ensan	ensan	none	ensan	ensan	ensan	none	none	ensan	kwja gpt_b3_full sonnet_a3_full sonnet_a3_window	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を認めずに【襲いかかるかも知れないから。】
+p570-ni	s175	ni	醜悪な		4	ensan×4	empty_in_gold		会話文	none	none	ensan	none	ensan	ensan	ensan	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window qwen_b3_full	我が【醜悪な】姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に起させない為であると。
+p573-ni	s175	ni	会おうとの	richo	4	ensan×3	dep	0	会話文	richo	richo	richo	richo	ensan	ensan	ensan	richo	none	richo	qwen_a3_full qwen_a3_window qwen_b3_full sonnet_a3_window	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に【会おうとの】気持を君に起させない為であると。
+p581-ga	s177	ga	洩れた		4	richo×4	empty_in_gold		地の文	other	none	richo	none	richo	none	richo	none	richo	none	gpt_a3_window qwen_a3_full qwen_b3_full sonnet_a3_window	叢の中からは、又、堪え得ざるが如き悲泣の声が【洩れた。】
+p587-ga	s179	ga	言われた	tomomawari	4	none×2	intra	0	地の文	tomomawari	tomomawari	tomomawari	tomomawari	unspec_person	tomomawari	tomomawari	richo	none	none	qwen_a3_full sonnet_a3_full sonnet_a3_window sonnet_b3_full	一行が丘の上についた時、彼等は、【言われた】通りに振返って、先程の林間の草地を眺めた。
+p598-wo	s181	wo	見なかった		4	richo×4	empty_in_gold		地の文	other	none	richo	none	none	none	none	richo	richo	richo	gpt_a3_window sonnet_a3_full sonnet_a3_window sonnet_b3_full	虎は、既に白く光を失った月を仰いで、二声三声咆哮したかと思うと、又、元の叢に躍り入って、再びその姿を【見なかった。】
+p5-ga	s1	ga	頗る		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に補せられたが、性、狷介、自ら恃むところ【頗る】厚く、賤吏に甘んずるを潔しとしなかった。
+p15-ga	s3	ga	長く		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	下吏となって【長く】膝を俗悪な大官の前に屈するよりは、詩家としての名を死後百年に遺そうとしたのである。
+p23-ga	s4	ga	苦しくなる		3	richo×3	empty_in_gold		地の文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	しかし、文名は容易に揚らず、生活は日を逐うて【苦しくなる。】
+p37-wo	s9	wo	して		3	douhai×3	empty_in_gold		地の文	none	none	none	none	none	none	none	douhai	douhai	douhai	sonnet_a3_full sonnet_a3_window sonnet_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物と【して】歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p38-ga	s9	ga	かけなかった	richo	3	douhai×3	dep	0	地の文	douhai	richo	richo	douhai	douhai	richo	richo	richo	richo	richo	kwja gpt_b3_full qwen_a3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にも【かけなかった】その連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p40-wo	s9	wo	傷けたかは		3	richo×3	empty_in_gold		地の文	other	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に【傷けたかは、】想像に難くない。
+p66-ga	s17	ga	暗い		3	ekiri×2	empty_in_gold		地の文	other	none	none	none	ekiri	ensan	ekiri	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	次の朝未だ【暗い】中に出発しようとしたところ、駅吏が言うことに、これから先の道に人喰虎が出る故、旅人は白昼でなければ、通れない。
+p70-ga	s17	ga	白昼でなければ		3	unspec_person×2	empty_in_gold		地の文	other	unspec_person	none	unspec_person	none	ekiri	none	none	none	none	gpt_a3_full gpt_b3_full qwen_a3_window	次の朝未だ暗い中に出発しようとしたところ、駅吏が言うことに、これから先の道に人喰虎が出る故、旅人は【白昼でなければ、】通れない。
+p73-ga	s18	ga	待たれたが	ensan	3	other×1	inter	2	地の文	other	ensan	ensan	ensan	ekiri	tomomawari	ensan	ensan	ensan	ensan	kwja qwen_a3_full qwen_a3_window	今はまだ朝が早いから、今少し【待たれたが】宜しいでしょうと。
+p75-ni	s19	ni	多勢な		3	tomomawari×3	empty_in_gold		地の文	none	none	none	none	tomomawari	tomomawari	tomomawari	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は、しかし、供廻りの【多勢な】のを恃み、駅吏の言葉を斥けて、出発した。
+p76-ni	s19	ni	恃み		3	tomomawari×3	empty_in_gold		地の文	none	none	none	none	tomomawari	tomomawari	tomomawari	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は、しかし、供廻りの多勢なのを【恃み、】駅吏の言葉を斥けて、出発した。
+p77-wo	s19	wo	斥けて		3	ekiri×3	empty_in_gold		地の文	other	ekiri	none	ekiri	none	none	none	none	none	ekiri	gpt_a3_full gpt_b3_full sonnet_b3_full	袁傪は、しかし、供廻りの多勢なのを恃み、駅吏の言葉を【斥けて、】出発した。
+p77-ni	s19	ni	斥けて		3	tomomawari×2	empty_in_gold		地の文	none	none	none	none	tomomawari	tomomawari	ekiri	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は、しかし、供廻りの多勢なのを恃み、駅吏の言葉を【斥けて、】出発した。
+p79-ga	s20	ga	たよりに		3	ensan×3	empty_in_gold		地の文	none	none	none	none	none	none	none	ensan	ensan	ensan	sonnet_a3_full sonnet_a3_window sonnet_b3_full	残月の光を【たよりに】林中の草地を通って行った時、果して一匹の猛虎が叢の中から躍り出た。
+p80-ga	s20	ga	通って行った	ensan	3	none×3	inter	1	地の文	ensan	ensan	ensan	ensan	none	none	none	ensan	ensan	ensan	qwen_a3_full qwen_a3_window qwen_b3_full	残月の光をたよりに林中の草地を【通って行った】時、果して一匹の猛虎が叢の中から躍り出た。
+p88-ni	s22	ni	ところだったと		3	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	叢の中から人間の声で「あぶない【ところだった」と】繰返し呟くのが聞えた。
+p89-ga	s22	ga	繰返し	richo	3	none×3	inter	1	地の文	richo	richo	richo	richo	none	none	none	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full	叢の中から人間の声で「あぶないところだった」と【繰返し】呟くのが聞えた。
+p92-ga	s23	ga	あった		3	ensan×3	empty_in_gold		地の文	other	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	その声に袁傪は聞き憶えが【あった。】
+p99-ga	s26	ga	とっては		3	ensan×3	empty_in_gold		地の文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は李徴と同年に進士の第に登り、友人の少かった李徴に【とっては、】最も親しい友であった。
+p104-ni	s27	ni	衝突しなかった		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	温和な袁傪の性格が、峻峭な李徴の性情と【衝突しなかった】ためであろう。
+p109-ga	s29	ga	洩れるばかりである		3	richo×3	empty_in_gold		地の文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	しのび泣きかと思われる微かな声が時々【洩れるばかりである。】
+p110-ga	s30	ga	あって		3	richo×3	empty_in_gold		地の文	richo	none	none	none	richo	richo	none	none	none	none	kwja qwen_a3_full qwen_a3_window	やや【あって、】低い声が答えた。
+p117-ni	s32	ni	懐かしげに		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	none	richo	none	richo	none	qwen_a3_full qwen_b3_full sonnet_a3_window	袁傪は恐怖を忘れ、馬から下りて叢に近づき、【懐かしげに】久闊を叙した。
+p125-ni	s36	ni	さらせようか	ensan	3	none×2	intra	0	会話文	other	ensan	ensan	ensan	ensan	ensan	ensan	none	ensan	none	kwja sonnet_a3_full sonnet_b3_full	どうして、おめおめと故人の前にあさましい姿を【さらせようか。】
+p128-ni	s37	ni	決っているからだ		3	ensan×3	empty_in_gold		会話文	other	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	かつ又、自分が姿を現せば、必ず君に畏怖嫌厭の情を起させるに【決っているからだ。】
+p133-ga	s39	ga	いいから		3	richo×2	empty_in_gold		会話文	none	none	ensan	none	richo	richo	none	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window	どうか、ほんの暫くで【いいから、】我が醜悪な今の外形を厭わず、曾て君の友李徴であったこの自分と話を交してくれないだろうか。
+p134-ni	s39	ni	醜悪な		3	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	どうか、ほんの暫くでいいから、我が【醜悪な】今の外形を厭わず、曾て君の友李徴であったこの自分と話を交してくれないだろうか。
+p135-ni	s39	ni	厭わず		3	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	どうか、ほんの暫くでいいから、我が醜悪な今の外形を【厭わず、】曾て君の友李徴であったこの自分と話を交してくれないだろうか。
+p136-ni	s39	ni	李徴であった		3	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	どうか、ほんの暫くでいいから、我が醜悪な今の外形を厭わず、曾て君の友【李徴であった】この自分と話を交してくれないだろうか。
+p149-ga	s42	ga	対する		3	richo×3	empty_in_gold		地の文	none	none	richo	none	none	none	none	richo	richo	none	gpt_a3_window sonnet_a3_full sonnet_a3_window	都の噂、旧友の消息、袁傪が現在の地位、それに【対する】李徴の祝辞。
+p149-ni	s42	ni	対する		3	ensan×3	empty_in_gold		地の文	none	none	none	none	none	none	none	ensan	ensan	ensan	sonnet_a3_full sonnet_a3_window sonnet_b3_full	都の噂、旧友の消息、袁傪が現在の地位、それに【対する】李徴の祝辞。
+p152-ga	s43	ga	ない		3	ensan×3	empty_in_gold		地の文	other	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	青年時代に親しかった者同志の、あの隔ての【ない】語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに至ったかを訊ねた。
+p154-ga	s43	ga	なるに	richo	3	ensan×3	intra	0	地の文	richo	richo	richo	richo	ensan	ensan	ensan	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full	青年時代に親しかった者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身と【なるに】至ったかを訊ねた。
+p154-ni	s43	ni	なるに		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	青年時代に親しかった者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身と【なるに】至ったかを訊ねた。
+p157-ga	s44	ga	次のように		3	richo×3	empty_in_gold		地の文	none	none	richo	none	richo	none	richo	none	none	none	gpt_a3_window qwen_a3_full qwen_b3_full	草中の声は【次のように】語った。
+p168-wo	s46	wo	頻りに		3	richo×3	empty_in_gold		会話文	none	richo	richo	richo	none	none	none	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full	声に応じて外へ出て見ると、声は闇の中から【頻りに】自分を招く。
+p169-wo	s46	wo	招く	richo	3	none×3	dep	0	会話文	richo	richo	richo	richo	none	none	none	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full	声に応じて外へ出て見ると、声は闇の中から頻りに自分を【招く。】
+p169-ni	s46	ni	招く		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	声に応じて外へ出て見ると、声は闇の中から頻りに自分を【招く。】
+p183-ga	s51	ga	明るくなってから		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	少し【明るくなってから、】谷川に臨んで姿を映して見ると、既に虎となっていた。
+p185-wo	s51	wo	映して		3	richo×3	empty_in_gold		会話文	other	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	少し明るくなってから、谷川に臨んで姿を【映して】見ると、既に虎となっていた。
+p189-ni	s53	ni	違いないと		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	次に、これは夢に【違いないと】考えた。
+p192-ni	s54	ni	夢だぞと		3	richo×2	empty_in_gold		会話文	none	none	none	richo	narrator	none	richo	none	none	none	gpt_b3_full qwen_a3_full qwen_b3_full	夢の中で、これは【夢だぞと】知っているような夢を、自分はそれまでに見たことがあったから。
+p214-ga	s63	ga	駈け過ぎる		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	しかし、その時、眼の前を一匹の兎が【駈け過ぎる】のを見た途端に、自分の中の人間は忽ち姿を消した。
+p216-ni	s63	ni	消した		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	しかし、その時、眼の前を一匹の兎が駈け過ぎるのを見た途端に、自分の中の人間は忽ち姿を【消した。】
+p217-ga	s64	ga	覚ました	richo	3	none×3	dep	0	会話文	richo	richo	richo	richo	none	richo	richo	none	none	richo	qwen_a3_full sonnet_a3_full sonnet_a3_window	再び自分の中の人間が目を【覚ました】時、自分の口は兎の血に塗れ、あたりには兎の毛が散らばっていた。
+p222-ga	s65	ga	経験であった		3	richo×3	empty_in_gold		会話文	richo	none	none	none	richo	none	richo	none	none	none	kwja qwen_a3_full qwen_b3_full	これが虎としての最初の【経験であった。】
+p226-ni	s67	ni	還って来る		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	none	richo	none	none	richo	qwen_a3_full qwen_b3_full sonnet_b3_full	ただ、一日の中に必ず数時間は、人間の心が【還って来る。】
+p228-ga	s68	ga	操れれば	richo	3	none×3	inter	1	会話文	richo	richo	richo	richo	richo	richo	none	none	richo	none	qwen_b3_full sonnet_a3_full sonnet_b3_full	そういう時には、曾ての日と同じく、人語も【操れれば、】複雑な思考にも堪え得るし、経書の章句を誦んずることも出来る。
+p228-ni	s68	ni	操れれば		3	richo×3	empty_in_gold		会話文	none	none	none	none	none	none	richo	richo	none	richo	qwen_b3_full sonnet_a3_full sonnet_b3_full	そういう時には、曾ての日と同じく、人語も【操れれば、】複雑な思考にも堪え得るし、経書の章句を誦んずることも出来る。
+p237-ga	s69	ga	恐しく		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	none	none	richo	richo	none	qwen_a3_full sonnet_a3_full sonnet_a3_window	その人間の心で、虎としての己の残虐な行のあとを見、己の運命をふりかえる時が、最も情なく、【恐しく、】憤ろしい。
+p238-ga	s69	ga	憤ろしい		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	none	none	richo	none	qwen_a3_full qwen_a3_window sonnet_a3_window	その人間の心で、虎としての己の残虐な行のあとを見、己の運命をふりかえる時が、最も情なく、恐しく、【憤ろしい。】
+p248-ni	s72	ni	恐しい		3	richo×3	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	これは【恐しい】ことだ。
+p256-ga	s75	ga	すれば	richo	3	none×3	intra	2	会話文	none	richo	richo	richo	richo	richo	richo	none	richo	none	kwja sonnet_a3_full sonnet_b3_full	そう【すれば、】しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p260-ga	s75	ga	今日のように		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、【今日のように】途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p260-ni	s75	ni	今日のように		3	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、【今日のように】途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p266-ga	s77	ga	憶えているが	richo	3	unspec_person×3	inter	2	会話文	richo	unspec_person	richo	richo	richo	richo	richo	unspec_person	richo	unspec_person	gpt_a3_full sonnet_a3_full sonnet_b3_full	初めはそれを【憶えているが、】次第に忘れて了い、初めから今の形のものだったと思い込んでいるのではないか？
+p270-ga	s78	ga	いい		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	いや、そんな事はどうでも【いい。】
+p292-ni	s87	ni	頼んで置きたい	ensan	3	none×2	inter	12	会話文	unspec_person	ensan	none	ensan	ensan	ensan	none	ensan	ensan	ensan	kwja gpt_a3_window qwen_b3_full	己がすっかり人間でなくなって了う前に、一つ【頼んで置きたい】ことがある。
+p297-ni	s88	ni	聞入っていた		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	袁傪はじめ一行は、息をのんで、叢中の声の語る不思議に【聞入っていた。】
+p315-ga	s98	ga	知らず	richo	3	none×2	intra	2	会話文	unspec_person	none	none	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window	作の巧拙は【知らず、】とにかく、産を破り心を狂わせてまで自分が生涯それに執着したところのものを、一部なりとも後代に伝えないでは、死んでも死に切れないのだ。
+p323-ga	s99	ga	執って	ensan	3	tomomawari×3	intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	tomomawari	tomomawari	tomomawari	sonnet_a3_full sonnet_a3_window sonnet_b3_full	袁傪は部下に命じ、筆を【執って】叢中の声に随って書きとらせた。
+p323-ni	s99	ni	執って		3	richo×2	empty_in_gold		地の文	none	none	none	none	richo	richo_ensan	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	袁傪は部下に命じ、筆を【執って】叢中の声に随って書きとらせた。
+p350-ga	s106	ga	あさましい		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	羞しいことだが、今でも、こんな【あさましい】身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に見ることがあるのだ。
+p364-ni	s110	ni	聞いていた		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	（袁傪は昔の青年李徴の自嘲癖を思出しながら、哀しく【聞いていた。】
+p365-ga	s112	ga	そうだ		3	richo×3	empty_in_gold		会話文	none	none	richo	none	none	none	richo	richo	none	none	gpt_a3_window qwen_b3_full sonnet_a3_full	【そうだ。】
+p370-ni	s115	ni	書きとらせた	tomomawari	3	none×2	intra	0	地の文	none	tomomawari	tomomawari	tomomawari	richo	tomomawari	tomomawari	tomomawari	tomomawari	none	kwja qwen_a3_full sonnet_b3_full	袁傪は又下吏に命じてこれを【書きとらせた。】
+p383-ga	s120	ga	判らぬと		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	何故こんな運命になったか【判らぬと、】先刻は言ったが、しかし、考えように依れば、思い当ることが全然ないでもない。
+p386-ga	s120	ga	思い当る	richo	3	none×3	inter	1	会話文	richo	none	richo	none	richo	richo	richo	richo	richo	none	gpt_a3_full gpt_b3_full sonnet_b3_full	何故こんな運命になったか判らぬと、先刻は言ったが、しかし、考えように依れば、【思い当る】ことが全然ないでもない。
+p387-ga	s120	ga	ないでもない		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	何故こんな運命になったか判らぬと、先刻は言ったが、しかし、考えように依れば、思い当ることが全然【ないでもない。】
+p387-ni	s120	ni	ないでもない		3	richo×3	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	何故こんな運命になったか判らぬと、先刻は言ったが、しかし、考えように依れば、思い当ることが全然【ないでもない。】
+p390-ga	s122	ga	倨傲だ	richo	3	unspec_person×2	intra	0	会話文	richo	richo	richo	unspec_person	unspec_person	none	richo	richo	richo	richo	gpt_b3_full qwen_a3_full qwen_a3_window	人々は己を【倨傲だ、】尊大だといった。
+p390-wo	s122	wo	倨傲だ		3	richo×3	empty_in_gold		会話文	none	none	richo	none	richo	richo	none	none	none	none	gpt_a3_window qwen_a3_full qwen_a3_window	人々は己を【倨傲だ、】尊大だといった。
+p392-wo	s122	wo	いった	richo	3	none×3	dep	0	会話文	none	richo	richo	richo	richo	richo	none	richo	none	richo	kwja qwen_b3_full sonnet_a3_window	人々は己を倨傲だ、尊大だと【いった。】
+p395-ga	s123	ga	知らなかった	unspec_person	3	none×2	exophora		会話文	other	unspec_person	unspec_person	unspec_person	none	none	unspec_person	unspec_person	unspec_person	unspec_person	kwja qwen_a3_full qwen_a3_window	実は、それが殆ど羞恥心に近いものであることを、人々は【知らなかった。】
+p397-ga	s124	ga	無かったとは		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	勿論、曾ての郷党の鬼才といわれた自分に、自尊心が【無かったとは】云わない。
+p397-ni	s124	ni	無かったとは		3	richo×3	empty_in_gold		会話文	richo	none	none	none	none	none	none	richo	none	richo	kwja sonnet_a3_full sonnet_b3_full	勿論、曾ての郷党の鬼才といわれた自分に、自尊心が【無かったとは】云わない。
+p423-ga	s129	ga	珠なるべきを		3	richo×3	empty_in_gold		会話文	none	richo	richo	none	none	none	richo	none	none	none	gpt_a3_full gpt_a3_window qwen_b3_full	己の珠に非ざることを惧れるが故に、敢て刻苦して磨こうともせず、又、己の【珠なるべきを】半ば信ずるが故に、碌々として瓦に伍することも出来なかった。
+p426-ga	s129	ga	碌々として		3	richo×3	empty_in_gold		会話文	none	richo	none	none	none	none	richo	none	richo	none	gpt_a3_full qwen_b3_full sonnet_a3_window	己の珠に非ざることを惧れるが故に、敢て刻苦して磨こうともせず、又、己の珠なるべきを半ば信ずるが故に、【碌々として】瓦に伍することも出来なかった。
+p429-ni	s130	ni	遠ざかり		3	unspec_person×3	empty_in_gold		会話文	none	none	none	none	none	none	none	unspec_person	unspec_person	unspec_person	sonnet_a3_full sonnet_a3_window sonnet_b3_full	己は次第に世と離れ、人と【遠ざかり、】憤悶と慙恚とによって益々己の内なる臆病な自尊心を飼いふとらせる結果になった。
+p430-ga	s130	ga	よって		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	己は次第に世と離れ、人と遠ざかり、憤悶と慙恚とに【よって】益々己の内なる臆病な自尊心を飼いふとらせる結果になった。
+p434-ni	s130	ni	なった		3	richo×3	empty_in_gold		会話文	other	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	己は次第に世と離れ、人と遠ざかり、憤悶と慙恚とによって益々己の内なる臆病な自尊心を飼いふとらせる結果に【なった。】
+p437-ga	s131	ga	性情だと		3	narrator×1	empty_in_gold		会話文	other	none	narrator	none	none	none	none	unspec_person	none	richo	gpt_a3_window sonnet_a3_full sonnet_b3_full	人間は誰でも猛獣使であり、その猛獣に当るのが、各人の【性情だと】いう。
+p440-ga	s132	ga	猛獣だった		3	richo×3	empty_in_gold		会話文	other	none	none	richo	none	richo	richo	none	none	none	gpt_b3_full qwen_a3_window qwen_b3_full	己の場合、この尊大な羞恥心が【猛獣だった。】
+p442-ga	s134	ga	損い		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	これが己を【損い、】妻子を苦しめ、友人を傷つけ、果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p442-wo	s134	wo	損い	richo	3	none×3	dep	0	会話文	richo	richo	richo	richo	none	none	none	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full	これが己を【損い、】妻子を苦しめ、友人を傷つけ、果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p444-wo	s134	wo	傷つけ		3	ensan×2	empty_in_gold		会話文	other	ensan	douhai	ensan	none	none	none	none	none	none	gpt_a3_full gpt_a3_window gpt_b3_full	これが己を損い、妻子を苦しめ、友人を【傷つけ、】果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p445-ga	s134	ga	かくの如く		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	これが己を損い、妻子を苦しめ、友人を傷つけ、果ては、己の外形を【かくの如く、】内心にふさわしいものに変えて了ったのだ。
+p447-ga	s134	ga	変えて了ったのだ		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	これが己を損い、妻子を苦しめ、友人を傷つけ、果ては、己の外形をかくの如く、内心にふさわしいものに【変えて了ったのだ。】
+p447-wo	s134	wo	変えて了ったのだ		3	richo×3	empty_in_gold		会話文	other	none	richo	richo	none	none	none	none	richo	none	gpt_a3_window gpt_b3_full sonnet_a3_window	これが己を損い、妻子を苦しめ、友人を傷つけ、果ては、己の外形をかくの如く、内心にふさわしいものに【変えて了ったのだ。】
+p461-ga	s136	ga	卑怯な		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	人生は何事をも為さぬには余りに長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの【卑怯な】危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p463-ga	s136	ga	凡てだったのだ		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	人生は何事をも為さぬには余りに長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の【凡てだったのだ。】
+p472-ga	s138	ga	付いた		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	虎と成り果てた今、己は漸くそれに気が【付いた。】
+p474-wo	s139	wo	灼かれるような		3	richo×3	empty_in_gold		会話文	other	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	それを思うと、己は今も胸を【灼かれるような】悔を感じる。
+p477-ga	s140	ga	出来ない		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	己には最早人間としての生活は【出来ない。】
+p477-ni	s140	ni	出来ない	richo	3	none×3	dep	0	会話文	richo	richo	richo	richo	none	none	none	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full	己には最早人間としての生活は【出来ない。】
+p482-ga	s142	ga	近づいて行く		3	richo×3	empty_in_gold		会話文	other	none	none	richo	none	richo	richo	none	none	none	gpt_b3_full qwen_a3_window qwen_b3_full	まして、己の頭は日毎に虎に【近づいて行く。】
+p490-ga	s147	ga	灼く		3	richo×3	empty_in_gold		会話文	richo	none	none	none	richo	richo	none	none	none	none	kwja qwen_a3_full qwen_a3_window	この胸を【灼く】悲しみを誰かに訴えたいのだ。
+p494-ga	s149	ga	分って貰えないかと		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	誰かにこの苦しみが【分って貰えないかと。】
+p495-ga	s150	ga	聞いて		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	しかし、獣どもは己の声を【聞いて、】唯、懼れ、ひれ伏すばかり。
+p495-wo	s150	wo	聞いて		3	richo×3	empty_in_gold		会話文	other	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	しかし、獣どもは己の声を【聞いて、】唯、懼れ、ひれ伏すばかり。
+p496-ga	s150	ga	懼れ		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	しかし、獣どもは己の声を聞いて、唯、【懼れ、】ひれ伏すばかり。
+p497-ga	s150	ga	ひれ伏すばかり		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	しかし、獣どもは己の声を聞いて、唯、懼れ、【ひれ伏すばかり。】
+p499-ga	s151	ga	哮っているとしか	richo	3	none×3	intra	0	会話文	richo	richo	none	none	none	richo	richo	richo	richo	richo	gpt_a3_window gpt_b3_full qwen_a3_full	山も樹も月も露も、一匹の虎が怒り狂って、【哮っているとしか】考えない。
+p505-ni	s152	ni	ない		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	none	none	richo	none	qwen_a3_full qwen_a3_window sonnet_a3_window	天に躍り地に伏して嘆いても、誰一人己の気持を分ってくれる者は【ない。】
+p515-ga	s157	ga	告げねばならぬ	richo	3	oota-toyotarou×1	inter	3	地の文	oota-toyotarou	richo	richo	richo	none	richo	richo_ensan	richo	richo	richo	kwja qwen_a3_full qwen_b3_full	最早、別れを【告げねばならぬ。】
+p518-ga	s158	ga	近づいたからと		3	richo×3	empty_in_gold		地の文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	酔わねばならぬ時が、（虎に還らねばならぬ時が）【近づいたから、と、】李徴の声が言った。
+p521-ga	s159	ga	ある		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	だが、お別れする前にもう一つ頼みが【ある。】
+p521-ni	s159	ni	ある		3	richo×3	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	だが、お別れする前にもう一つ頼みが【ある。】
+p527-ni	s163	ni	帰ったら		3	saishi×3	empty_in_gold		会話文	none	none	none	none	saishi	saishi	saishi	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	君が南から【帰ったら、】己は既に死んだと彼等に告げて貰えないだろうか。
+p531-ga	s164	ga	欲しい	richo	3	ensan×2	inter	1	会話文	none	richo	richo	richo	ensan	richo	richo	richo	richo	ensan	kwja qwen_a3_full sonnet_b3_full	決して今日のことだけは明かさないで【欲しい。】
+p532-ga	s165	ga	厚かましい		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	【厚かましい】お願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p534-ni	s165	ni	憐れんで		3	saishi×1	empty_in_gold		会話文	none	none	none	none	saishi	ensan	tomomawari	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を【憐れんで、】今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p535-ga	s165	ga	飢凍する	saishi	3	none×2	intra	0	会話文	none	saishi	saishi	saishi	none	richo	saishi	saishi	saishi	saishi	kwja qwen_a3_full qwen_a3_window	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に【飢凍する】ことのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p535-ni	s165	ni	飢凍する		3	ensan×2	empty_in_gold		会話文	other	none	none	none	richo_ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に【飢凍する】ことのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p539-ga	s165	ga	とって		3	richo×3	empty_in_gold		会話文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分に【とって、】恩倖、これに過ぎたるは莫い。
+p540-ni	s165	ni	過ぎたるは		3	richo×3	empty_in_gold		会話文	other	none	none	none	none	none	none	richo	richo	richo	sonnet_a3_full sonnet_a3_window sonnet_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに【過ぎたるは】莫い。
+p541-ga	s165	ga	莫い		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分にとって、恩倖、これに過ぎたるは【莫い。】
+p544-ni	s167	ni	欣んで		3	richo×3	empty_in_gold		地の文	none	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	袁もまた涙を泛べ、【欣んで】李徴の意に副いたい旨を答えた。
+p545-ni	s167	ni	副いたい	richo	3	none×2	intra	0	地の文	other	none	none	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full gpt_a3_window	袁もまた涙を泛べ、欣んで李徴の意に【副いたい】旨を答えた。
+p551-ga	s170	ga	飢え	saishi	3	richo×3	intra	5	会話文	saishi	saishi	saishi	saishi	richo	richo	richo	saishi	saishi	saishi	qwen_a3_full qwen_a3_window qwen_b3_full	【飢え】凍えようとする妻子のことよりも、己の乏しい詩業の方を気にかけているような男だから、こんな獣に身を堕すのだ。
+p552-ga	s170	ga	凍えようとする	saishi	3	richo×3	dep	5	会話文	saishi	saishi	saishi	saishi	richo	richo	richo	saishi	saishi	saishi	qwen_a3_full qwen_a3_window qwen_b3_full	飢え【凍えようとする】妻子のことよりも、己の乏しい詩業の方を気にかけているような男だから、こんな獣に身を堕すのだ。
+p553-ga	s170	ga	乏しい		3	richo×3	empty_in_gold		会話文	other	none	none	none	richo	richo	richo	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	飢え凍えようとする妻子のことよりも、己の【乏しい】詩業の方を気にかけているような男だから、こんな獣に身を堕すのだ。
+p561-wo	s171	wo	認めずに	ensan	3	none×3	dep	0	会話文	ensan	ensan	ensan	ensan	none	none	none	ensan	ensan	ensan	qwen_a3_full qwen_a3_window qwen_b3_full	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を【認めずに】襲いかかるかも知れないから。
+p561-ni	s171	ni	認めずに		3	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を【認めずに】襲いかかるかも知れないから。
+p564-ga	s172	ga	ある		3	ensan×2	empty_in_gold		会話文	other	none	none	none	ensan	richo	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	又、今別れてから、前方百歩の所に【ある、】あの丘に上ったら、此方を振りかえって見て貰いたい。
+p567-ga	s172	ga	見て貰いたい	ensan	3	richo×3	inter	1	会話文	richo	ensan	ensan	richo	ensan	richo	ensan	ensan	ensan	ensan	kwja gpt_b3_full qwen_a3_window	又、今別れてから、前方百歩の所にある、あの丘に上ったら、此方を振りかえって【見て貰いたい。】
+p569-ga	s174	ga	誇ろうとしてではない	richo	3	none×3	inter	1	会話文	richo	richo	richo	richo	none	none	none	richo	richo	richo	qwen_a3_full qwen_a3_window qwen_b3_full	勇に【誇ろうとしてではない。】
+p570-ga	s175	ga	醜悪な		3	richo×3	empty_in_gold		会話文	other	none	richo	none	richo	none	richo	none	none	none	gpt_a3_window qwen_a3_full qwen_b3_full	我が【醜悪な】姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に起させない為であると。
+p572-ga	s175	ga	過ぎて	ensan	3	none×2	intra	4	会話文	ensan	ensan	ensan	ensan	none	richo	none	ensan	ensan	ensan	qwen_a3_full qwen_a3_window qwen_b3_full	我が醜悪な姿を示して、以て、再び此処を【過ぎて】自分に会おうとの気持を君に起させない為であると。
+p572-ni	s175	ni	過ぎて		3	ensan×3	empty_in_gold		会話文	none	none	none	none	ensan	ensan	ensan	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	我が醜悪な姿を示して、以て、再び此処を【過ぎて】自分に会おうとの気持を君に起させない為であると。
+p573-ga	s175	ga	会おうとの	ensan	3	richo×2	intra	4	会話文	ensan	ensan	ensan	ensan	richo	none	richo	ensan	ensan	ensan	qwen_a3_full qwen_a3_window qwen_b3_full	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に【会おうとの】気持を君に起させない為であると。
+p576-ni	s176	ni	向って		3	richo×3	empty_in_gold		地の文	other	none	none	none	none	richo	none	richo	none	richo	qwen_a3_window sonnet_a3_full sonnet_b3_full	袁傪は叢に【向って、】懇ろに別れの言葉を述べ、馬に上った。
+p590-ni	s180	ni	躍り出た		3	tomomawari×2	empty_in_gold		地の文	other	none	none	none	ensan	tomomawari	tomomawari	none	none	none	qwen_a3_full qwen_a3_window qwen_b3_full	忽ち、一匹の虎が草の茂みから道の上に【躍り出た】のを彼等は見た。
+p3-ga	s1	ga	補せられたが	richo	2	none×2	dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	none	none	richo	sonnet_a3_full sonnet_a3_window	隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に【補せられたが、】性、狷介、自ら恃むところ頗る厚く、賤吏に甘んずるを潔しとしなかった。
+p3-wo	s1	wo	補せられたが		2	richo×2	empty_in_gold		地の文	none	none	none	none	none	none	none	richo	richo	none	sonnet_a3_full sonnet_a3_window	隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に【補せられたが、】性、狷介、自ら恃むところ頗る厚く、賤吏に甘んずるを潔しとしなかった。
+p12-ni	s2	ni	絶って		2	unspec_person×2	empty_in_gold		地の文	none	none	none	none	none	none	none	unspec_person	unspec_person	none	sonnet_a3_full sonnet_a3_window	いくばくもなく官を退いた後は、故山、虢略に帰臥し、人と交を【絶って、】ひたすら詩作に耽った。
+p16-ga	s3	ga	俗悪な		2	richo×2	empty_in_gold		地の文	other	none	none	none	richo	richo	none	none	none	none	qwen_a3_full qwen_a3_window	下吏となって長く膝を【俗悪な】大官の前に屈するよりは、詩家としての名を死後百年に遺そうとしたのである。
+p21-ga	s4	ga	揚らず		2	richo×2	empty_in_gold		地の文	other	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	しかし、文名は容易に【揚らず、】生活は日を逐うて苦しくなる。
+p23-ni	s4	ni	苦しくなる		2	richo×2	empty_in_gold		地の文	none	none	none	none	none	none	none	none	richo	richo	sonnet_a3_window sonnet_b3_full	しかし、文名は容易に揚らず、生活は日を逐うて【苦しくなる。】
+p27-ga	s6	ga	炯々として		2	richo×2	empty_in_gold		地の文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	この頃からその容貌も峭刻となり、肉落ち骨秀で、眼光のみ徒らに【炯々として、】曾て進士に登第した頃の豊頬の美少年の俤は、何処に求めようもない。
+p28-ni	s6	ni	登第した		2	richo×2	empty_in_gold		地の文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	この頃からその容貌も峭刻となり、肉落ち骨秀で、眼光のみ徒らに炯々として、曾て進士に【登第した】頃の豊頬の美少年の俤は、何処に求めようもない。
+p37-ni	s9	ni	して		2	douhai×2	empty_in_gold		地の文	none	none	none	none	douhai	none	douhai	none	none	none	qwen_a3_full qwen_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物と【して】歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p39-wo	s9	wo	拝さねばならぬ		2	douhai×2	empty_in_gold		地の文	other	none	douhai	douhai	none	none	none	none	none	none	gpt_a3_window gpt_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を【拝さねばならぬ】ことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p41-ga	s9	ga	難くない		2	richo×2	empty_in_gold		地の文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に【難くない。】
+p42-ga	s10	ga	怏々として	richo	2	none×2	intra	0	地の文	richo	richo	richo	none	richo	richo	richo	none	richo	richo	gpt_b3_full sonnet_a3_full	彼は【怏々として】楽しまず、狂悖の性は愈々抑え難くなった。
+p52-ga	s12	ga	分らぬ		2	richo×2	empty_in_gold		地の文	other	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	或夜半、急に顔色を変えて寝床から起上ると、何か訳の【分らぬ】ことを叫びつつそのまま下にとび下りて、闇の中へ駈出した。
+p82-ga	s20	ga	躍り出た	richo	2	none×2	dep	0	地の文	richo	richo	richo	richo	richo	none	none	richo	richo	richo	qwen_a3_window qwen_b3_full	残月の光をたよりに林中の草地を通って行った時、果して一匹の猛虎が叢の中から【躍り出た。】
+p83-ni	s21	ni	躍りかかるかと	ensan	2	narrator×1	dep	0	地の文	ensan	ensan	narrator	none	ensan	ensan	ensan	ensan	ensan	ensan	gpt_a3_window gpt_b3_full	虎は、あわや袁傪に【躍りかかるかと】見えたが、忽ち身を飜して、元の叢に隠れた。
+p85-ga	s21	ga	飜して	richo	2	none×2	intra	0	地の文	richo	richo	richo	richo	none	richo	none	richo	richo	richo	qwen_a3_full qwen_b3_full	虎は、あわや袁傪に躍りかかるかと見えたが、忽ち身を【飜して、】元の叢に隠れた。
+p86-ga	s21	ga	隠れた	richo	2	none×2	intra	0	地の文	richo	richo	richo	richo	none	richo	none	richo	richo	richo	qwen_a3_full qwen_b3_full	虎は、あわや袁傪に躍りかかるかと見えたが、忽ち身を飜して、元の叢に【隠れた。】
+p87-ga	s22	ga	あぶない		2	richo×2	empty_in_gold		会話文	other	none	richo	none	richo	none	none	none	none	none	gpt_a3_window qwen_a3_full	叢の中から人間の声で【「あぶない】ところだった」と繰返し呟くのが聞えた。
+p88-ga	s22	ga	ところだったと		2	richo×2	empty_in_gold		会話文	none	richo	richo	none	none	none	none	none	none	none	gpt_a3_full gpt_a3_window	叢の中から人間の声で「あぶない【ところだった」と】繰返し呟くのが聞えた。
+p90-ni	s22	ni	呟く		2	ensan×2	empty_in_gold		地の文	none	none	none	none	none	ensan	ensan	none	none	none	qwen_a3_window qwen_b3_full	叢の中から人間の声で「あぶないところだった」と繰返し【呟く】のが聞えた。
+p96-ni	s25	ni	徴子ではないか		2	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	ensan	none	none	none	qwen_a3_full qwen_b3_full	「その声は、我が友、李【徴子ではないか？」】
+p97-ni	s26	ni	登り		2	richo×2	empty_in_gold		地の文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	袁傪は李徴と同年に進士の第に【登り、】友人の少かった李徴にとっては、最も親しい友であった。
+p100-ga	s26	ga	親しい	ensan	2	other×1	intra	0	地の文	other	ensan	ensan	none	ensan	ensan	ensan	ensan	ensan	ensan	kwja gpt_b3_full	袁傪は李徴と同年に進士の第に登り、友人の少かった李徴にとっては、最も【親しい】友であった。
+p100-ni	s26	ni	親しい	richo	2	none×2	intra	0	地の文	none	richo	none	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_window	袁傪は李徴と同年に進士の第に登り、友人の少かった李徴にとっては、最も【親しい】友であった。
+p102-ni	s27	ni	温和な		2	richo×2	empty_in_gold		地の文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	【温和な】袁傪の性格が、峻峭な李徴の性情と衝突しなかったためであろう。
+p103-ni	s27	ni	峻峭な		2	richo×2	empty_in_gold		地の文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	温和な袁傪の性格が、【峻峭な】李徴の性情と衝突しなかったためであろう。
+p121-ga	s34	ga	答えて	richo	2	other×1	intra	0	地の文	other	richo	none	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_window	李徴の声が【答えて】言う。
+p122-ga	s34	ga	言う	richo	2	other×1	intra	0	地の文	other	none	richo	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full	李徴の声が答えて【言う。】
+p131-ni	s38	ni	忘れる		2	ensan×1	empty_in_gold		会話文	none	none	none	none	none	none	ensan	none	richo	none	qwen_b3_full sonnet_a3_window	しかし、今、図らずも故人に遇うことを得て、愧赧の念をも【忘れる】程に懐かしい。
+p139-ni	s40	ni	不思議だったが		2	ensan×2	empty_in_gold		地の文	none	none	none	none	none	none	none	ensan	none	ensan	sonnet_a3_full sonnet_b3_full	後で考えれば【不思議だったが、】その時、袁傪は、この超自然の怪異を、実に素直に受容れて、少しも怪もうとしなかった。
+p145-ga	s41	ga	停め	ensan	2	tomomawari×2	intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	tomomawari	ensan	tomomawari	sonnet_a3_full sonnet_b3_full	彼は部下に命じて行列の進行を【停め、】自分は叢の傍に立って、見えざる声と対談した。
+p145-ni	s41	ni	停め		2	tomomawari×1	empty_in_gold		地の文	none	none	none	none	none	tomomawari	richo	none	none	none	qwen_a3_window qwen_b3_full	彼は部下に命じて行列の進行を【停め、】自分は叢の傍に立って、見えざる声と対談した。
+p151-ga	s43	ga	親しかった	richo_ensan	2	richo×1	dep	1	地の文	richo_ensan	richo_ensan	richo_ensan	richo_ensan	richo_ensan	richo	ensan	richo_ensan	richo_ensan	richo_ensan	qwen_a3_window qwen_b3_full	青年時代に【親しかった】者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに至ったかを訊ねた。
+p151-ni	s43	ni	親しかった		2	ensan×1	empty_in_gold		地の文	none	none	none	none	none	ensan	richo	none	none	none	qwen_a3_window qwen_b3_full	青年時代に【親しかった】者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに至ったかを訊ねた。
+p168-ni	s46	ni	頻りに		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	richo	none	none	none	none	qwen_a3_full qwen_a3_window	声に応じて外へ出て見ると、声は闇の中から【頻りに】自分を招く。
+p181-ni	s50	ni	付くと		2	richo×2	empty_in_gold		会話文	none	none	none	richo	none	none	none	none	none	richo	gpt_b3_full sonnet_b3_full	気が【付くと、】手先や肱のあたりに毛を生じているらしい。
+p186-ni	s51	ni	見ると		2	richo×2	empty_in_gold		会話文	none	richo	none	none	richo	none	none	none	none	none	gpt_a3_full qwen_a3_full	少し明るくなってから、谷川に臨んで姿を映して【見ると、】既に虎となっていた。
+p191-ni	s54	ni	中で		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	夢の【中で、】これは夢だぞと知っているような夢を、自分はそれまでに見たことがあったから。
+p199-ni	s57	ni	起り得るのだと		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	全く、どんな事でも【起り得るのだと】思うて、深く懼れた。
+p201-ga	s57	ga	深く		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	全く、どんな事でも起り得るのだと思うて、【深く】懼れた。
+p221-ga	s65	ga	最初の		2	richo×2	empty_in_gold		会話文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	これが虎としての【最初の】経験であった。
+p222-ni	s65	ni	経験であった		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	richo	none	sonnet_a3_full sonnet_a3_window	これが虎としての最初の【経験であった。】
+p224-ni	s66	ni	語るに		2	richo×1	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	none	ensan	qwen_a3_window sonnet_b3_full	それ以来今までにどんな所行をし続けて来たか、それは到底【語るに】忍びない。
+p227-ga	s68	ga	同じく		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	richo	none	qwen_a3_window sonnet_a3_window	そういう時には、曾ての日と【同じく、】人語も操れれば、複雑な思考にも堪え得るし、経書の章句を誦んずることも出来る。
+p230-ga	s68	ga	堪え得るし	richo	2	other×1	inter	1	会話文	other	richo	richo	richo	richo	richo	richo	none	richo	richo	kwja sonnet_a3_full	そういう時には、曾ての日と同じく、人語も操れれば、複雑な思考にも【堪え得るし、】経書の章句を誦んずることも出来る。
+p235-ga	s69	ga	ふりかえる	richo	2	none×2	intra	0	会話文	richo	none	none	richo	richo	richo	richo	richo	richo	richo	gpt_a3_full gpt_a3_window	その人間の心で、虎としての己の残虐な行のあとを見、己の運命を【ふりかえる】時が、最も情なく、恐しく、憤ろしい。
+p237-ni	s69	ni	恐しく		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	richo	qwen_b3_full sonnet_b3_full	その人間の心で、虎としての己の残虐な行のあとを見、己の運命をふりかえる時が、最も情なく、【恐しく、】憤ろしい。
+p238-ni	s69	ni	憤ろしい		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	none	richo	sonnet_a3_full sonnet_b3_full	その人間の心で、虎としての己の残虐な行のあとを見、己の運命をふりかえる時が、最も情なく、恐しく、【憤ろしい。】
+p239-ni	s70	ni	かえる		2	richo×2	empty_in_gold		会話文	other	none	none	none	richo	richo	none	none	none	none	qwen_a3_full qwen_a3_window	しかし、その、人間に【かえる】数時間も、日を経るに従って次第に短くなって行く。
+p241-ga	s70	ga	短くなって行く		2	richo×2	empty_in_gold		会話文	other	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	しかし、その、人間にかえる数時間も、日を経るに従って次第に【短くなって行く。】
+p242-ga	s71	ga	なったかと	richo	2	none×2	intra	2	会話文	richo	richo	richo	richo	richo	none	richo	richo	none	richo	qwen_a3_window sonnet_a3_window	今までは、どうして虎などに【なったかと】怪しんでいたのに、この間ひょいと気が付いて見たら、己はどうして以前、人間だったのかと考えていた。
+p244-ni	s71	ni	付いて		2	richo×2	empty_in_gold		会話文	other	none	none	richo	none	none	none	none	richo	none	gpt_b3_full sonnet_a3_window	今までは、どうして虎などになったかと怪しんでいたのに、この間ひょいと気が【付いて】見たら、己はどうして以前、人間だったのかと考えていた。
+p246-ga	s71	ga	人間だったのかと	richo	2	none×2	dep	0	会話文	richo	richo	richo	richo	none	none	richo	richo	richo	richo	qwen_a3_full qwen_a3_window	今までは、どうして虎などになったかと怪しんでいたのに、この間ひょいと気が付いて見たら、己はどうして以前、【人間だったのかと】考えていた。
+p246-ni	s71	ni	人間だったのかと		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	richo	none	none	none	none	qwen_a3_full qwen_a3_window	今までは、どうして虎などになったかと怪しんでいたのに、この間ひょいと気が付いて見たら、己はどうして以前、【人間だったのかと】考えていた。
+p249-ni	s72	ni	ことだ		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	richo	none	qwen_b3_full sonnet_a3_window	これは恐しい【ことだ。】
+p251-ni	s73	ni	しての		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	今少し経てば、己の中の人間の心は、獣と【しての】習慣の中にすっかり埋れて消えて了うだろう。
+p253-ga	s73	ga	消えて了うだろう		2	richo×2	empty_in_gold		会話文	other	none	richo	none	none	richo	none	none	none	none	gpt_a3_window qwen_a3_window	今少し経てば、己の中の人間の心は、獣としての習慣の中にすっかり埋れて【消えて了うだろう。】
+p261-ni	s75	ni	出会っても	ensan	2	none×2	dep	0	会話文	none	ensan	ensan	none	ensan	ensan	ensan	ensan	ensan	ensan	kwja gpt_b3_full	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と【出会っても】故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p262-ni	s75	ni	認める		2	ensan×2	empty_in_gold		会話文	none	none	none	none	ensan	none	ensan	none	none	none	qwen_a3_full qwen_b3_full	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と【認める】ことなく、君を裂き喰うて何の悔も感じないだろう。
+p263-wo	s75	wo	裂き喰うて	ensan	2	none×2	dep	0	会話文	ensan	ensan	ensan	ensan	ensan	none	none	ensan	ensan	ensan	qwen_a3_window qwen_b3_full	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を【裂き喰うて】何の悔も感じないだろう。
+p275-ni	s80	ni	恐しく		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	richo	qwen_a3_full sonnet_b3_full	だのに、己の中の人間は、その事を、この上なく【恐しく】感じているのだ。
+p279-ni	s81	ni	切なく		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	richo	richo	none	none	qwen_b3_full sonnet_a3_full	ああ、全く、どんなに、恐しく、哀しく、【切なく】思っているだろう！
+p280-ga	s81	ga	思っているだろう	richo	2	none×2	inter	1	会話文	richo	richo	none	richo	richo	richo	richo	none	richo	richo	gpt_a3_window sonnet_a3_full	ああ、全く、どんなに、恐しく、哀しく、切なく【思っているだろう！】
+p280-ni	s81	ni	思っているだろう		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	ああ、全く、どんなに、恐しく、哀しく、切なく【思っているだろう！】
+p282-ga	s82	ga	なくなる		2	richo×2	empty_in_gold		会話文	other	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	己が人間だった記憶の【なくなる】ことを。
+p288-ni	s85	ni	者でなければ		2	ensan×1	empty_in_gold		会話文	none	none	none	none	ensan	none	richo	none	none	none	qwen_a3_full qwen_b3_full	己と同じ身の上に成った【者でなければ。】
+p293-ga	s87	ga	ある		2	richo×2	empty_in_gold		会話文	other	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	己がすっかり人間でなくなって了う前に、一つ頼んで置きたいことが【ある。】
+p293-ni	s87	ni	ある		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	none	richo	richo	sonnet_a3_window sonnet_b3_full	己がすっかり人間でなくなって了う前に、一つ頼んで置きたいことが【ある。】
+p294-ni	s88	ni	のんで		2	richo×2	empty_in_gold		地の文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	袁傪はじめ一行は、息を【のんで、】叢中の声の語る不思議に聞入っていた。
+p297-ga	s88	ga	聞入っていた	ensan	2	other×1	intra	0	地の文	other	ensan	ensan	ensan	ensan	ensan	ensan	ensan	richo_ensan	ensan	kwja sonnet_a3_window	袁傪はじめ一行は、息をのんで、叢中の声の語る不思議に【聞入っていた。】
+p312-ni	s97	ni	仍って		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	何も、これに【仍って】一人前の詩人面をしたいのではない。
+p313-ga	s97	ga	一人前の		2	richo×2	empty_in_gold		会話文	other	richo	richo	none	none	none	none	none	none	none	gpt_a3_full gpt_a3_window	何も、これに仍って【一人前の】詩人面をしたいのではない。
+p313-ni	s97	ni	一人前の		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	何も、これに仍って【一人前の】詩人面をしたいのではない。
+p317-wo	s98	wo	狂わせてまで		2	richo×2	empty_in_gold		会話文	other	none	none	none	none	none	none	richo	richo	none	sonnet_a3_full sonnet_a3_window	作の巧拙は知らず、とにかく、産を破り心を【狂わせてまで】自分が生涯それに執着したところのものを、一部なりとも後代に伝えないでは、死んでも死に切れないのだ。
+p325-ga	s99	ga	書きとらせた	ensan	2	tomomawari×2	intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	tomomawari	ensan	tomomawari	sonnet_a3_full sonnet_b3_full	袁傪は部下に命じ、筆を執って叢中の声に随って【書きとらせた。】
+p328-ni	s101	ni	一読して		2	richo×2	empty_in_gold		地の文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	長短凡そ三十篇、格調高雅、意趣卓逸、【一読して】作者の才の非凡を思わせるものばかりである。
+p335-ga	s103	ga	属する		2	ensan×1	empty_in_gold		地の文	other	none	none	none	ensan	none	richo	none	none	none	qwen_a3_full qwen_b3_full	成程、作者の素質が第一流に【属する】ものであることは疑いない。
+p337-ni	s103	ni	疑いない		2	ensan×2	empty_in_gold		地の文	none	none	none	none	none	none	none	ensan	ensan	none	sonnet_a3_full sonnet_a3_window	成程、作者の素質が第一流に属するものであることは【疑いない。】
+p338-ni	s104	ni	なる		2	ensan×2	empty_in_gold		地の文	none	none	none	none	ensan	none	ensan	none	none	none	qwen_a3_full qwen_b3_full	しかし、このままでは、第一流の作品と【なる】のには、何処か（非常に微妙な点に於て）欠けるところがあるのではないか、と。
+p339-ni	s104	ni	非常に		2	ensan×2	empty_in_gold		地の文	none	none	none	none	ensan	none	none	none	ensan	none	qwen_a3_full sonnet_a3_window	しかし、このままでは、第一流の作品となるのには、何処か【（非常に】微妙な点に於て）欠けるところがあるのではないか、と。
+p341-ga	s104	ga	於て		2	ensan×2	empty_in_gold		地の文	other	none	none	none	ensan	ensan	none	none	none	none	qwen_a3_full qwen_a3_window	しかし、このままでは、第一流の作品となるのには、何処か（非常に微妙な点に【於て）】欠けるところがあるのではないか、と。
+p342-ni	s104	ni	欠ける		2	ensan×2	empty_in_gold		地の文	other	none	none	none	ensan	none	ensan	none	none	none	qwen_a3_full qwen_b3_full	しかし、このままでは、第一流の作品となるのには、何処か（非常に微妙な点に於て）【欠ける】ところがあるのではないか、と。
+p343-ga	s104	ga	あるのではないかと		2	ensan×2	empty_in_gold		地の文	other	none	none	none	ensan	ensan	none	none	none	none	qwen_a3_full qwen_a3_window	しかし、このままでは、第一流の作品となるのには、何処か（非常に微妙な点に於て）欠けるところが【あるのではないか、と。】
+p346-ga	s105	ga	嘲るか如くに	richo	2	other×1	dep	0	地の文	other	richo	richo	none	richo	richo	richo	richo	richo	richo	kwja gpt_b3_full	旧詩を吐き終った李徴の声は、突然調子を変え、自らを【嘲るか如くに】言った。
+p348-ni	s106	ni	羞しい		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	none	richo	sonnet_a3_full sonnet_b3_full	【羞しい】ことだが、今でも、こんなあさましい身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に見ることがあるのだ。
+p349-ni	s106	ni	ことだが		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	richo	none	sonnet_a3_full sonnet_a3_window	羞しい【ことだが、】今でも、こんなあさましい身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に見ることがあるのだ。
+p353-ga	s106	ga	見ることがあるのだ	richo	2	none×2	dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	none	none	sonnet_a3_window sonnet_b3_full	羞しいことだが、今でも、こんなあさましい身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に【見ることがあるのだ。】
+p356-ni	s107	ni	夢にだよ		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	岩窟の中に横たわって見る【夢にだよ。】
+p361-ga	s109	ga	男を		2	richo×2	empty_in_gold		会話文	richo	none	none	none	none	none	richo	none	none	none	kwja qwen_b3_full	詩人に成りそこなって虎になった哀れな【男を。】
+p361-wo	s109	wo	男を		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	richo	none	qwen_a3_full sonnet_a3_window	詩人に成りそこなって虎になった哀れな【男を。】
+p362-ni	s110	ni	思出しながら		2	richo×2	empty_in_gold		地の文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	（袁傪は昔の青年李徴の自嘲癖を【思出しながら、】哀しく聞いていた。
+p369-ni	s115	ni	命じて	tomomawari	2	none×2	dep	0	地の文	tomomawari	none	none	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	gpt_a3_full gpt_a3_window	袁傪は又下吏に【命じて】これを書きとらせた。
+p371-ni	s116	ni	言う		2	ensan×2	empty_in_gold		地の文	other	none	none	none	ensan	none	ensan	none	none	none	qwen_a3_full qwen_b3_full	その詩に【言う。】
+p372-ni	s117	ni	不可逃		2	richo×2	empty_in_gold		地の文	none	none	none	none	none	none	none	none	richo	richo	sonnet_a3_window sonnet_b3_full	偶因狂疾成殊類　災患相仍【不可逃】今日爪牙誰敢敵　当時声跡共相高我為異物蓬茅下　君已乗軺気勢豪此夕渓山対明月　不成長嘯但成臯時に、残月、光冷やかに、白露は地に滋く、樹間を渡る冷風は既に暁の近きを告げていた。
+p378-ni	s118	ni	忘れ		2	unspec_person×1	empty_in_gold		地の文	none	none	none	none	unspec_person	none	richo	none	none	none	qwen_a3_full qwen_b3_full	人々は最早、事の奇異を【忘れ、】粛然として、この詩人の薄倖を嘆じた。
+p379-ni	s118	ni	粛然として		2	unspec_person×1	empty_in_gold		地の文	none	none	none	none	unspec_person	none	richo	none	none	none	qwen_a3_full qwen_b3_full	人々は最早、事の奇異を忘れ、【粛然として、】この詩人の薄倖を嘆じた。
+p380-ni	s118	ni	嘆じた		2	richo×2	empty_in_gold		地の文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	人々は最早、事の奇異を忘れ、粛然として、この詩人の薄倖を【嘆じた。】
+p381-ga	s119	ga	続ける	richo	2	other×1	intra	0	地の文	other	richo	none	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_window	李徴の声は再び【続ける。】
+p385-ni	s120	ni	依れば		2	ensan×1	empty_in_gold		会話文	other	none	none	none	none	none	ensan	none	richo	none	qwen_b3_full sonnet_a3_window	何故こんな運命になったか判らぬと、先刻は言ったが、しかし、考えように【依れば、】思い当ることが全然ないでもない。
+p391-wo	s122	wo	尊大だと		2	richo×2	empty_in_gold		会話文	none	none	richo	richo	none	none	none	none	none	none	gpt_a3_window gpt_b3_full	人々は己を倨傲だ、【尊大だと】いった。
+p392-ga	s122	ga	いった	unspec_person	2	other×1	exophora		会話文	other	unspec_person	unspec_person	unspec_person	unspec_person	unspec_person	richo	unspec_person	unspec_person	unspec_person	kwja qwen_b3_full	人々は己を倨傲だ、尊大だと【いった。】
+p393-ni	s123	ni	近い		2	unspec_person×2	empty_in_gold		会話文	other	none	none	none	unspec_person	none	unspec_person	none	none	none	qwen_a3_full qwen_b3_full	実は、それが殆ど羞恥心に【近い】ものであることを、人々は知らなかった。
+p394-ni	s123	ni	ものである		2	unspec_person×2	empty_in_gold		会話文	none	none	none	none	unspec_person	none	unspec_person	none	none	none	qwen_a3_full qwen_b3_full	実は、それが殆ど羞恥心に近い【ものである】ことを、人々は知らなかった。
+p395-ni	s123	ni	知らなかった		2	unspec_person×1	empty_in_gold		会話文	none	none	none	none	unspec_person	none	richo	none	none	none	qwen_a3_full qwen_b3_full	実は、それが殆ど羞恥心に近いものであることを、人々は【知らなかった。】
+p396-ga	s124	ga	いわれた	richo	2	unspec_person×2	dep	2	会話文	richo	richo	richo	richo	richo	richo	richo	unspec_person	unspec_person	richo	sonnet_a3_full sonnet_a3_window	勿論、曾ての郷党の鬼才と【いわれた】自分に、自尊心が無かったとは云わない。
+p396-wo	s124	wo	いわれた		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	richo	none	sonnet_a3_full sonnet_a3_window	勿論、曾ての郷党の鬼才と【いわれた】自分に、自尊心が無かったとは云わない。
+p420-ga	s129	ga	刻苦して	richo	2	none×2	intra	0	会話文	richo	richo	richo	none	richo	none	richo	richo	richo	richo	gpt_b3_full qwen_a3_window	己の珠に非ざることを惧れるが故に、敢て【刻苦して】磨こうともせず、又、己の珠なるべきを半ば信ずるが故に、碌々として瓦に伍することも出来なかった。
+p425-ga	s129	ga	故に		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	己の珠に非ざることを惧れるが故に、敢て刻苦して磨こうともせず、又、己の珠なるべきを半ば信ずるが【故に、】碌々として瓦に伍することも出来なかった。
+p437-ni	s131	ni	性情だと		2	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	unspec_person	none	none	none	qwen_a3_full qwen_b3_full	人間は誰でも猛獣使であり、その猛獣に当るのが、各人の【性情だと】いう。
+p439-ga	s132	ga	尊大な		2	richo×2	empty_in_gold		会話文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	己の場合、この【尊大な】羞恥心が猛獣だった。
+p443-wo	s134	wo	苦しめ	saishi	2	none×2	dep	0	会話文	saishi	saishi	saishi	saishi	none	none	saishi	saishi	saishi	saishi	qwen_a3_full qwen_a3_window	これが己を損い、妻子を【苦しめ、】友人を傷つけ、果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p443-ni	s134	ni	苦しめ		2	richo×1	empty_in_gold		会話文	none	none	none	none	richo	saishi	none	none	none	none	qwen_a3_full qwen_a3_window	これが己を損い、妻子を【苦しめ、】友人を傷つけ、果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p444-ni	s134	ni	傷つけ		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	これが己を損い、妻子を苦しめ、友人を【傷つけ、】果ては、己の外形をかくの如く、内心にふさわしいものに変えて了ったのだ。
+p445-wo	s134	wo	かくの如く		2	richo×2	empty_in_gold		会話文	none	none	richo	none	none	none	none	none	richo	none	gpt_a3_window sonnet_a3_window	これが己を損い、妻子を苦しめ、友人を傷つけ、果ては、己の外形を【かくの如く、】内心にふさわしいものに変えて了ったのだ。
+p446-ga	s134	ga	ふさわしい		2	richo×2	empty_in_gold		会話文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	これが己を損い、妻子を苦しめ、友人を傷つけ、果ては、己の外形をかくの如く、内心に【ふさわしい】ものに変えて了ったのだ。
+p454-ga	s136	ga	余りに		2	richo×2	empty_in_gold		会話文	none	none	richo	none	none	none	richo	none	none	none	gpt_a3_window qwen_b3_full	人生は何事をも為さぬには【余りに】長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p455-ga	s136	ga	長いが		2	richo×2	empty_in_gold		会話文	other	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	人生は何事をも為さぬには余りに【長いが、】何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p481-ga	s141	ga	発表できよう	richo	2	none×2	intra	0	会話文	richo	richo	richo	richo	none	richo	richo	richo	richo	none	qwen_a3_full sonnet_b3_full	たとえ、今、己が頭の中で、どんな優れた詩を作ったにしたところで、どういう手段で【発表できよう。】
+p484-ga	s144	ga	空費された		2	richo×2	empty_in_gold		会話文	richo	none	none	none	none	none	richo	none	none	none	kwja qwen_b3_full	己の【空費された】過去は？
+p484-wo	s144	wo	空費された		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	richo	none	sonnet_a3_full sonnet_a3_window	己の【空費された】過去は？
+p490-wo	s147	wo	灼く		2	richo×2	empty_in_gold		会話文	other	none	none	none	none	none	none	none	richo	richo	sonnet_a3_window sonnet_b3_full	この胸を【灼く】悲しみを誰かに訴えたいのだ。
+p498-ga	s151	ga	怒り狂って	richo	2	none×2	dep	0	会話文	richo	richo	richo	richo	none	richo	none	richo	richo	richo	qwen_a3_full qwen_b3_full	山も樹も月も露も、一匹の虎が【怒り狂って、】哮っているとしか考えない。
+p498-ni	s151	ni	怒り狂って		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	山も樹も月も露も、一匹の虎が【怒り狂って、】哮っているとしか考えない。
+p500-ni	s151	ni	考えない		2	richo×2	empty_in_gold		会話文	none	none	none	none	richo	none	richo	none	none	none	qwen_a3_full qwen_b3_full	山も樹も月も露も、一匹の虎が怒り狂って、哮っているとしか【考えない。】
+p504-wo	s152	wo	分ってくれる		2	richo×2	empty_in_gold		会話文	other	richo	none	none	none	none	none	none	richo	none	gpt_a3_full sonnet_a3_window	天に躍り地に伏して嘆いても、誰一人己の気持を【分ってくれる】者はない。
+p504-ni	s152	ni	分ってくれる		2	richo×2	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	none	richo	sonnet_a3_full sonnet_b3_full	天に躍り地に伏して嘆いても、誰一人己の気持を【分ってくれる】者はない。
+p505-ga	s152	ga	ない		2	unspec_person×1	empty_in_gold		会話文	other	none	none	unspec_person	none	none	richo	none	none	none	gpt_b3_full qwen_b3_full	天に躍り地に伏して嘆いても、誰一人己の気持を分ってくれる者は【ない。】
+p507-ga	s153	ga	傷つき易い		2	richo×2	empty_in_gold		会話文	richo	none	richo	none	none	none	none	none	none	none	kwja gpt_a3_window	ちょうど、人間だった頃、己の【傷つき易い】内心を誰も理解してくれなかったように。
+p509-ga	s154	ga	濡れた		2	richo×2	empty_in_gold		会話文	other	none	richo	none	none	none	richo	none	none	none	gpt_a3_window qwen_b3_full	己の毛皮の【濡れた】のは、夜露のためばかりではない。
+p516-ga	s158	ga	酔わねばならぬ	richo	2	unspec_person×1	intra	4	地の文	unspec_person	none	richo	richo	richo	richo	richo	richo	richo	richo	kwja gpt_a3_full	【酔わねばならぬ】時が、（虎に還らねばならぬ時が）近づいたから、と、李徴の声が言った。
+p517-ga	s158	ga	還らねばならぬ	richo	2	other×1	intra	4	地の文	other	richo	richo	none	richo	richo	richo	richo	richo	richo	kwja gpt_b3_full	酔わねばならぬ時が、（虎に【還らねばならぬ】時が）近づいたから、と、李徴の声が言った。
+p522-ni	s160	ni	ことだ		2	saishi×2	empty_in_gold		会話文	none	none	none	none	none	saishi	saishi	none	none	none	qwen_a3_window qwen_b3_full	それは我が妻子の【ことだ。】
+p525-ni	s162	ni	知る		2	saishi×1	empty_in_gold		会話文	none	none	none	none	saishi	none	richo	none	none	none	qwen_a3_full qwen_b3_full	固より、己の運命に就いては【知る】筈がない。
+p528-ga	s163	ga	死んだと	richo	2	ensan×1	dep	0	会話文	richo	ensan	richo	none	richo	richo	richo	richo	richo	richo	gpt_a3_full gpt_b3_full	君が南から帰ったら、己は既に【死んだと】彼等に告げて貰えないだろうか。
+p543-ni	s167	ni	泛べ		2	richo×2	empty_in_gold		地の文	none	none	none	none	none	richo	richo	none	none	none	qwen_a3_window qwen_b3_full	袁もまた涙を【泛べ、】欣んで李徴の意に副いたい旨を答えた。
+p544-ga	s167	ga	欣んで	ensan	2	none×2	intra	0	地の文	ensan	ensan	none	none	ensan	ensan	ensan	ensan	ensan	ensan	gpt_a3_window gpt_b3_full	袁もまた涙を泛べ、【欣んで】李徴の意に副いたい旨を答えた。
+p546-ni	s167	ni	答えた	richo	2	none×2	intra	0	地の文	none	richo	richo	none	richo	richo	richo	richo	richo	richo	kwja gpt_b3_full	袁もまた涙を泛べ、欣んで李徴の意に副いたい旨を【答えた。】
+p551-ni	s170	ni	飢え		2	saishi×2	empty_in_gold		会話文	none	none	none	none	saishi	none	saishi	none	none	none	qwen_a3_full qwen_b3_full	【飢え】凍えようとする妻子のことよりも、己の乏しい詩業の方を気にかけているような男だから、こんな獣に身を堕すのだ。
+p560-ni	s171	ni	酔っていて		2	ensan×2	empty_in_gold		会話文	none	none	none	none	none	ensan	ensan	none	none	none	qwen_a3_window qwen_b3_full	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が【酔っていて】故人を認めずに襲いかかるかも知れないから。
+p562-wo	s171	wo	襲いかかるかも知れないから		2	ensan×2	empty_in_gold		会話文	none	none	none	none	none	none	none	ensan	ensan	none	sonnet_a3_full sonnet_a3_window	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を認めずに【襲いかかるかも知れないから。】
+p563-ni	s172	ni	別れてから		2	richo×1	empty_in_gold		会話文	none	none	none	none	richo	ensan	none	none	none	none	qwen_a3_full qwen_a3_window	又、今【別れてから、】前方百歩の所にある、あの丘に上ったら、此方を振りかえって見て貰いたい。
+p564-ni	s172	ni	ある		2	richo×1	empty_in_gold		会話文	other	none	none	none	richo	ensan	none	none	none	none	qwen_a3_full qwen_a3_window	又、今別れてから、前方百歩の所に【ある、】あの丘に上ったら、此方を振りかえって見て貰いたい。
+p565-ni	s172	ni	上ったら		2	richo×1	empty_in_gold		会話文	other	none	none	none	richo	ensan	none	none	none	none	qwen_a3_full qwen_a3_window	又、今別れてから、前方百歩の所にある、あの丘に【上ったら、】此方を振りかえって見て貰いたい。
+p566-ni	s172	ni	振りかえって		2	richo×1	empty_in_gold		会話文	none	none	none	none	richo	ensan	none	none	none	none	qwen_a3_full qwen_a3_window	又、今別れてから、前方百歩の所にある、あの丘に上ったら、此方を【振りかえって】見て貰いたい。
+p574-ga	s175	ga	起させない	richo	2	ensan×2	intra	0	会話文	ensan	richo	richo	richo	richo	richo	ensan	richo	richo	richo	kwja qwen_b3_full	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に【起させない】為であると。
+p575-ni	s175	ni	為であると		2	ensan×2	empty_in_gold		会話文	none	none	none	none	ensan	none	ensan	none	none	none	qwen_a3_full qwen_b3_full	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に起させない【為であると。】
+p576-ga	s176	ga	向って	ensan	2	none×2	intra	0	地の文	ensan	none	ensan	none	ensan	ensan	ensan	ensan	ensan	ensan	gpt_a3_full gpt_b3_full	袁傪は叢に【向って、】懇ろに別れの言葉を述べ、馬に上った。
+p577-ni	s176	ni	懇ろに		2	richo×2	empty_in_gold		地の文	none	none	none	none	richo	richo	none	none	none	none	qwen_a3_full qwen_a3_window	袁傪は叢に向って、【懇ろに】別れの言葉を述べ、馬に上った。
+p591-ga	s180	ga	見た	tomomawari	2	none×2	dep	0	地の文	tomomawari	none	tomomawari	tomomawari	tomomawari	none	tomomawari	tomomawari	tomomawari	tomomawari	gpt_a3_full qwen_a3_window	忽ち、一匹の虎が草の茂みから道の上に躍り出たのを彼等は【見た。】
+p594-ga	s181	ga	仰いで	richo	2	none×2	intra	0	地の文	richo	richo	richo	richo	none	richo	none	richo	richo	richo	qwen_a3_full qwen_b3_full	虎は、既に白く光を失った月を【仰いで、】二声三声咆哮したかと思うと、又、元の叢に躍り入って、再びその姿を見なかった。
+p597-ga	s181	ga	躍り入って	richo	2	none×2	intra	0	地の文	richo	richo	richo	richo	none	richo	none	richo	richo	richo	qwen_a3_full qwen_b3_full	虎は、既に白く光を失った月を仰いで、二声三声咆哮したかと思うと、又、元の叢に【躍り入って、】再びその姿を見なかった。
+p8-ga	s1	ga	潔しと	richo	1	none×1	intra	0	地の文	none	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に補せられたが、性、狷介、自ら恃むところ頗る厚く、賤吏に甘んずるを【潔しと】しなかった。
+p17-ga	s3	ga	屈するよりは	richo	1	none×1	inter	2	地の文	richo	richo	richo	richo	richo	richo	none	richo	richo	richo	qwen_b3_full	下吏となって長く膝を俗悪な大官の前に【屈するよりは、】詩家としての名を死後百年に遺そうとしたのである。
+p20-ga	s4	ga	容易に		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	しかし、文名は【容易に】揚らず、生活は日を逐うて苦しくなる。
+p22-ga	s4	ga	逐うて		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	しかし、文名は容易に揚らず、生活は日を【逐うて】苦しくなる。
+p24-ga	s5	ga	駆られて来た	richo	1	none×1	dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	none	richo	sonnet_a3_window	李徴は漸く焦躁に【駆られて来た。】
+p24-wo	s5	wo	駆られて来た		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	李徴は漸く焦躁に【駆られて来た。】
+p30-ga	s7	ga	堪えず	richo	1	other×1	inter	1	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	数年の後、貧窮に【堪えず、】妻子の衣食のために遂に節を屈して、再び東へ赴き、一地方官吏の職を奉ずることになった。
+p31-ga	s7	ga	屈して	richo	1	other×1	inter	1	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	数年の後、貧窮に堪えず、妻子の衣食のために遂に節を【屈して、】再び東へ赴き、一地方官吏の職を奉ずることになった。
+p32-ga	s7	ga	赴き	richo	1	other×1	inter	1	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	数年の後、貧窮に堪えず、妻子の衣食のために遂に節を屈して、再び東へ【赴き、】一地方官吏の職を奉ずることになった。
+p33-ga	s7	ga	奉ずることになった	richo	1	other×1	inter	1	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	数年の後、貧窮に堪えず、妻子の衣食のために遂に節を屈して、再び東へ赴き、一地方官吏の職を【奉ずることになった。】
+p34-ga	s8	ga	絶望した	richo	1	other×1	intra	0	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	一方、これは、己の詩業に半ば【絶望した】ためでもある。
+p36-ga	s9	ga	進み	douhai	1	richo×1	dep	0	地の文	douhai	douhai	douhai	douhai	douhai	richo	douhai	douhai	douhai	douhai	qwen_a3_window	曾ての同輩は既に遥か高位に【進み、】彼が昔、鈍物として歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p40-ni	s9	ni	傷けたかは		1	douhai×1	empty_in_gold		地の文	none	none	none	none	none	none	douhai	none	none	none	qwen_b3_full	曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を拝さねばならぬことが、往年の儁才李徴の自尊心を如何に【傷けたかは、】想像に難くない。
+p57-wo	s14	wo	捜索しても		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	附近の山野を【捜索しても、】何の手掛りもない。
+p59-ni	s15	ni	なったかを		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	その後李徴がどう【なったかを】知る者は、誰もなかった。
+p62-wo	s16	wo	いう		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	none	none	none	ensan	none	sonnet_a3_window	翌年、監察御史、陳郡の袁傪と【いう】者、勅命を奉じて嶺南に使し、途に商於の地に宿った。
+p70-ni	s17	ni	白昼でなければ		1	unspec_person×1	empty_in_gold		地の文	none	none	none	none	unspec_person	none	none	none	none	none	qwen_a3_full	次の朝未だ暗い中に出発しようとしたところ、駅吏が言うことに、これから先の道に人喰虎が出る故、旅人は【白昼でなければ、】通れない。
+p72-ni	s18	ni	早いから		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	今はまだ朝が【早いから、】今少し待たれたが宜しいでしょうと。
+p78-ni	s19	ni	出発した		1	tomomawari×1	empty_in_gold		地の文	none	none	none	none	tomomawari	none	none	none	none	none	qwen_a3_full	袁傪は、しかし、供廻りの多勢なのを恃み、駅吏の言葉を斥けて、【出発した。】
+p85-wo	s21	wo	飜して		1	richo×1	empty_in_gold		地の文	other	none	richo	none	none	none	none	none	none	none	gpt_a3_window	虎は、あわや袁傪に躍りかかるかと見えたが、忽ち身を【飜して、】元の叢に隠れた。
+p85-ni	s21	ni	飜して		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	none	ensan	none	none	none	qwen_b3_full	虎は、あわや袁傪に躍りかかるかと見えたが、忽ち身を【飜して、】元の叢に隠れた。
+p86-ni	s21	ni	隠れた		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	虎は、あわや袁傪に躍りかかるかと見えたが、忽ち身を飜して、元の叢に【隠れた。】
+p90-ga	s22	ga	呟く	richo	1	none×1	inter	1	地の文	richo	richo	richo	richo	richo	richo	none	richo	richo	richo	qwen_b3_full	叢の中から人間の声で「あぶないところだった」と繰返し【呟く】のが聞えた。
+p91-ni	s22	ni	聞えた	ensan	1	none×1	inter	1	地の文	none	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	kwja	叢の中から人間の声で「あぶないところだった」と繰返し呟くのが【聞えた。】
+p94-ga	s24	ga	思いあたって	ensan	1	none×1	intra	0	地の文	ensan	ensan	ensan	none	ensan	ensan	ensan	ensan	ensan	ensan	gpt_b3_full	驚懼の中にも、彼は咄嗟に【思いあたって、】叫んだ。
+p94-ni	s24	ni	思いあたって		1	ensan×1	empty_in_gold		地の文	none	none	none	ensan	none	none	none	none	none	none	gpt_b3_full	驚懼の中にも、彼は咄嗟に【思いあたって、】叫んだ。
+p95-ni	s24	ni	叫んだ		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	驚懼の中にも、彼は咄嗟に思いあたって、【叫んだ。】
+p105-ni	s27	ni	ためであろう		1	richo×1	empty_in_gold		地の文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	温和な袁傪の性格が、峻峭な李徴の性情と衝突しなかった【ためであろう。】
+p108-ga	s29	ga	微かな		1	richo×1	empty_in_gold		地の文	other	none	none	none	richo	none	none	none	none	none	qwen_a3_full	しのび泣きかと思われる【微かな】声が時々洩れるばかりである。
+p124-wo	s36	wo	あさましい		1	richo×1	empty_in_gold		会話文	none	none	richo	none	none	none	none	none	none	none	gpt_a3_window	どうして、おめおめと故人の前に【あさましい】姿をさらせようか。
+p125-ga	s36	ga	さらせようか	richo	1	other×1	inter	1	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	どうして、おめおめと故人の前にあさましい姿を【さらせようか。】
+p125-wo	s36	wo	さらせようか		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	どうして、おめおめと故人の前にあさましい姿を【さらせようか。】
+p127-ga	s37	ga	起させるに	richo	1	none×1	intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	none	sonnet_b3_full	かつ又、自分が姿を現せば、必ず君に畏怖嫌厭の情を【起させるに】決っているからだ。
+p127-wo	s37	wo	起させるに		1	ensan×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	ensan	none	sonnet_a3_window	かつ又、自分が姿を現せば、必ず君に畏怖嫌厭の情を【起させるに】決っているからだ。
+p127-ni	s37	ni	起させるに	ensan	1	none×1	dep	0	会話文	none	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	kwja	かつ又、自分が姿を現せば、必ず君に畏怖嫌厭の情を【起させるに】決っているからだ。
+p129-wo	s38	wo	遇う		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	none	none	none	ensan	none	sonnet_a3_window	しかし、今、図らずも故人に【遇う】ことを得て、愧赧の念をも忘れる程に懐かしい。
+p129-ni	s38	ni	遇う	ensan	1	none×1	dep	0	会話文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	none	ensan	sonnet_a3_window	しかし、今、図らずも故人に【遇う】ことを得て、愧赧の念をも忘れる程に懐かしい。
+p131-ga	s38	ga	忘れる	richo	1	none×1	inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	none	richo	sonnet_a3_window	しかし、今、図らずも故人に遇うことを得て、愧赧の念をも【忘れる】程に懐かしい。
+p144-wo	s41	wo	命じて		1	tomomawari×1	empty_in_gold		地の文	other	none	none	none	none	none	tomomawari	none	none	none	qwen_b3_full	彼は部下に【命じて】行列の進行を停め、自分は叢の傍に立って、見えざる声と対談した。
+p144-ni	s41	ni	命じて	tomomawari	1	none×1	dep	0	地の文	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	none	tomomawari	tomomawari	tomomawari	qwen_b3_full	彼は部下に【命じて】行列の進行を停め、自分は叢の傍に立って、見えざる声と対談した。
+p146-ga	s41	ga	立って	ensan	1	richo×1	intra	0	地の文	ensan	ensan	ensan	ensan	ensan	richo	ensan	ensan	ensan	ensan	qwen_a3_window	彼は部下に命じて行列の進行を停め、自分は叢の傍に【立って、】見えざる声と対談した。
+p146-ni	s41	ni	立って		1	unspec_person×1	empty_in_gold		地の文	other	none	none	none	none	unspec_person	none	none	none	none	qwen_a3_window	彼は部下に命じて行列の進行を停め、自分は叢の傍に【立って、】見えざる声と対談した。
+p148-ga	s41	ga	対談した	ensan	1	richo×1	dep	0	地の文	ensan	ensan	ensan	ensan	ensan	richo	ensan	ensan	ensan	ensan	qwen_a3_window	彼は部下に命じて行列の進行を停め、自分は叢の傍に立って、見えざる声と【対談した。】
+p152-ni	s43	ni	ない		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	青年時代に親しかった者同志の、あの隔ての【ない】語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに至ったかを訊ねた。
+p162-ga	s45	ga	一睡してから	richo	1	none×1	intra	0	会話文	richo	richo	richo	none	richo	richo	richo	richo	richo	richo	gpt_b3_full	今から一年程前、自分が旅に出て汝水のほとりに泊った夜のこと、【一睡してから、】ふと眼を覚ますと、戸外で誰かが我が名を呼んでいる。
+p164-ni	s45	ni	呼んでいる		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	今から一年程前、自分が旅に出て汝水のほとりに泊った夜のこと、一睡してから、ふと眼を覚ますと、戸外で誰かが我が名を【呼んでいる。】
+p165-ga	s46	ga	応じて	richo	1	none×1	intra	1	会話文	richo	richo	richo	none	richo	richo	richo	richo	richo	richo	gpt_b3_full	声に【応じて】外へ出て見ると、声は闇の中から頻りに自分を招く。
+p165-ni	s46	ni	応じて		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	声に【応じて】外へ出て見ると、声は闇の中から頻りに自分を招く。
+p166-ga	s46	ga	出て	richo	1	other×1	intra	1	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	声に応じて外へ【出て】見ると、声は闇の中から頻りに自分を招く。
+p171-wo	s47	wo	追うて		1	richo×1	empty_in_gold		会話文	richo	none	none	none	none	none	none	none	none	none	kwja	覚えず、自分は声を【追うて】走り出した。
+p186-ga	s51	ga	見ると	richo	1	none×1	inter	3	会話文	richo	richo	richo	richo	none	richo	richo	richo	richo	richo	qwen_a3_full	少し明るくなってから、谷川に臨んで姿を映して【見ると、】既に虎となっていた。
+p187-ga	s51	ga	なっていた	richo	1	none×1	inter	3	会話文	none	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	少し明るくなってから、谷川に臨んで姿を映して見ると、既に虎と【なっていた。】
+p191-ga	s54	ga	中で		1	richo×1	empty_in_gold		会話文	none	none	richo	none	none	none	none	none	none	none	gpt_a3_window	夢の【中で、】これは夢だぞと知っているような夢を、自分はそれまでに見たことがあったから。
+p193-ga	s54	ga	知っているような	richo	1	none×1	intra	2	会話文	richo	richo	richo	richo	none	richo	richo	richo	richo	richo	qwen_a3_full	夢の中で、これは夢だぞと【知っているような】夢を、自分はそれまでに見たことがあったから。
+p193-ni	s54	ni	知っているような		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	夢の中で、これは夢だぞと【知っているような】夢を、自分はそれまでに見たことがあったから。
+p195-ni	s55	ni	夢でないと		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	どうしても【夢でないと】悟らねばならなかった時、自分は茫然とした。
+p199-ga	s57	ga	起り得るのだと		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	全く、どんな事でも【起り得るのだと】思うて、深く懼れた。
+p201-ni	s57	ni	深く		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	全く、どんな事でも起り得るのだと思うて、【深く】懼れた。
+p203-ni	s58	ni	なったのだろう		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	しかし、何故こんな事に【なったのだろう。】
+p204-ga	s59	ga	分らぬ		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	【分らぬ。】
+p206-ga	s61	ga	分らずに		1	unspec_person×1	empty_in_gold		会話文	other	unspec_person	none	none	none	none	none	none	none	none	gpt_a3_full	理由も【分らずに】押付けられたものを大人しく受取って、理由も分らずに生きて行くのが、我々生きもののさだめだ。
+p207-ni	s61	ni	押付けられた		1	unspec_person×1	empty_in_gold		会話文	none	none	none	none	none	none	none	none	unspec_person	none	sonnet_a3_window	理由も分らずに【押付けられた】ものを大人しく受取って、理由も分らずに生きて行くのが、我々生きもののさだめだ。
+p208-ga	s61	ga	大人しく		1	unspec_person×1	empty_in_gold		会話文	none	unspec_person	none	none	none	none	none	none	none	none	gpt_a3_full	理由も分らずに押付けられたものを【大人しく】受取って、理由も分らずに生きて行くのが、我々生きもののさだめだ。
+p210-ga	s61	ga	分らずに		1	unspec_person×1	empty_in_gold		会話文	other	unspec_person	none	none	none	none	none	none	none	none	gpt_a3_full	理由も分らずに押付けられたものを大人しく受取って、理由も【分らずに】生きて行くのが、我々生きもののさだめだ。
+p212-ga	s61	ga	さだめだ		1	unspec_person×1	empty_in_gold		会話文	other	none	unspec_person	none	none	none	none	none	none	none	gpt_a3_window	理由も分らずに押付けられたものを大人しく受取って、理由も分らずに生きて行くのが、我々生きものの【さだめだ。】
+p217-ni	s64	ni	覚ました		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	再び自分の中の人間が目を【覚ました】時、自分の口は兎の血に塗れ、あたりには兎の毛が散らばっていた。
+p219-ni	s64	ni	散らばっていた		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	再び自分の中の人間が目を覚ました時、自分の口は兎の血に塗れ、あたりには兎の毛が【散らばっていた。】
+p220-ni	s65	ni	しての		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	これが虎と【しての】最初の経験であった。
+p224-ga	s66	ga	語るに	richo	1	none×1	inter	2	会話文	richo	richo	richo	richo	richo	none	richo	richo	richo	richo	qwen_a3_window	それ以来今までにどんな所行をし続けて来たか、それは到底【語るに】忍びない。
+p225-ni	s66	ni	忍びない		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	none	richo	sonnet_b3_full	それ以来今までにどんな所行をし続けて来たか、それは到底語るに【忍びない。】
+p226-ga	s67	ga	還って来る		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	ただ、一日の中に必ず数時間は、人間の心が【還って来る。】
+p227-ni	s68	ni	同じく		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	そういう時には、曾ての日と【同じく、】人語も操れれば、複雑な思考にも堪え得るし、経書の章句を誦んずることも出来る。
+p229-ni	s68	ni	複雑な		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	そういう時には、曾ての日と同じく、人語も操れれば、【複雑な】思考にも堪え得るし、経書の章句を誦んずることも出来る。
+p230-ni	s68	ni	堪え得るし		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	richo	none	none	sonnet_a3_full	そういう時には、曾ての日と同じく、人語も操れれば、複雑な思考にも【堪え得るし、】経書の章句を誦んずることも出来る。
+p232-ni	s69	ni	しての		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	その人間の心で、虎と【しての】己の残虐な行のあとを見、己の運命をふりかえる時が、最も情なく、恐しく、憤ろしい。
+p233-ni	s69	ni	残虐な		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	その人間の心で、虎としての己の【残虐な】行のあとを見、己の運命をふりかえる時が、最も情なく、恐しく、憤ろしい。
+p234-ni	s69	ni	見		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	その人間の心で、虎としての己の残虐な行のあとを【見、】己の運命をふりかえる時が、最も情なく、恐しく、憤ろしい。
+p236-ga	s69	ga	なく		1	richo×1	empty_in_gold		会話文	other	none	none	none	richo	none	none	none	none	none	qwen_a3_full	その人間の心で、虎としての己の残虐な行のあとを見、己の運命をふりかえる時が、最も情【なく、】恐しく、憤ろしい。
+p238-wo	s69	wo	憤ろしい		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	その人間の心で、虎としての己の残虐な行のあとを見、己の運命をふりかえる時が、最も情なく、恐しく、【憤ろしい。】
+p240-ni	s70	ni	経るに従って		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	しかし、その、人間にかえる数時間も、日を【経るに従って】次第に短くなって行く。
+p242-ni	s71	ni	なったかと		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	今までは、どうして虎などに【なったかと】怪しんでいたのに、この間ひょいと気が付いて見たら、己はどうして以前、人間だったのかと考えていた。
+p243-ga	s71	ga	怪しんでいたのに	richo	1	none×1	intra	2	会話文	richo	richo	richo	richo	richo	none	richo	richo	richo	richo	qwen_a3_window	今までは、どうして虎などになったかと【怪しんでいたのに、】この間ひょいと気が付いて見たら、己はどうして以前、人間だったのかと考えていた。
+p243-ni	s71	ni	怪しんでいたのに		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	今までは、どうして虎などになったかと【怪しんでいたのに、】この間ひょいと気が付いて見たら、己はどうして以前、人間だったのかと考えていた。
+p245-ga	s71	ga	見たら	richo	1	none×1	intra	2	会話文	richo	none	richo	richo	richo	richo	richo	richo	richo	richo	gpt_a3_full	今までは、どうして虎などになったかと怪しんでいたのに、この間ひょいと気が付いて【見たら、】己はどうして以前、人間だったのかと考えていた。
+p248-ga	s72	ga	恐しい		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	これは【恐しい】ことだ。
+p250-ni	s73	ni	経てば		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	今少し【経てば、】己の中の人間の心は、獣としての習慣の中にすっかり埋れて消えて了うだろう。
+p251-ga	s73	ga	しての		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	今少し経てば、己の中の人間の心は、獣と【しての】習慣の中にすっかり埋れて消えて了うだろう。
+p252-ga	s73	ga	埋れて		1	richo×1	empty_in_gold		会話文	other	none	none	richo	none	none	none	none	none	none	gpt_b3_full	今少し経てば、己の中の人間の心は、獣としての習慣の中にすっかり【埋れて】消えて了うだろう。
+p252-ni	s73	ni	埋れて		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	今少し経てば、己の中の人間の心は、獣としての習慣の中にすっかり【埋れて】消えて了うだろう。
+p253-ni	s73	ni	消えて了うだろう		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	今少し経てば、己の中の人間の心は、獣としての習慣の中にすっかり埋れて【消えて了うだろう。】
+p256-ni	s75	ni	すれば		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	そう【すれば、】しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p257-ni	s75	ni	忘れ果て		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	そうすれば、しまいに己は自分の過去を【忘れ果て、】一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p258-ni	s75	ni	して		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎と【して】狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p259-ni	s75	ni	狂い廻り		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として【狂い廻り、】今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p263-ni	s75	ni	裂き喰うて		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を【裂き喰うて】何の悔も感じないだろう。
+p264-ni	s75	ni	感じないだろう		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も【感じないだろう。】
+p265-ni	s76	ni	ものだったんだろう		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	一体、獣でも人間でも、もとは何か他の【ものだったんだろう。】
+p270-ni	s78	ni	いい		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	none	none	none	richo	sonnet_b3_full	いや、そんな事はどうでも【いい。】
+p271-ga	s79	ga	消えて了えば		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	己の中の人間の心がすっかり【消えて了えば、】恐らく、その方が、己はしあわせになれるだろう。
+p271-ni	s79	ni	消えて了えば		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	己の中の人間の心がすっかり【消えて了えば、】恐らく、その方が、己はしあわせになれるだろう。
+p272-ni	s79	ni	しあわせに		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	己の中の人間の心がすっかり消えて了えば、恐らく、その方が、己は【しあわせに】なれるだろう。
+p274-ga	s80	ga	なく		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	だのに、己の中の人間は、その事を、この上【なく】恐しく感じているのだ。
+p274-ni	s80	ni	なく		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	だのに、己の中の人間は、その事を、この上【なく】恐しく感じているのだ。
+p276-ga	s80	ga	感じているのだ	richo	1	none×1	dep	0	会話文	richo	richo	richo	richo	none	richo	richo	richo	richo	richo	qwen_a3_full	だのに、己の中の人間は、その事を、この上なく恐しく【感じているのだ。】
+p281-ga	s82	ga	人間だった	richo	1	none×1	dep	0	会話文	richo	richo	richo	richo	none	richo	richo	richo	richo	richo	qwen_a3_full	己が【人間だった】記憶のなくなることを。
+p283-ni	s82	ni	ことを		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	己が人間だった記憶のなくなる【ことを。】
+p285-ga	s84	ga	分らない		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	誰にも【分らない。】
+p290-ni	s87	ni	人間でなくなって		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	己がすっかり【人間でなくなって】了う前に、一つ頼んで置きたいことがある。
+p291-ni	s87	ni	了う		1	ensan×1	empty_in_gold		会話文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	己がすっかり人間でなくなって【了う】前に、一つ頼んで置きたいことがある。
+p296-ni	s88	ni	不思議に		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	袁傪はじめ一行は、息をのんで、叢中の声の語る【不思議に】聞入っていた。
+p300-ga	s90	ga	他でもない		1	richo×1	empty_in_gold		会話文	richo	none	none	none	none	none	none	none	none	none	kwja	【他でもない。】
+p307-ga	s93	ga	行われておらぬ		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	曾て作るところの詩数百篇、固より、まだ世に【行われておらぬ。】
+p307-ni	s93	ni	行われておらぬ		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	曾て作るところの詩数百篇、固より、まだ世に【行われておらぬ。】
+p308-ga	s94	ga	判らなくなっていよう		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	遺稿の所在も最早【判らなくなっていよう。】
+p309-ni	s95	ni	記誦せる		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	ところで、その中、今も尚【記誦せる】ものが数十ある。
+p322-wo	s99	wo	命じ		1	tomomawari×1	empty_in_gold		地の文	none	none	none	none	none	none	tomomawari	none	none	none	qwen_b3_full	袁傪は部下に【命じ、】筆を執って叢中の声に随って書きとらせた。
+p322-ni	s99	ni	命じ	tomomawari	1	none×1	dep	0	地の文	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	none	tomomawari	tomomawari	tomomawari	qwen_b3_full	袁傪は部下に【命じ、】筆を執って叢中の声に随って書きとらせた。
+p329-wo	s101	wo	思わせる		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	長短凡そ三十篇、格調高雅、意趣卓逸、一読して作者の才の非凡を【思わせる】ものばかりである。
+p330-ni	s101	ni	ものばかりである		1	richo×1	empty_in_gold		地の文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	長短凡そ三十篇、格調高雅、意趣卓逸、一読して作者の才の非凡を思わせる【ものばかりである。】
+p331-ga	s102	ga	感嘆しながらも	ensan	1	none×1	intra	0	地の文	ensan	ensan	ensan	none	ensan	ensan	ensan	ensan	ensan	ensan	gpt_b3_full	しかし、袁傪は【感嘆しながらも】漠然と次のように感じていた。
+p331-ni	s102	ni	感嘆しながらも		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	しかし、袁傪は【感嘆しながらも】漠然と次のように感じていた。
+p334-ga	s102	ga	感じていた	ensan	1	none×1	dep	0	地の文	ensan	ensan	ensan	none	ensan	ensan	ensan	ensan	ensan	ensan	gpt_b3_full	しかし、袁傪は感嘆しながらも漠然と次のように【感じていた。】
+p334-ni	s102	ni	感じていた		1	ensan×1	empty_in_gold		地の文	none	none	none	ensan	none	none	none	none	none	none	gpt_b3_full	しかし、袁傪は感嘆しながらも漠然と次のように【感じていた。】
+p335-ni	s103	ni	属する		1	ensan×1	empty_in_gold		地の文	other	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	成程、作者の素質が第一流に【属する】ものであることは疑いない。
+p336-ni	s103	ni	ものである		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	none	ensan	none	none	none	qwen_b3_full	成程、作者の素質が第一流に属する【ものである】ことは疑いない。
+p338-ga	s104	ga	なる		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	しかし、このままでは、第一流の作品と【なる】のには、何処か（非常に微妙な点に於て）欠けるところがあるのではないか、と。
+p339-ga	s104	ga	非常に		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	しかし、このままでは、第一流の作品となるのには、何処か【（非常に】微妙な点に於て）欠けるところがあるのではないか、と。
+p340-ga	s104	ga	微妙な		1	ensan×1	empty_in_gold		地の文	other	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	しかし、このままでは、第一流の作品となるのには、何処か（非常に【微妙な】点に於て）欠けるところがあるのではないか、と。
+p340-ni	s104	ni	微妙な		1	ensan×1	empty_in_gold		地の文	none	none	none	none	ensan	none	none	none	none	none	qwen_a3_full	しかし、このままでは、第一流の作品となるのには、何処か（非常に【微妙な】点に於て）欠けるところがあるのではないか、と。
+p342-ga	s104	ga	欠ける		1	ensan×1	empty_in_gold		地の文	other	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	しかし、このままでは、第一流の作品となるのには、何処か（非常に微妙な点に於て）【欠ける】ところがあるのではないか、と。
+p343-ni	s104	ni	あるのではないかと		1	ensan×1	empty_in_gold		地の文	other	none	none	none	none	none	ensan	none	none	none	qwen_b3_full	しかし、このままでは、第一流の作品となるのには、何処か（非常に微妙な点に於て）欠けるところが【あるのではないか、と。】
+p345-ga	s105	ga	変え	richo	1	other×1	intra	0	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	旧詩を吐き終った李徴の声は、突然調子を【変え、】自らを嘲るか如くに言った。
+p347-ga	s105	ga	言った	richo	1	other×1	intra	0	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	旧詩を吐き終った李徴の声は、突然調子を変え、自らを嘲るか如くに【言った。】
+p353-ni	s106	ni	見ることがあるのだ		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	羞しいことだが、今でも、こんなあさましい身と成り果てた今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に【見ることがあるのだ。】
+p354-ga	s107	ga	横たわって	richo	1	none×1	inter	1	会話文	richo	richo	richo	richo	richo	richo	none	richo	richo	richo	qwen_b3_full	岩窟の中に【横たわって】見る夢にだよ。
+p354-ni	s107	ni	横たわって		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	岩窟の中に【横たわって】見る夢にだよ。
+p355-ga	s107	ga	見る	richo	1	none×1	inter	1	会話文	richo	richo	richo	richo	none	richo	richo	richo	richo	richo	qwen_a3_full	岩窟の中に横たわって【見る】夢にだよ。
+p355-ni	s107	ni	見る		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	岩窟の中に横たわって【見る】夢にだよ。
+p358-ga	s109	ga	成りそこなって	richo	1	none×1	intra	3	会話文	richo	richo	richo	richo	richo	none	richo	richo	richo	richo	qwen_a3_window	詩人に【成りそこなって】虎になった哀れな男を。
+p358-wo	s109	wo	成りそこなって		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	詩人に【成りそこなって】虎になった哀れな男を。
+p360-wo	s109	wo	哀れな		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	詩人に成りそこなって虎になった【哀れな】男を。
+p360-ni	s109	ni	哀れな		1	ensan×1	empty_in_gold		会話文	none	none	none	none	ensan	none	none	none	none	none	qwen_a3_full	詩人に成りそこなって虎になった【哀れな】男を。
+p361-ni	s109	ni	男を		1	ensan×1	empty_in_gold		会話文	none	none	none	none	ensan	none	none	none	none	none	qwen_a3_full	詩人に成りそこなって虎になった哀れな【男を。】
+p362-wo	s110	wo	思出しながら		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	（袁傪は昔の青年李徴の自嘲癖を【思出しながら、】哀しく聞いていた。
+p363-ni	s110	ni	哀しく		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	（袁傪は昔の青年李徴の自嘲癖を思出しながら、【哀しく】聞いていた。
+p366-ni	s113	ni	述べて見ようか		1	ensan×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	ensan	none	sonnet_a3_window	お笑い草ついでに、今の懐を即席の詩に【述べて見ようか。】
+p368-ga	s114	ga	しるしに		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	この虎の中に、まだ、曾ての李徴が生きている【しるしに。】
+p370-ga	s115	ga	書きとらせた	ensan	1	tomomawari×1	dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	tomomawari	sonnet_b3_full	袁傪は又下吏に命じてこれを【書きとらせた。】
+p372-ga	s117	ga	不可逃		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	none	none	richo	none	none	sonnet_a3_full	偶因狂疾成殊類　災患相仍【不可逃】今日爪牙誰敢敵　当時声跡共相高我為異物蓬茅下　君已乗軺気勢豪此夕渓山対明月　不成長嘯但成臯時に、残月、光冷やかに、白露は地に滋く、樹間を渡る冷風は既に暁の近きを告げていた。
+p376-ga	s117	ga	渡る		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	偶因狂疾成殊類　災患相仍不可逃今日爪牙誰敢敵　当時声跡共相高我為異物蓬茅下　君已乗軺気勢豪此夕渓山対明月　不成長嘯但成臯時に、残月、光冷やかに、白露は地に滋く、樹間を【渡る】冷風は既に暁の近きを告げていた。
+p377-ga	s117	ga	告げていた		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	偶因狂疾成殊類　災患相仍不可逃今日爪牙誰敢敵　当時声跡共相高我為異物蓬茅下　君已乗軺気勢豪此夕渓山対明月　不成長嘯但成臯時に、残月、光冷やかに、白露は地に滋く、樹間を渡る冷風は既に暁の近きを【告げていた。】
+p380-wo	s118	wo	嘆じた		1	richo×1	empty_in_gold		地の文	other	none	none	richo	none	none	none	none	none	none	gpt_b3_full	人々は最早、事の奇異を忘れ、粛然として、この詩人の薄倖を【嘆じた。】
+p382-ni	s120	ni	なったか		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	none	richo	sonnet_b3_full	何故こんな運命に【なったか】判らぬと、先刻は言ったが、しかし、考えように依れば、思い当ることが全然ないでもない。
+p386-ni	s120	ni	思い当る		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	none	none	none	richo	sonnet_b3_full	何故こんな運命になったか判らぬと、先刻は言ったが、しかし、考えように依れば、【思い当る】ことが全然ないでもない。
+p389-wo	s121	wo	避けた		1	unspec_person×1	empty_in_gold		会話文	other	none	none	none	none	none	none	unspec_person	none	none	sonnet_a3_full	人間であった時、己は努めて人との交を【避けた。】
+p389-ni	s121	ni	避けた		1	unspec_person×1	empty_in_gold		会話文	none	none	none	none	none	none	unspec_person	none	none	none	qwen_b3_full	人間であった時、己は努めて人との交を【避けた。】
+p391-ni	s122	ni	尊大だと		1	unspec_person×1	empty_in_gold		会話文	none	none	none	none	unspec_person	none	none	none	none	none	qwen_a3_full	人々は己を倨傲だ、【尊大だと】いった。
+p394-ga	s123	ga	ものである		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	実は、それが殆ど羞恥心に近い【ものである】ことを、人々は知らなかった。
+p398-ga	s124	ga	云わない	richo	1	other×1	intra	0	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	勿論、曾ての郷党の鬼才といわれた自分に、自尊心が無かったとは【云わない。】
+p408-ni	s126	ni	交って		1	unspec_person×1	empty_in_gold		会話文	none	unspec_person	none	none	none	none	none	none	none	none	gpt_a3_full	己は詩によって名を成そうと思いながら、進んで師に就いたり、求めて詩友と【交って】切磋琢磨に努めたりすることをしなかった。
+p411-ni	s127	ni	伍する		1	unspec_person×1	empty_in_gold		会話文	other	none	none	none	unspec_person	none	none	none	none	none	qwen_a3_full	かといって、又、己は俗物の間に【伍する】ことも潔しとしなかった。
+p413-ni	s127	ni	しなかった		1	unspec_person×1	empty_in_gold		会話文	none	none	none	unspec_person	none	none	none	none	none	none	gpt_b3_full	かといって、又、己は俗物の間に伍することも潔しと【しなかった。】
+p414-ga	s128	ga	臆病な		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	共に、我が【臆病な】自尊心と、尊大な羞恥心との所為である。
+p415-ga	s128	ga	尊大な		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	共に、我が臆病な自尊心と、【尊大な】羞恥心との所為である。
+p416-ga	s128	ga	所為である		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	共に、我が臆病な自尊心と、尊大な羞恥心との【所為である。】
+p424-ga	s129	ga	信ずるが	richo	1	none×1	intra	0	会話文	richo	richo	richo	richo	richo	none	richo	richo	richo	richo	qwen_a3_window	己の珠に非ざることを惧れるが故に、敢て刻苦して磨こうともせず、又、己の珠なるべきを半ば【信ずるが】故に、碌々として瓦に伍することも出来なかった。
+p431-ni	s130	ni	なる		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	none	none	sonnet_a3_full	己は次第に世と離れ、人と遠ざかり、憤悶と慙恚とによって益々己の内【なる】臆病な自尊心を飼いふとらせる結果になった。
+p436-ni	s131	ni	当る		1	richo×1	empty_in_gold		会話文	other	none	none	none	richo	none	none	none	none	none	qwen_a3_full	人間は誰でも猛獣使であり、その猛獣に【当る】のが、各人の性情だという。
+p448-ga	s135	ga	思えば	richo	1	none×1	intra	1	会話文	richo	richo	richo	richo	richo	none	richo	richo	richo	richo	qwen_a3_window	今【思えば、】全く、己は、己の有っていた僅かばかりの才能を空費して了った訳だ。
+p449-ga	s135	ga	有っていた	richo	1	other×1	dep	0	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	今思えば、全く、己は、己の【有っていた】僅かばかりの才能を空費して了った訳だ。
+p454-ni	s136	ni	余りに		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	人生は何事をも為さぬには【余りに】長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p457-ga	s136	ga	余りに		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	人生は何事をも為さぬには余りに長いが、何事かを為すには【余りに】短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p458-ga	s136	ga	短いなどと		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	人生は何事をも為さぬには余りに長いが、何事かを為すには余りに【短いなどと】口先ばかりの警句を弄しながら、事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p460-wo	s136	wo	暴露するかも知れないとの		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	人生は何事をも為さぬには余りに長いが、何事かを為すには余りに短いなどと口先ばかりの警句を弄しながら、事実は、才能の不足を【暴露するかも知れないとの】卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p465-ga	s137	ga	乏しい		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	己よりも遥かに【乏しい】才能でありながら、それを専一に磨いたがために、堂々たる詩家となった者が幾らでもいるのだ。
+p468-ni	s137	ni	堂々たる		1	unspec_person×1	empty_in_gold		会話文	none	none	none	none	none	none	unspec_person	none	none	none	qwen_b3_full	己よりも遥かに乏しい才能でありながら、それを専一に磨いたがために、【堂々たる】詩家となった者が幾らでもいるのだ。
+p476-ni	s140	ni	しての		1	richo×1	empty_in_gold		会話文	none	none	richo	none	none	none	none	none	none	none	gpt_a3_window	己には最早人間と【しての】生活は出来ない。
+p479-ga	s141	ga	優れた		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	たとえ、今、己が頭の中で、どんな【優れた】詩を作ったにしたところで、どういう手段で発表できよう。
+p479-ni	s141	ni	優れた		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	たとえ、今、己が頭の中で、どんな【優れた】詩を作ったにしたところで、どういう手段で発表できよう。
+p482-ni	s142	ni	近づいて行く		1	richo×1	empty_in_gold		会話文	other	none	none	none	richo	none	none	none	none	none	qwen_a3_full	まして、己の頭は日毎に虎に【近づいて行く。】
+p485-wo	s144	wo	過去は		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	己の空費された【過去は？】
+p488-ga	s146	ga	向って	richo	1	none×1	intra	0	会話文	richo	richo	richo	none	richo	richo	richo	richo	richo	richo	gpt_b3_full	そういう時、己は、向うの山の頂の巖に上り、空谷に【向って】吼える。
+p490-ni	s147	ni	灼く		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	この胸を【灼く】悲しみを誰かに訴えたいのだ。
+p492-ga	s148	ga	向って	richo	1	none×1	intra	0	会話文	richo	richo	richo	none	richo	richo	richo	richo	richo	richo	gpt_b3_full	己は昨夕も、彼処で月に【向って】咆えた。
+p496-wo	s150	wo	懼れ		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	しかし、獣どもは己の声を聞いて、唯、【懼れ、】ひれ伏すばかり。
+p496-ni	s150	ni	懼れ		1	unspec_person×1	empty_in_gold		会話文	none	none	none	none	unspec_person	none	none	none	none	none	qwen_a3_full	しかし、獣どもは己の声を聞いて、唯、【懼れ、】ひれ伏すばかり。
+p499-ni	s151	ni	哮っているとしか		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	山も樹も月も露も、一匹の虎が怒り狂って、【哮っているとしか】考えない。
+p501-ga	s152	ga	躍り	richo	1	none×1	intra	1	会話文	none	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	天に【躍り】地に伏して嘆いても、誰一人己の気持を分ってくれる者はない。
+p502-ga	s152	ga	伏して	richo	1	other×1	intra	1	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	天に躍り地に【伏して】嘆いても、誰一人己の気持を分ってくれる者はない。
+p503-ga	s152	ga	嘆いても	richo	1	other×1	intra	1	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	天に躍り地に伏して【嘆いても、】誰一人己の気持を分ってくれる者はない。
+p506-ga	s153	ga	人間だった	richo	1	none×1	intra	1	会話文	richo	richo	richo	richo	none	richo	richo	richo	richo	richo	qwen_a3_full	ちょうど、【人間だった】頃、己の傷つき易い内心を誰も理解してくれなかったように。
+p506-ni	s153	ni	人間だった		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	ちょうど、【人間だった】頃、己の傷つき易い内心を誰も理解してくれなかったように。
+p507-wo	s153	wo	傷つき易い		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	ちょうど、人間だった頃、己の【傷つき易い】内心を誰も理解してくれなかったように。
+p507-ni	s153	ni	傷つき易い		1	richo×1	empty_in_gold		会話文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	ちょうど、人間だった頃、己の【傷つき易い】内心を誰も理解してくれなかったように。
+p508-wo	s153	wo	理解してくれなかったように		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	ちょうど、人間だった頃、己の傷つき易い内心を誰も【理解してくれなかったように。】
+p510-ga	s154	ga	ためばかりではない		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	己の毛皮の濡れたのは、夜露の【ためばかりではない。】
+p519-ga	s158	ga	言った	richo	1	other×1	intra	0	地の文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	酔わねばならぬ時が、（虎に還らねばならぬ時が）近づいたから、と、李徴の声が【言った。】
+p520-ga	s159	ga	お別れする	richo	1	none×1	inter	1	会話文	none	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	だが、【お別れする】前にもう一つ頼みがある。
+p523-ga	s161	ga	いる	saishi	1	richo_ensan×1	dep	0	会話文	saishi	saishi	saishi	saishi	saishi	richo_ensan	saishi	saishi	saishi	saishi	qwen_a3_window	彼等は未だ虢略に【いる。】
+p524-ni	s162	ni	就いては		1	saishi×1	empty_in_gold		会話文	other	none	none	none	saishi	none	none	none	none	none	qwen_a3_full	固より、己の運命に【就いては】知る筈がない。
+p527-ga	s163	ga	帰ったら	ensan	1	richo×1	dep	0	会話文	ensan	ensan	ensan	ensan	ensan	richo	ensan	ensan	ensan	ensan	qwen_a3_window	君が南から【帰ったら、】己は既に死んだと彼等に告げて貰えないだろうか。
+p529-wo	s163	wo	告げて貰えないだろうか		1	saishi×1	empty_in_gold		会話文	none	none	none	none	none	none	saishi	none	none	none	qwen_b3_full	君が南から帰ったら、己は既に死んだと彼等に【告げて貰えないだろうか。】
+p529-ni	s163	ni	告げて貰えないだろうか	saishi	1	ensan×1	dep	0	会話文	saishi	saishi	saishi	saishi	saishi	saishi	ensan	saishi	saishi	saishi	qwen_b3_full	君が南から帰ったら、己は既に死んだと彼等に【告げて貰えないだろうか。】
+p537-wo	s165	wo	計らって		1	saishi×1	empty_in_gold		会話文	other	saishi	none	none	none	none	none	none	none	none	gpt_a3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように【計らって】戴けるならば、自分にとって、恩倖、これに過ぎたるは莫い。
+p538-wo	s165	wo	戴けるならば		1	saishi×1	empty_in_gold		会話文	none	none	none	saishi	none	none	none	none	none	none	gpt_b3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって【戴けるならば、】自分にとって、恩倖、これに過ぎたるは莫い。
+p539-wo	s165	wo	とって		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	none	richo	none	none	sonnet_a3_full	厚かましいお願だが、彼等の孤弱を憐れんで、今後とも道塗に飢凍することのないように計らって戴けるならば、自分に【とって、】恩倖、これに過ぎたるは莫い。
+p542-ga	s166	ga	聞えた		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	言終って、叢中から慟哭の声が【聞えた。】
+p550-ga	s169	ga	人間だったなら	richo	1	none×1	dep	0	会話文	richo	richo	richo	richo	richo	none	richo	richo	richo	richo	qwen_a3_window	本当は、先ず、この事の方を先にお願いすべきだったのだ、己が【人間だったなら。】
+p552-ni	s170	ni	凍えようとする		1	saishi×1	empty_in_gold		会話文	none	none	none	none	none	none	saishi	none	none	none	qwen_b3_full	飢え【凍えようとする】妻子のことよりも、己の乏しい詩業の方を気にかけているような男だから、こんな獣に身を堕すのだ。
+p553-ni	s170	ni	乏しい		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	飢え凍えようとする妻子のことよりも、己の【乏しい】詩業の方を気にかけているような男だから、こんな獣に身を堕すのだ。
+p554-ga	s170	ga	かけているような	richo	1	other×1	intra	0	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	飢え凍えようとする妻子のことよりも、己の乏しい詩業の方を気に【かけているような】男だから、こんな獣に身を堕すのだ。
+p554-ni	s170	ni	かけているような		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	飢え凍えようとする妻子のことよりも、己の乏しい詩業の方を気に【かけているような】男だから、こんな獣に身を堕すのだ。
+p555-ga	s170	ga	男だから	richo	1	none×1	intra	0	会話文	richo	richo	richo	none	richo	richo	richo	richo	richo	richo	gpt_b3_full	飢え凍えようとする妻子のことよりも、己の乏しい詩業の方を気にかけているような【男だから、】こんな獣に身を堕すのだ。
+p555-ni	s170	ni	男だから		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	richo	none	none	none	qwen_b3_full	飢え凍えようとする妻子のことよりも、己の乏しい詩業の方を気にかけているような【男だから、】こんな獣に身を堕すのだ。
+p556-ga	s170	ga	堕すのだ	richo	1	other×1	intra	0	会話文	other	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	飢え凍えようとする妻子のことよりも、己の乏しい詩業の方を気にかけているような男だから、こんな獣に身を【堕すのだ。】
+p556-wo	s170	wo	堕すのだ		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	飢え凍えようとする妻子のことよりも、己の乏しい詩業の方を気にかけているような男だから、こんな獣に身を【堕すのだ。】
+p556-ni	s170	ni	堕すのだ		1	richo×1	empty_in_gold		会話文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	飢え凍えようとする妻子のことよりも、己の乏しい詩業の方を気にかけているような男だから、こんな獣に身を【堕すのだ。】
+p557-ga	s171	ga	附加えて	richo	1	ensan×1	intra	1	会話文	ensan	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	そうして、【附加えて】言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を認めずに襲いかかるかも知れないから。
+p558-ga	s171	ga	言う	richo	1	ensan×1	intra	1	会話文	ensan	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	そうして、附加えて【言う】ことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を認めずに襲いかかるかも知れないから。
+p561-ga	s171	ga	認めずに	richo	1	ensan×1	intra	0	会話文	ensan	richo	richo	richo	richo	richo	richo	richo	richo	richo	kwja	そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を【認めずに】襲いかかるかも知れないから。
+p565-ga	s172	ga	上ったら	ensan	1	richo×1	inter	1	会話文	ensan	ensan	ensan	ensan	ensan	richo	ensan	ensan	ensan	ensan	qwen_a3_window	又、今別れてから、前方百歩の所にある、あの丘に【上ったら、】此方を振りかえって見て貰いたい。
+p566-ga	s172	ga	振りかえって	ensan	1	richo×1	inter	1	会話文	ensan	ensan	ensan	ensan	ensan	richo	ensan	ensan	ensan	ensan	qwen_a3_window	又、今別れてから、前方百歩の所にある、あの丘に上ったら、此方を【振りかえって】見て貰いたい。
+p568-ni	s173	ni	掛けよう	ensan	1	other×1	inter	2	会話文	other	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	kwja	自分は今の姿をもう一度お目に【掛けよう。】
+p570-wo	s175	wo	醜悪な		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	我が【醜悪な】姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に起させない為であると。
+p571-ni	s175	ni	示して	ensan	1	none×1	intra	4	会話文	none	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	kwja	我が醜悪な姿を【示して、】以て、再び此処を過ぎて自分に会おうとの気持を君に起させない為であると。
+p573-wo	s175	wo	会おうとの		1	richo×1	empty_in_gold		会話文	none	none	none	none	none	none	none	none	richo	none	sonnet_a3_window	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に【会おうとの】気持を君に起させない為であると。
+p574-ni	s175	ni	起させない	ensan	1	none×1	dep	0	会話文	ensan	ensan	ensan	ensan	ensan	ensan	none	ensan	ensan	ensan	qwen_b3_full	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に【起させない】為であると。
+p575-wo	s175	wo	為であると		1	ensan×1	empty_in_gold		会話文	none	ensan	none	none	none	none	none	none	none	none	gpt_a3_full	我が醜悪な姿を示して、以て、再び此処を過ぎて自分に会おうとの気持を君に起させない【為であると。】
+p581-ni	s177	ni	洩れた		1	ensan×1	empty_in_gold		地の文	none	none	none	none	none	ensan	none	none	none	none	qwen_a3_window	叢の中からは、又、堪え得ざるが如き悲泣の声が【洩れた。】
+p586-ga	s179	ga	ついた	tomomawari	1	none×1	dep	0	地の文	tomomawari	tomomawari	tomomawari	tomomawari	none	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	qwen_a3_full	一行が丘の上に【ついた】時、彼等は、言われた通りに振返って、先程の林間の草地を眺めた。
+p588-ga	s179	ga	振返って	tomomawari	1	unspec_person×1	intra	0	地の文	tomomawari	tomomawari	tomomawari	tomomawari	unspec_person	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	qwen_a3_full	一行が丘の上についた時、彼等は、言われた通りに【振返って、】先程の林間の草地を眺めた。
+p589-ga	s179	ga	眺めた	tomomawari	1	unspec_person×1	dep	0	地の文	tomomawari	tomomawari	tomomawari	tomomawari	unspec_person	tomomawari	tomomawari	tomomawari	tomomawari	tomomawari	qwen_a3_full	一行が丘の上についた時、彼等は、言われた通りに振返って、先程の林間の草地を【眺めた。】
+p591-ni	s180	ni	見た		1	tomomawari×1	empty_in_gold		地の文	none	none	none	none	none	tomomawari	none	none	none	none	qwen_a3_window	忽ち、一匹の虎が草の茂みから道の上に躍り出たのを彼等は【見た。】
+p592-ga	s181	ga	白く		1	richo×1	empty_in_gold		地の文	none	none	none	none	none	richo	none	none	none	none	qwen_a3_window	虎は、既に【白く】光を失った月を仰いで、二声三声咆哮したかと思うと、又、元の叢に躍り入って、再びその姿を見なかった。
+p593-ga	s181	ga	失った		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	richo	none	none	none	none	qwen_a3_window	虎は、既に白く光を【失った】月を仰いで、二声三声咆哮したかと思うと、又、元の叢に躍り入って、再びその姿を見なかった。
+p593-wo	s181	wo	失った		1	richo×1	empty_in_gold		地の文	other	none	none	none	none	none	richo	none	none	none	qwen_b3_full	虎は、既に白く光を【失った】月を仰いで、二声三声咆哮したかと思うと、又、元の叢に躍り入って、再びその姿を見なかった。
+p598-ni	s181	ni	見なかった		1	richo×1	empty_in_gold		地の文	none	none	none	none	richo	none	none	none	none	none	qwen_a3_full	虎は、既に白く光を失った月を仰いで、二声三声咆哮したかと思うと、又、元の叢に躍り入って、再びその姿を【見なかった。】
+p2-ga	s1	ga	連ね	richo	0		intra	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に【連ね、】ついで江南尉に補せられたが、性、狷介、自ら恃むところ頗る厚く、賤吏に甘んずるを潔しとしなかった。
+p4-ga	s1	ga	恃む	richo	0		dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に補せられたが、性、狷介、自ら【恃む】ところ頗る厚く、賤吏に甘んずるを潔しとしなかった。
+p7-ga	s1	ga	甘んずる	richo	0		intra	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に補せられたが、性、狷介、自ら恃むところ頗る厚く、賤吏に【甘んずる】を潔しとしなかった。
+p9-ga	s1	ga	しなかった	richo	0		intra	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		隴西の李徴は博学才穎、天宝の末年、若くして名を虎榜に連ね、ついで江南尉に補せられたが、性、狷介、自ら恃むところ頗る厚く、賤吏に甘んずるを潔しと【しなかった。】
+p10-ga	s2	ga	退いた	richo	0		inter	1	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		いくばくもなく官を【退いた】後は、故山、虢略に帰臥し、人と交を絶って、ひたすら詩作に耽った。
+p11-ga	s2	ga	帰臥し	richo	0		inter	1	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		いくばくもなく官を退いた後は、故山、虢略に【帰臥し、】人と交を絶って、ひたすら詩作に耽った。
+p12-ga	s2	ga	絶って	richo	0		inter	1	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		いくばくもなく官を退いた後は、故山、虢略に帰臥し、人と交を【絶って、】ひたすら詩作に耽った。
+p13-ga	s2	ga	耽った	richo	0		inter	1	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		いくばくもなく官を退いた後は、故山、虢略に帰臥し、人と交を絶って、ひたすら詩作に【耽った。】
+p14-ga	s3	ga	なって	richo	0		inter	2	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		下吏と【なって】長く膝を俗悪な大官の前に屈するよりは、詩家としての名を死後百年に遺そうとしたのである。
+p19-ga	s3	ga	遺そうとしたのである	richo	0		inter	2	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		下吏となって長く膝を俗悪な大官の前に屈するよりは、詩家としての名を死後百年に【遺そうとしたのである。】
+p39-ga	s9	ga	拝さねばならぬ	richo	0		intra	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		曾ての同輩は既に遥か高位に進み、彼が昔、鈍物として歯牙にもかけなかったその連中の下命を【拝さねばならぬ】ことが、往年の儁才李徴の自尊心を如何に傷けたかは、想像に難くない。
+p43-ga	s10	ga	楽しまず	richo	0		dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		彼は怏々として【楽しまず、】狂悖の性は愈々抑え難くなった。
+p46-ga	s11	ga	出	richo	0		inter	1	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		一年の後、公用で旅に【出、】汝水のほとりに宿った時、遂に発狂した。
+p47-ga	s11	ga	宿った	richo	0		inter	1	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		一年の後、公用で旅に出、汝水のほとりに【宿った】時、遂に発狂した。
+p48-ga	s11	ga	発狂した	richo	0		inter	1	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		一年の後、公用で旅に出、汝水のほとりに宿った時、遂に【発狂した。】
+p50-ga	s12	ga	変えて	richo	0		inter	2	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		或夜半、急に顔色を【変えて】寝床から起上ると、何か訳の分らぬことを叫びつつそのまま下にとび下りて、闇の中へ駈出した。
+p51-ga	s12	ga	起上ると	richo	0		inter	2	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		或夜半、急に顔色を変えて寝床から【起上ると、】何か訳の分らぬことを叫びつつそのまま下にとび下りて、闇の中へ駈出した。
+p53-ga	s12	ga	叫びつつ	richo	0		inter	2	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		或夜半、急に顔色を変えて寝床から起上ると、何か訳の分らぬことを【叫びつつ】そのまま下にとび下りて、闇の中へ駈出した。
+p54-ga	s12	ga	とび下りて	richo	0		inter	2	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		或夜半、急に顔色を変えて寝床から起上ると、何か訳の分らぬことを叫びつつそのまま下に【とび下りて、】闇の中へ駈出した。
+p55-ga	s12	ga	駈出した	richo	0		inter	2	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		或夜半、急に顔色を変えて寝床から起上ると、何か訳の分らぬことを叫びつつそのまま下にとび下りて、闇の中へ【駈出した。】
+p56-ga	s13	ga	戻って来なかった	richo	0		dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		彼は二度と【戻って来なかった。】
+p63-ga	s16	ga	奉じて	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		翌年、監察御史、陳郡の袁傪という者、勅命を【奉じて】嶺南に使し、途に商於の地に宿った。
+p64-ga	s16	ga	使し	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		翌年、監察御史、陳郡の袁傪という者、勅命を奉じて嶺南に【使し、】途に商於の地に宿った。
+p65-ga	s16	ga	宿った	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		翌年、監察御史、陳郡の袁傪という者、勅命を奉じて嶺南に使し、途に商於の地に【宿った。】
+p67-ga	s17	ga	出発しようとした	ensan	0		inter	1	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		次の朝未だ暗い中に【出発しようとした】ところ、駅吏が言うことに、これから先の道に人喰虎が出る故、旅人は白昼でなければ、通れない。
+p68-ga	s17	ga	言う	ekiri	0		dep	0	地の文	ekiri	ekiri	ekiri	ekiri	ekiri	ekiri	ekiri	ekiri	ekiri	ekiri		次の朝未だ暗い中に出発しようとしたところ、駅吏が【言う】ことに、これから先の道に人喰虎が出る故、旅人は白昼でなければ、通れない。
+p76-ga	s19	ga	恃み	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は、しかし、供廻りの多勢なのを【恃み、】駅吏の言葉を斥けて、出発した。
+p77-ga	s19	ga	斥けて	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は、しかし、供廻りの多勢なのを恃み、駅吏の言葉を【斥けて、】出発した。
+p78-ga	s19	ga	出発した	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は、しかし、供廻りの多勢なのを恃み、駅吏の言葉を斥けて、【出発した。】
+p95-ga	s24	ga	叫んだ	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		驚懼の中にも、彼は咄嗟に思いあたって、【叫んだ。】
+p97-ga	s26	ga	登り	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は李徴と同年に進士の第に【登り、】友人の少かった李徴にとっては、最も親しい友であった。
+p101-ga	s26	ga	友であった	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は李徴と同年に進士の第に登り、友人の少かった李徴にとっては、最も親しい【友であった。】
+p112-ga	s30	ga	答えた	richo	0		dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		ややあって、低い声が【答えた。】
+p113-ga	s31	ga	徴であると	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		「如何にも自分は隴西の李【徴である」と。】
+p114-ga	s32	ga	忘れ	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は恐怖を【忘れ、】馬から下りて叢に近づき、懐かしげに久闊を叙した。
+p115-ga	s32	ga	下りて	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は恐怖を忘れ、馬から【下りて】叢に近づき、懐かしげに久闊を叙した。
+p116-ga	s32	ga	近づき	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は恐怖を忘れ、馬から下りて叢に【近づき、】懐かしげに久闊を叙した。
+p118-ga	s32	ga	叙した	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は恐怖を忘れ、馬から下りて叢に近づき、懐かしげに久闊を【叙した。】
+p120-ga	s33	ga	問うた	ensan	0		inter	1	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		そして、何故叢から出て来ないのかと【問うた。】
+p123-ga	s35	ga	なっている	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		自分は今や異類の身と【なっている。】
+p126-ga	s37	ga	現せば	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		かつ又、自分が姿を【現せば、】必ず君に畏怖嫌厭の情を起させるに決っているからだ。
+p129-ga	s38	ga	遇う	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		しかし、今、図らずも故人に【遇う】ことを得て、愧赧の念をも忘れる程に懐かしい。
+p130-ga	s38	ga	得て	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		しかし、今、図らずも故人に遇うことを【得て、】愧赧の念をも忘れる程に懐かしい。
+p136-ga	s39	ga	李徴であった	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		どうか、ほんの暫くでいいから、我が醜悪な今の外形を厭わず、曾て君の友【李徴であった】この自分と話を交してくれないだろうか。
+p142-ga	s40	ga	受容れて	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		後で考えれば不思議だったが、その時、袁傪は、この超自然の怪異を、実に素直に【受容れて、】少しも怪もうとしなかった。
+p143-ga	s40	ga	怪もうとしなかった	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		後で考えれば不思議だったが、その時、袁傪は、この超自然の怪異を、実に素直に受容れて、少しも【怪もうとしなかった。】
+p144-ga	s41	ga	命じて	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		彼は部下に【命じて】行列の進行を停め、自分は叢の傍に立って、見えざる声と対談した。
+p156-ga	s43	ga	訊ねた	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		青年時代に親しかった者同志の、あの隔てのない語調で、それ等が語られた後、袁傪は、李徴がどうして今の身となるに至ったかを【訊ねた。】
+p158-ga	s44	ga	語った	richo	0		dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		草中の声は次のように【語った。】
+p160-ga	s45	ga	出て	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		今から一年程前、自分が旅に【出て】汝水のほとりに泊った夜のこと、一睡してから、ふと眼を覚ますと、戸外で誰かが我が名を呼んでいる。
+p161-ga	s45	ga	泊った	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		今から一年程前、自分が旅に出て汝水のほとりに【泊った】夜のこと、一睡してから、ふと眼を覚ますと、戸外で誰かが我が名を呼んでいる。
+p163-ga	s45	ga	覚ますと	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		今から一年程前、自分が旅に出て汝水のほとりに泊った夜のこと、一睡してから、ふと眼を【覚ますと、】戸外で誰かが我が名を呼んでいる。
+p167-ga	s46	ga	見ると	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		声に応じて外へ出て【見ると、】声は闇の中から頻りに自分を招く。
+p171-ga	s47	ga	追うて	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		覚えず、自分は声を【追うて】走り出した。
+p172-ga	s47	ga	走り出した	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		覚えず、自分は声を追うて【走り出した。】
+p174-ga	s48	ga	駈けて行く	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		無我夢中で【駈けて行く】中に、何時しか途は山林に入り、しかも、知らぬ間に自分は左右の手で地を攫んで走っていた。
+p176-ga	s48	ga	知らぬ	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		無我夢中で駈けて行く中に、何時しか途は山林に入り、しかも、【知らぬ】間に自分は左右の手で地を攫んで走っていた。
+p177-ga	s48	ga	攫んで	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		無我夢中で駈けて行く中に、何時しか途は山林に入り、しかも、知らぬ間に自分は左右の手で地を【攫んで】走っていた。
+p178-ga	s48	ga	走っていた	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		無我夢中で駈けて行く中に、何時しか途は山林に入り、しかも、知らぬ間に自分は左右の手で地を攫んで【走っていた。】
+p180-ga	s49	ga	跳び越えて行った	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		何か身体中に力が充ち満ちたような感じで、軽々と岩石を【跳び越えて行った。】
+p184-ga	s51	ga	臨んで	richo	0		inter	3	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		少し明るくなってから、谷川に【臨んで】姿を映して見ると、既に虎となっていた。
+p185-ga	s51	ga	映して	richo	0		inter	3	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		少し明るくなってから、谷川に臨んで姿を【映して】見ると、既に虎となっていた。
+p188-ga	s52	ga	信じなかった	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		自分は初め眼を【信じなかった。】
+p190-ga	s53	ga	考えた	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		次に、これは夢に違いないと【考えた。】
+p194-ga	s54	ga	見たことがあったから	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		夢の中で、これは夢だぞと知っているような夢を、自分はそれまでに【見たことがあったから。】
+p196-ga	s55	ga	悟らねばならなかった	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		どうしても夢でないと【悟らねばならなかった】時、自分は茫然とした。
+p197-ga	s55	ga	茫然とした	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		どうしても夢でないと悟らねばならなかった時、自分は【茫然とした。】
+p198-ga	s56	ga	懼れた	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうして【懼れた。】
+p200-ga	s57	ga	思うて	richo	0		inter	2	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		全く、どんな事でも起り得るのだと【思うて、】深く懼れた。
+p202-ga	s57	ga	懼れた	richo	0		inter	2	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		全く、どんな事でも起り得るのだと思うて、深く【懼れた。】
+p213-ga	s62	ga	想うた	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		自分は直ぐに死を【想うた。】
+p215-ga	s63	ga	見た	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		しかし、その時、眼の前を一匹の兎が駈け過ぎるのを【見た】途端に、自分の中の人間は忽ち姿を消した。
+p223-ga	s66	ga	し続けて来たか	richo	0		inter	2	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		それ以来今までにどんな所行を【し続けて来たか、】それは到底語るに忍びない。
+p234-ga	s69	ga	見	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		その人間の心で、虎としての己の残虐な行のあとを【見、】己の運命をふりかえる時が、最も情なく、恐しく、憤ろしい。
+p247-ga	s71	ga	考えていた	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		今までは、どうして虎などになったかと怪しんでいたのに、この間ひょいと気が付いて見たら、己はどうして以前、人間だったのかと【考えていた。】
+p257-ga	s75	ga	忘れ果て	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうすれば、しまいに己は自分の過去を【忘れ果て、】一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p259-ga	s75	ga	狂い廻り	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として【狂い廻り、】今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p261-ga	s75	ga	出会っても	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と【出会っても】故人と認めることなく、君を裂き喰うて何の悔も感じないだろう。
+p262-ga	s75	ga	認める	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と【認める】ことなく、君を裂き喰うて何の悔も感じないだろう。
+p263-ga	s75	ga	裂き喰うて	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を【裂き喰うて】何の悔も感じないだろう。
+p264-ga	s75	ga	感じないだろう	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうすれば、しまいに己は自分の過去を忘れ果て、一匹の虎として狂い廻り、今日のように途で君と出会っても故人と認めることなく、君を裂き喰うて何の悔も【感じないだろう。】
+p273-ga	s79	ga	なれるだろう	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己の中の人間の心がすっかり消えて了えば、恐らく、その方が、己はしあわせに【なれるだろう。】
+p290-ga	s87	ga	人間でなくなって	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己がすっかり【人間でなくなって】了う前に、一つ頼んで置きたいことがある。
+p292-ga	s87	ga	頼んで置きたい	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己がすっかり人間でなくなって了う前に、一つ【頼んで置きたい】ことがある。
+p299-ga	s89	ga	言う	richo	0		dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		声は続けて【言う。】
+p302-ga	s91	ga	成す	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		自分は元来詩人として名を【成す】積りでいた。
+p303-ga	s91	ga	いた	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		自分は元来詩人として名を成す積りで【いた。】
+p305-ga	s92	ga	立至った	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		しかも、業未だ成らざるに、この運命に【立至った。】
+p306-ga	s93	ga	作る	richo	0		inter	2	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		曾て【作る】ところの詩数百篇、固より、まだ世に行われておらぬ。
+p314-ga	s97	ga	したいのではない	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		何も、これに仍って一人前の詩人面を【したいのではない。】
+p316-ga	s98	ga	破り	richo	0		intra	2	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		作の巧拙は知らず、とにかく、産を【破り】心を狂わせてまで自分が生涯それに執着したところのものを、一部なりとも後代に伝えないでは、死んでも死に切れないのだ。
+p317-ga	s98	ga	狂わせてまで	richo	0		intra	2	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		作の巧拙は知らず、とにかく、産を破り心を【狂わせてまで】自分が生涯それに執着したところのものを、一部なりとも後代に伝えないでは、死んでも死に切れないのだ。
+p318-ga	s98	ga	執着した	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		作の巧拙は知らず、とにかく、産を破り心を狂わせてまで自分が生涯それに【執着した】ところのものを、一部なりとも後代に伝えないでは、死んでも死に切れないのだ。
+p319-ga	s98	ga	伝えないでは	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		作の巧拙は知らず、とにかく、産を破り心を狂わせてまで自分が生涯それに執着したところのものを、一部なりとも後代に【伝えないでは、】死んでも死に切れないのだ。
+p320-ga	s98	ga	死んでも	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		作の巧拙は知らず、とにかく、産を破り心を狂わせてまで自分が生涯それに執着したところのものを、一部なりとも後代に伝えないでは、【死んでも】死に切れないのだ。
+p321-ga	s98	ga	死に切れないのだ	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		作の巧拙は知らず、とにかく、産を破り心を狂わせてまで自分が生涯それに執着したところのものを、一部なりとも後代に伝えないでは、死んでも【死に切れないのだ。】
+p322-ga	s99	ga	命じ	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は部下に【命じ、】筆を執って叢中の声に随って書きとらせた。
+p344-ga	s105	ga	吐き終った	richo	0		dep	5	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		旧詩を【吐き終った】李徴の声は、突然調子を変え、自らを嘲るか如くに言った。
+p351-ga	s106	ga	成り果てた	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		羞しいことだが、今でも、こんなあさましい身と【成り果てた】今でも、己は、己の詩集が長安風流人士の机の上に置かれている様を、夢に見ることがあるのだ。
+p359-ga	s109	ga	なった	richo	0		dep	3	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		詩人に成りそこなって虎に【なった】哀れな男を。
+p362-ga	s110	ga	思出しながら	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		（袁傪は昔の青年李徴の自嘲癖を【思出しながら、】哀しく聞いていた。
+p364-ga	s110	ga	聞いていた	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		（袁傪は昔の青年李徴の自嘲癖を思出しながら、哀しく【聞いていた。】
+p366-ga	s113	ga	述べて見ようか	richo	0		inter	3	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		お笑い草ついでに、今の懐を即席の詩に【述べて見ようか。】
+p367-ga	s114	ga	生きている	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		この虎の中に、まだ、曾ての李徴が【生きている】しるしに。
+p369-ga	s115	ga	命じて	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は又下吏に【命じて】これを書きとらせた。
+p384-ga	s120	ga	言ったが	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		何故こんな運命になったか判らぬと、先刻は【言ったが、】しかし、考えように依れば、思い当ることが全然ないでもない。
+p388-ga	s121	ga	人間であった	richo	0		intra	2	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		【人間であった】時、己は努めて人との交を避けた。
+p389-ga	s121	ga	避けた	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		人間であった時、己は努めて人との交を【避けた。】
+p403-ga	s126	ga	成そうと	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は詩によって名を【成そうと】思いながら、進んで師に就いたり、求めて詩友と交って切磋琢磨に努めたりすることをしなかった。
+p404-ga	s126	ga	思いながら	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は詩によって名を成そうと【思いながら、】進んで師に就いたり、求めて詩友と交って切磋琢磨に努めたりすることをしなかった。
+p406-ga	s126	ga	就いたり	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は詩によって名を成そうと思いながら、進んで師に【就いたり、】求めて詩友と交って切磋琢磨に努めたりすることをしなかった。
+p408-ga	s126	ga	交って	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は詩によって名を成そうと思いながら、進んで師に就いたり、求めて詩友と【交って】切磋琢磨に努めたりすることをしなかった。
+p409-ga	s126	ga	努めたりする	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は詩によって名を成そうと思いながら、進んで師に就いたり、求めて詩友と交って切磋琢磨に【努めたりする】ことをしなかった。
+p410-ga	s126	ga	しなかった	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は詩によって名を成そうと思いながら、進んで師に就いたり、求めて詩友と交って切磋琢磨に努めたりすることを【しなかった。】
+p411-ga	s127	ga	伍する	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		かといって、又、己は俗物の間に【伍する】ことも潔しとしなかった。
+p413-ga	s127	ga	しなかった	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		かといって、又、己は俗物の間に伍することも潔しと【しなかった。】
+p418-ga	s129	ga	惧れるが	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己の珠に非ざることを【惧れるが】故に、敢て刻苦して磨こうともせず、又、己の珠なるべきを半ば信ずるが故に、碌々として瓦に伍することも出来なかった。
+p421-ga	s129	ga	磨こうとも	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己の珠に非ざることを惧れるが故に、敢て刻苦して【磨こうとも】せず、又、己の珠なるべきを半ば信ずるが故に、碌々として瓦に伍することも出来なかった。
+p422-ga	s129	ga	せず又	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己の珠に非ざることを惧れるが故に、敢て刻苦して磨こうとも【せず、又、】己の珠なるべきを半ば信ずるが故に、碌々として瓦に伍することも出来なかった。
+p427-ga	s129	ga	伍することも出来なかった	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己の珠に非ざることを惧れるが故に、敢て刻苦して磨こうともせず、又、己の珠なるべきを半ば信ずるが故に、碌々として瓦に【伍することも出来なかった。】
+p428-ga	s130	ga	離れ	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は次第に世と【離れ、】人と遠ざかり、憤悶と慙恚とによって益々己の内なる臆病な自尊心を飼いふとらせる結果になった。
+p429-ga	s130	ga	遠ざかり	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は次第に世と離れ、人と【遠ざかり、】憤悶と慙恚とによって益々己の内なる臆病な自尊心を飼いふとらせる結果になった。
+p433-ga	s130	ga	飼いふとらせる	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は次第に世と離れ、人と遠ざかり、憤悶と慙恚とによって益々己の内なる臆病な自尊心を【飼いふとらせる】結果になった。
+p450-ga	s135	ga	空費して	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		今思えば、全く、己は、己の有っていた僅かばかりの才能を【空費して】了った訳だ。
+p451-ga	s135	ga	了った	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		今思えば、全く、己は、己の有っていた僅かばかりの才能を空費して【了った】訳だ。
+p459-ga	s136	ga	弄しながら	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		人生は何事をも為さぬには余りに長いが、何事かを為すには余りに短いなどと口先ばかりの警句を【弄しながら、】事実は、才能の不足を暴露するかも知れないとの卑怯な危惧と、刻苦を厭う怠惰とが己の凡てだったのだ。
+p471-ga	s138	ga	成り果てた	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		虎と【成り果てた】今、己は漸くそれに気が付いた。
+p473-ga	s139	ga	思うと	richo	0		intra	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		それを【思うと、】己は今も胸を灼かれるような悔を感じる。
+p475-ga	s139	ga	感じる	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		それを思うと、己は今も胸を灼かれるような悔を【感じる。】
+p480-ga	s141	ga	作ったにした	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		たとえ、今、己が頭の中で、どんな優れた詩を【作ったにした】ところで、どういう手段で発表できよう。
+p483-ga	s143	ga	すればいいのだ	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		どう【すればいいのだ。】
+p486-ga	s145	ga	堪らなくなる	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は【堪らなくなる。】
+p487-ga	s146	ga	上り	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そういう時、己は、向うの山の頂の巖に【上り、】空谷に向って吼える。
+p489-ga	s146	ga	吼える	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そういう時、己は、向うの山の頂の巖に上り、空谷に向って【吼える。】
+p491-ga	s147	ga	訴えたいのだ	richo	0		inter	1	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		この胸を灼く悲しみを誰かに【訴えたいのだ。】
+p493-ga	s148	ga	咆えた	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		己は昨夕も、彼処で月に向って【咆えた。】
+p543-ga	s167	ga	泛べ	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁もまた涙を【泛べ、】欣んで李徴の意に副いたい旨を答えた。
+p545-ga	s167	ga	副いたい	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁もまた涙を泛べ、欣んで李徴の意に【副いたい】旨を答えた。
+p546-ga	s167	ga	答えた	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁もまた涙を泛べ、欣んで李徴の意に副いたい旨を【答えた。】
+p549-ga	s168	ga	言った	richo	0		intra	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		李徴の声はしかし忽ち又先刻の自嘲的な調子に戻って、【言った。】
+p560-ga	s171	ga	酔っていて	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が【酔っていて】故人を認めずに襲いかかるかも知れないから。
+p562-ga	s171	ga	襲いかかるかも知れないから	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		そうして、附加えて言うことに、袁傪が嶺南からの帰途には決してこの途を通らないで欲しい、その時には自分が酔っていて故人を認めずに【襲いかかるかも知れないから。】
+p568-ga	s173	ga	掛けよう	richo	0		dep	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		自分は今の姿をもう一度お目に【掛けよう。】
+p571-ga	s175	ga	示して	richo	0		intra	0	会話文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		我が醜悪な姿を【示して、】以て、再び此処を過ぎて自分に会おうとの気持を君に起させない為であると。
+p578-ga	s176	ga	述べ	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は叢に向って、懇ろに別れの言葉を【述べ、】馬に上った。
+p579-ga	s176	ga	上った	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪は叢に向って、懇ろに別れの言葉を述べ、馬に【上った。】
+p582-ga	s178	ga	振返りながら	ensan	0		intra	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪も幾度か叢を【振返りながら、】涙の中に出発した。
+p584-ga	s178	ga	出発した	ensan	0		dep	0	地の文	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan	ensan		袁傪も幾度か叢を振返りながら、涙の中に【出発した。】
+p590-ga	s180	ga	躍り出た	richo	0		dep	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		忽ち、一匹の虎が草の茂みから道の上に【躍り出た】のを彼等は見た。
+p595-ga	s181	ga	咆哮したかと	richo	0		intra	0	地の文	richo	richo	richo	richo	richo	richo	richo	richo	richo	richo		虎は、既に白く光を失った月を仰いで、二声三声【咆哮したかと】思うと、又、元の叢に躍り入って、再びその姿を見なかった。
